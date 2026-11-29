@@ -31,12 +31,6 @@
 
 namespace {
 
-const quint32 kUsbCodeDelete = 0x07004c;
-const quint32 kUsbCodeLeftCtrl = 0x0700e0;
-const quint32 kUsbCodeRightCtrl = 0x0700e4;
-const quint32 kUsbCodeLeftAlt = 0x0700e2;
-const quint32 kUsbCodeRightAlt = 0x0700e6;
-
 const char kSoftwareSASGenerationPath[] =
     "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Policies\\System";
 
@@ -592,10 +586,10 @@ bool InputInjectorWin::isCtrlAndAltPressed()
 
     for (const auto& key : std::as_const(pressed_keys_))
     {
-        if (key == kUsbCodeLeftCtrl || key == kUsbCodeRightCtrl)
+        if (key == KeycodeConverter::kUsbLeftCtrl || key == KeycodeConverter::kUsbRightCtrl)
             ctrl_pressed = true;
 
-        if (key == kUsbCodeLeftAlt || key == kUsbCodeRightAlt)
+        if (key == KeycodeConverter::kUsbLeftAlt || key == KeycodeConverter::kUsbRightAlt)
             alt_pressed = true;
     }
 

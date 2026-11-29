@@ -145,6 +145,7 @@ DesktopWindow::DesktopWindow(const proto::control::Config& desktop_config, QWidg
     connect(mouse_timer_, &QTimer::timeout, this, &DesktopWindow::onMouseFlushTimer);
 
     desktop_->enableKeyCombinations(!desktop_config_.disable_key_combinations());
+    toolbar_->setSendKeyCombinations(!desktop_config_.disable_key_combinations());
     desktop_->enableRemoteCursorPosition(desktop_config_.cursor_position());
     // A view-only session shows a view marker as the pointer instead of the remote cursor shape:
     // nothing is forwarded and the user must see it at a glance.
@@ -152,6 +153,7 @@ DesktopWindow::DesktopWindow(const proto::control::Config& desktop_config, QWidg
         desktop_->setViewOnlyCursor(true);
 
     connect(toolbar_, &DesktopToolBar::sig_keyCombination, desktop_, &DesktopWidget::executeKeyCombination);
+    connect(toolbar_, &DesktopToolBar::sig_sendKeyCombinationsChanged, desktop_, &DesktopWidget::enableKeyCombinations);
     connect(toolbar_, &DesktopToolBar::sig_switchToAutosize, this, &DesktopWindow::onAutosizeWindow);
     connect(toolbar_, &DesktopToolBar::sig_takeScreenshot, this, &DesktopWindow::onTakeScreenshot);
     connect(toolbar_, &DesktopToolBar::sig_scaleChanged, this, &DesktopWindow::onScaleDesktop);
@@ -356,6 +358,7 @@ void DesktopWindow::applySettings()
         desktop_->setCursorShape(QPixmap(), QPoint());
 
     desktop_->enableKeyCombinations(!desktop_config_.disable_key_combinations());
+    toolbar_->setSendKeyCombinations(!desktop_config_.disable_key_combinations());
 
     toolbar_->setSessionSettings(desktop_config_);
 
@@ -607,7 +610,7 @@ bool DesktopWindow::eventFilter(QObject* object, QEvent* event)
         if (event->type() == QEvent::KeyPress || event->type() == QEvent::KeyRelease)
         {
             QKeyEvent* key_event = static_cast<QKeyEvent*>(event);
-            if (key_event->key() == Qt::Key_Tab)
+            if (key_event->key() == Qt::Key_Tab || key_event->key() == Qt::Key_Backtab)
             {
                 desktop_->doKeyEvent(key_event);
                 return true;
@@ -1741,7 +1744,10 @@ void DesktopWindow::onCapabilitiesChanged(const proto::control::Capabilities& ca
         {
             toolbar_->enableCtrlAltDelFeature(true);
             toolbar_->enableRebootInSafeMode(true);
+            toolbar_->setHostOs(name);
         }
+        else if (name == kFlagOSMacOS || name == kFlagOSLinux)
+            toolbar_->setHostOs(name);
         else if (name == kFlagPasteAsKeystrokes)
             toolbar_->enablePasteAsKeystrokesFeature(value);
         else if (name == kFlagPowerControl)
