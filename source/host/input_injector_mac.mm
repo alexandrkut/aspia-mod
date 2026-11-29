@@ -214,7 +214,7 @@ void InputInjectorMac::injectKeyEvent(const proto::input::KeyEvent& event)
 //--------------------------------------------------------------------------------------------------
 void InputInjectorMac::injectTextEvent(const proto::input::TextEvent& event)
 {
-    const QString text = QString::fromStdString(event.text());
+    const QString text = truncatedText(event.text());
 
     // CGPostKeyboardEvent carries the character in its char-code argument, independent of the active
     // keyboard layout.
