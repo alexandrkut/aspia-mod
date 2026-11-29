@@ -83,9 +83,9 @@ QIcon toolIcon(const std::string& data)
 }
 
 //--------------------------------------------------------------------------------------------------
-QList<KeyCombination> keyCombinations(const std::string& os)
+QList<KeyCombination> keyCombinations(HostOs os)
 {
-    if (os == kFlagOSWindows)
+    if (os == HostOs::WINDOWS)
     {
         return
         {
@@ -101,7 +101,7 @@ QList<KeyCombination> keyCombinations(const std::string& os)
         };
     }
 
-    if (os == kFlagOSMacOS)
+    if (os == HostOs::MACOS)
     {
         return
         {
@@ -115,7 +115,7 @@ QList<KeyCombination> keyCombinations(const std::string& os)
         };
     }
 
-    if (os == kFlagOSLinux)
+    if (os == HostOs::LINUX)
     {
         return
         {
@@ -746,9 +746,9 @@ void DesktopToolBar::setSendKeyCombinations(bool enable)
 }
 
 //--------------------------------------------------------------------------------------------------
-void DesktopToolBar::setHostOs(const std::string& os)
+void DesktopToolBar::setHostOs(HostOs os)
 {
-    LOG(INFO) << "setHostOs:" << os.c_str();
+    LOG(INFO) << "setHostOs:" << static_cast<int>(os);
 
     key_combinations_menu_->clear();
 

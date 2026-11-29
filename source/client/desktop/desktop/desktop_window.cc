@@ -310,6 +310,7 @@ DesktopWindow::DesktopWindow(const proto::control::Config& desktop_config, QWidg
 
     connect(desktop_, &DesktopWidget::sig_mouseEvent, this, &DesktopWindow::onMouseEvent);
     connect(desktop_, &DesktopWidget::sig_keyEvent, this, &DesktopWindow::onKeyEvent);
+    connect(desktop_, &DesktopWidget::sig_textEvent, this, &DesktopWindow::onTextEvent);
 
     desktop_->setFocus();
 }
@@ -1230,6 +1231,17 @@ void DesktopWindow::onKeyEvent(const proto::input::KeyEvent& event)
 }
 
 //--------------------------------------------------------------------------------------------------
+void DesktopWindow::onTextEvent(const proto::input::TextEvent& event)
+{
+    ++send_text_count_;
+
+    proto::input::ClientToHost& message = outgoing_message_.newMessage<proto::input::ClientToHost>();
+    message.mutable_text()->CopyFrom(event);
+    sendMessage(proto::desktop::CHANNEL_ID_INPUT,
+                outgoing_message_.serialize<proto::input::ClientToHost>());
+}
+
+//--------------------------------------------------------------------------------------------------
 void DesktopWindow::onAutosizeWindow()
 {
     if (!isWindow())
@@ -1731,6 +1743,7 @@ ScriptOutputDialog* DesktopWindow::scriptOutputDialog(qint32 script_id)
 //--------------------------------------------------------------------------------------------------
 void DesktopWindow::onCapabilitiesChanged(const proto::control::Capabilities& capabilities)
 {
+    HostOs host_os = HostOs::UNKNOWN;
     bool portable = false;
     bool elevated = false;
 
@@ -1744,10 +1757,14 @@ void DesktopWindow::onCapabilitiesChanged(const proto::control::Capabilities& ca
         {
             toolbar_->enableCtrlAltDelFeature(true);
             toolbar_->enableRebootInSafeMode(true);
-            toolbar_->setHostOs(name);
+            host_os = HostOs::WINDOWS;
         }
-        else if (name == kFlagOSMacOS || name == kFlagOSLinux)
-            toolbar_->setHostOs(name);
+        else if (name == kFlagOSMacOS)
+            host_os = HostOs::MACOS;
+        else if (name == kFlagOSLinux)
+            host_os = HostOs::LINUX;
+        else if (name == kFlagOSAndroid)
+            host_os = HostOs::ANDROID_OS;
         else if (name == kFlagPasteAsKeystrokes)
             toolbar_->enablePasteAsKeystrokesFeature(value);
         else if (name == kFlagPowerControl)
@@ -1762,6 +1779,8 @@ void DesktopWindow::onCapabilitiesChanged(const proto::control::Capabilities& ca
             elevated = value;
     }
 
+    toolbar_->setHostOs(host_os);
+    desktop_->setHostOs(host_os);
     toolbar_->enableWaitForHost(!portable);
 
     if (portable)

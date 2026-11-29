@@ -49,6 +49,8 @@ namespace proto::tools {
 class ToolList;
 } // namespace proto::tools
 
+enum class HostOs;
+
 class DesktopToolBar final : public QFrame
 {
     Q_OBJECT
@@ -76,7 +78,7 @@ public:
     QString scriptName(qint32 script_id) const;
     void startRecording(bool enable);
     void setSendKeyCombinations(bool enable);
-    void setHostOs(const std::string& os);
+    void setHostOs(HostOs os);
 
     // Quick Support only: checkable session settings. No-op in the regular client
     // (the menu is not created there).
