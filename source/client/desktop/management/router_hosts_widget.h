@@ -105,6 +105,7 @@ private slots:
     void onHostsPageChanged(int index);
     void onHostsPrevClicked();
     void onHostsNextClicked();
+    void onHostsSortChanged();
     void onFilterChanged();
     void onFilterReset();
 

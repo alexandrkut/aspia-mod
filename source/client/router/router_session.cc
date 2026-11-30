@@ -603,8 +603,8 @@ void RouterSession::listHosts(CachePolicy policy, proto::router::HostListRequest
     }
 
     const bool cacheable = request.mode() == proto::router::HostListRequest::MODE_FILTERED;
-    const RouterCache::HostKey key{ request.workspace_id(), request.group_id(),
-                                    request.offset(), request.count() };
+    const RouterCache::HostKey key{ request.workspace_id(), request.group_id(), request.offset(), request.count(),
+                                    request.sort().field(), request.sort().descending() };
 
     if (policy == CachePolicy::USE_CACHE && cacheable)
     {

@@ -121,8 +121,79 @@ TEST_F(RouterDatabaseTest, UsersTableOf342GainsTheGuidColumn)
 
     SqlQuery version(raw, "PRAGMA user_version");
     ASSERT_EQ(version.next(), SqlQuery::StepResult::ROW);
-    EXPECT_EQ(version.columnInt64(0), 1);
+    EXPECT_EQ(version.columnInt64(0), 2);
 }
+
+//--------------------------------------------------------------------------------------------------
+// The hosts table of 3.5.2 has no online column. Opening such a database adds it, and every host
+// starts offline.
+TEST_F(RouterDatabaseTest, HostsTableOf352GainsTheOnlineColumn)
+{
+    ASSERT_TRUE(execRaw("INSERT INTO hosts (key) VALUES (X'01')"));
+    ASSERT_TRUE(execRaw("ALTER TABLE hosts DROP COLUMN online"));
+    ASSERT_TRUE(execRaw("PRAGMA user_version = 1"));
+
+    Database reopened;
+    ASSERT_TRUE(reopened.open(file_path_));
+
+    SqlDatabase raw;
+    ASSERT_TRUE(raw.open(file_path_));
+
+    SqlQuery online(raw, "SELECT online FROM hosts");
+    ASSERT_EQ(online.next(), SqlQuery::StepResult::ROW);
+    EXPECT_EQ(online.columnInt64(0), 0);
+
+    SqlQuery version(raw, "PRAGMA user_version");
+    ASSERT_EQ(version.next(), SqlQuery::StepResult::ROW);
+    EXPECT_EQ(version.columnInt64(0), 2);
+}
+//--------------------------------------------------------------------------------------------------
+// A 3.5.2 database at user_version=1 keeps its hosts, workspaces and memberships when the online
+// column is added: the migration must only add the column, never rebuild the mod's tables.
+TEST_F(RouterDatabaseTest, UpgradeFromVersionOneKeepsHostsAndWorkspaces)
+{
+    WorkspaceStore workspaces(db_);
+    HostStore hosts(db_);
+
+    qint64 workspace_id = -1;
+    ASSERT_EQ(workspaces.add("alpha", std::string_view(), {admin_.entry_id}, &workspace_id),
+              proto::router::kErrorOk);
+    ASSERT_GT(workspace_id, 0);
+
+    ASSERT_TRUE(hosts.add("hash-1", "hwid"));
+    HostId host_id = kInvalidHostId;
+    ASSERT_EQ(hosts.findByKey("hash-1", &host_id), proto::router::kErrorOk);
+    ASSERT_EQ(hosts.addMembership(host_id, workspace_id, 0), proto::router::kErrorOk);
+
+    ASSERT_TRUE(execRaw("ALTER TABLE hosts DROP COLUMN online"));
+    ASSERT_TRUE(execRaw("PRAGMA user_version = 1"));
+
+    Database reopened;
+    ASSERT_TRUE(reopened.open(file_path_));
+
+    HostStore reopened_hosts(reopened);
+    HostId reopened_host_id = kInvalidHostId;
+    ASSERT_EQ(reopened_hosts.findByKey("hash-1", &reopened_host_id), proto::router::kErrorOk);
+    EXPECT_EQ(reopened_host_id, host_id);
+    EXPECT_EQ(reopened_hosts.workspaceIds(host_id), std::vector<qint64>{ workspace_id });
+
+    WorkspaceStore reopened_workspaces(reopened);
+    const Workspace workspace = reopened_workspaces.find(workspace_id);
+    EXPECT_EQ(workspace.entry_id, workspace_id);
+    EXPECT_EQ(workspace.name, "alpha");
+
+    SqlDatabase raw;
+    ASSERT_TRUE(raw.open(file_path_));
+    SqlQuery online(raw, "SELECT online FROM hosts WHERE id=?");
+    online.addUInt64(host_id);
+    ASSERT_EQ(online.next(), SqlQuery::StepResult::ROW);
+    EXPECT_EQ(online.columnInt64(0), 0);
+
+    SqlQuery version(raw, "PRAGMA user_version");
+    ASSERT_EQ(version.next(), SqlQuery::StepResult::ROW);
+    EXPECT_EQ(version.columnInt64(0), 2);
+}
+
 //--------------------------------------------------------------------------------------------------
 // A regular account is the default: a client that does not send a type still gets an ordinary
 // router account, and a new user inherits the column default of zero.
