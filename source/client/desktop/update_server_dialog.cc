@@ -19,6 +19,9 @@
 #include "client/desktop/update_server_dialog.h"
 
 #include <QAbstractButton>
+#include <QComboBox>
+#include <QLineEdit>
+#include <QSignalBlocker>
 #include <QTimer>
 #include <QUrl>
 
@@ -28,6 +31,7 @@
 #include "client/desktop/ui_update_server_dialog.h"
 #include "client/storage/system_settings.h"
 #include "common/desktop/msg_box.h"
+#include "common/desktop/update_server_presets.h"
 
 namespace {
 
@@ -49,6 +53,34 @@ UpdateServerDialog::UpdateServerDialog(QWidget* parent)
     ui->edit_server->setText(settings.updateServer());
     ui->edit_public_key->setMaxLength(kPublicKeyLength);
     ui->edit_public_key->setText(QString::fromLatin1(settings.updatePublicKey().toHex()));
+
+    fillUpdateServerPresetCombo(ui->combobox_update_server_preset);
+    ui->combobox_update_server_preset->setCurrentIndex(
+        presetIndexForServer(settings.updateServer()));
+
+    connect(ui->combobox_update_server_preset, QOverload<int>::of(&QComboBox::currentIndexChanged),
+            this, [this](int index)
+    {
+        if (index == kCustomUpdateServerPreset)
+            return;
+
+        // A preset fills both fields at once; the fields must not report that as a manual edit.
+        const QSignalBlocker server_blocker(ui->edit_server);
+        const QSignalBlocker key_blocker(ui->edit_public_key);
+        applyUpdateServerPreset(index, ui->edit_server, ui->edit_public_key);
+    });
+
+    // A manually entered address or key is no preset anymore.
+    connect(ui->edit_server, &QLineEdit::textEdited, this, [this]()
+    {
+        const QSignalBlocker blocker(ui->combobox_update_server_preset);
+        ui->combobox_update_server_preset->setCurrentIndex(kCustomUpdateServerPreset);
+    });
+    connect(ui->edit_public_key, &QLineEdit::textEdited, this, [this]()
+    {
+        const QSignalBlocker blocker(ui->combobox_update_server_preset);
+        ui->combobox_update_server_preset->setCurrentIndex(kCustomUpdateServerPreset);
+    });
 
     connect(ui->buttonbox, &QDialogButtonBox::clicked, this, &UpdateServerDialog::onButtonBoxClicked);
 

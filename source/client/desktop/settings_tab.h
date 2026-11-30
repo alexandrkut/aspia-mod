@@ -86,12 +86,15 @@ private slots:
     void onUpdateChannelChanged();
     void onCheckForUpdatesClicked();
     void onUpdateServerClicked();
+    void onUpdateServerPresetChanged(int index);
+    void onOriginalUpdateServerClicked();
 #if defined(Q_OS_WINDOWS)
     void onExportQsClient();
 #endif
 
 private:
     void loadUpdateServer();
+    void applyUpdateServerPresetByName(const QString& name);
     void updateProxyFields();
     void applyCategoryStyle();
     bool enableAutoUnlock();

@@ -67,6 +67,7 @@
 #include "common/desktop/msg_box.h"
 #include "common/desktop/session_type.h"
 #include "common/desktop/update_dialog.h"
+#include "common/desktop/update_server_presets.h"
 #include "proto/desktop_control.h"
 #include "proto/peer.h"
 #include "proto/router.h"
@@ -324,6 +325,7 @@ SettingsTab::SettingsTab(QWidget* parent)
     int channel_index = ui->combobox_update_channel->findData(settings.updateChannel());
     ui->combobox_update_channel->setCurrentIndex(channel_index >= 0 ? channel_index : 0);
 
+    fillUpdateServerPresetCombo(ui->combobox_update_server_preset);
     loadUpdateServer();
 
     // Wire signals after initial values are loaded to avoid spurious saves.
@@ -422,6 +424,11 @@ SettingsTab::SettingsTab(QWidget* parent)
             this, &SettingsTab::onUpdateChannelChanged);
     connect(ui->button_check_for_updates, &QPushButton::clicked, this, &SettingsTab::onCheckForUpdatesClicked);
     connect(ui->button_update_server, &QPushButton::clicked, this, &SettingsTab::onUpdateServerClicked);
+    connect(ui->button_original_update_server, &QPushButton::clicked,
+            this, &SettingsTab::onOriginalUpdateServerClicked);
+    connect(ui->combobox_update_server_preset,
+            QOverload<int>::of(&QComboBox::currentIndexChanged),
+            this, &SettingsTab::onUpdateServerPresetChanged);
 
     if (QAbstractButton* first = category_group_->button(0))
         first->setChecked(true);
@@ -1062,6 +1069,99 @@ void SettingsTab::loadUpdateServer()
     ui->label_update_server_value->setVisible(!server.isEmpty());
     ui->label_update_public_key->setVisible(!server.isEmpty() && !public_key.isEmpty());
     ui->label_update_public_key_value->setVisible(!server.isEmpty() && !public_key.isEmpty());
+
+    // The combo follows the stored address; a custom one shows the custom entry.
+    QSignalBlocker blocker(ui->combobox_update_server_preset);
+    ui->combobox_update_server_preset->setCurrentIndex(presetIndexForServer(server));
+}
+
+//--------------------------------------------------------------------------------------------------
+void SettingsTab::onUpdateServerPresetChanged(int index)
+{
+    if (index == kCustomUpdateServerPreset)
+    {
+        // The custom entry only opens the dialog; when it is closed (saved or cancelled), the
+        // reload puts the combo back on the entry the stored address belongs to.
+        onUpdateServerClicked();
+        return;
+    }
+
+    applyUpdateServerPresetByName(presetName(index));
+}
+
+//--------------------------------------------------------------------------------------------------
+void SettingsTab::onOriginalUpdateServerClicked()
+{
+    LOG(INFO) << "[ACTION] Switch to the original update server";
+
+    MsgBox box(QMessageBox::Question,
+               tr("Switch to the original update server"),
+               tr("The client will check for updates at https://aspia.org/updates using the "
+                  "public key of the original Aspia.\n\n"
+                  "Updates from our server will no longer be offered.\n"
+                  "When the original Aspia releases a version newer than the installed one, the "
+                  "client will update to the original build; client settings are kept.\n"
+                  "This is a one-way switch: to return to the mod, the server and key must be "
+                  "entered again."),
+               QMessageBox::Yes | QMessageBox::No, this);
+    box.setDefaultButton(QMessageBox::No);
+    if (box.exec() != QMessageBox::Yes)
+    {
+        loadUpdateServer();
+        return;
+    }
+
+    applyUpdateServerPresetByName(presetName(kOriginalUpdateServerPreset));
+}
+
+//--------------------------------------------------------------------------------------------------
+void SettingsTab::applyUpdateServerPresetByName(const QString& name)
+{
+    const int preset = presetIndexFromName(name);
+    if (preset < 0)
+        return;
+
+    // The settings file of the client is machine-wide. A privileged process writes it directly;
+    // an ordinary one asks for elevation and lets the same binary write the preset.
+    if (ProcessUtil::isPrivileged())
+    {
+        SystemSettings settings;
+        settings.setUpdateServer(presetServer(preset));
+        settings.setUpdatePublicKey(QByteArray::fromHex(presetPublicKey(preset).toLatin1()));
+        if (!settings.sync())
+            MsgBox::warning(this, tr("Failed to save the update server."));
+        loadUpdateServer();
+        return;
+    }
+
+    ElevateUtil* elevate_util = ElevateUtil::create(window()).release();
+    if (!elevate_util)
+    {
+        loadUpdateServer();
+        return;
+    }
+
+    QStringList arguments;
+    arguments << "--update-server";
+    arguments << "--locale=" + GuiApplication::instance()->locale();
+    arguments << "--preset=" + name;
+
+    QPointer<SettingsTab> self(this);
+    bool started = elevate_util->runElevated(arguments, window()->winId(),
+        [elevate_util, self](int /* exit_code */)
+    {
+        elevate_util->deleteLater();
+        if (!self)
+            return;
+
+        self->loadUpdateServer();
+    });
+
+    if (!started)
+    {
+        elevate_util->deleteLater();
+        loadUpdateServer();
+    }
 }
 
 //--------------------------------------------------------------------------------------------------

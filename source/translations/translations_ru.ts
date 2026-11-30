@@ -1819,6 +1819,34 @@
         <source>Export the users of this host</source>
         <translation>Выгружать пользователей этого хоста</translation>
     </message>
+    <message>
+        <location filename="../host/ui/config_dialog.ui" line="108"/>
+        <source>Preset:</source>
+        <translation>Шаблон:</translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.ui" line="191"/>
+        <source>Original Aspia server</source>
+        <translation>Оригинальный сервер Aspia</translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.cc" line="177"/>
+        <source>Switch to the original update server</source>
+        <translation>Переход на оригинальный сервер обновлений</translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.cc" line="178"/>
+        <source>The host will check for updates at https://aspia.org/updates using the public key of the original Aspia.
+
+Updates from our server will no longer be offered.
+When the original Aspia releases a version newer than the installed one, the host will update to the original build; host settings and ID are kept.
+This is a one-way switch: to return to the mod, the server and key must be entered again, and the host may need reinstalling.</source>
+        <translation>Хост будет проверять обновления по https://aspia.org/updates с публичным ключом оригинальной Aspia.
+
+Обновления с нашего сервера больше не будут предлагаться.
+Когда оригинальная Aspia выпустит версию новее установленной, хост обновится до оригинальной сборки; настройки и ID хоста сохранятся.
+Это одностороннее переключение: чтобы вернуться к моду, нужно снова указать сервер и ключ, а хост, возможно, придётся переустановить.</translation>
+    </message>
 </context>
 <context>
     <name>ConnectConfirmDialog</name>
@@ -7762,6 +7790,11 @@ Hosts to be changed: %1.</source>
         <source>A public key without a server is not allowed.</source>
         <translation>Ключ без сервера недопустим.</translation>
     </message>
+    <message>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="73"/>
+        <source>Preset:</source>
+        <translation>Шаблон:</translation>
+    </message>
 </context>
 <context>
     <name>RouterHostBulkDialog</name>
@@ -8120,6 +8153,11 @@ Clear the server and key?</source>
         <location filename="../client/desktop/management/router_host_config_dialog.cc" line="247"/>
         <source>Failed to apply: %1</source>
         <translation>Не удалось применить: %1</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="72"/>
+        <source>Preset:</source>
+        <translation>Шаблон:</translation>
     </message>
 </context>
 <context>
@@ -10486,6 +10524,39 @@ Sections: %2. Users in file: %3.</source>
         <location filename="../client/desktop/settings_tab.ui" line="304"/>
         <source>Export Preconfigured QS Client</source>
         <translation>Экспорт преднастроенного клиента QS</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.ui" line="1134"/>
+        <source>Preset:</source>
+        <translation>Шаблон:</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.ui" line="1201"/>
+        <source>Original Aspia server</source>
+        <translation>Оригинальный сервер Aspia</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.cc" line="1095"/>
+        <source>Switch to the original update server</source>
+        <translation>Переход на оригинальный сервер обновлений</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.cc" line="1099"/>
+        <source>The client will check for updates at https://aspia.org/updates using the public key of the original Aspia.
+
+Updates from our server will no longer be offered.
+When the original Aspia releases a version newer than the installed one, the client will update to the original build; client settings are kept.
+This is a one-way switch: to return to the mod, the server and key must be entered again.</source>
+        <translation>Клиент будет проверять обновления по https://aspia.org/updates с публичным ключом оригинальной Aspia.
+
+Обновления с нашего сервера больше не будут предлагаться.
+Когда оригинальная Aspia выпустит версию новее установленной, клиент обновится до оригинальной сборки; настройки клиента сохранятся.
+Это одностороннее переключение: чтобы вернуться к моду, нужно снова указать сервер и ключ.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.cc" line="1132"/>
+        <source>Failed to save the update server.</source>
+        <translation>Не удалось сохранить сервер обновлений.</translation>
     </message>
 </context>
 <context>
@@ -15770,6 +15841,11 @@ Delete the database?</source>
         <source>Failed to save the update server.</source>
         <translation>Не удалось сохранить настройки сервера обновлений.</translation>
     </message>
+    <message>
+        <location filename="../client/desktop/update_server_dialog.ui" line="25"/>
+        <source>Preset:</source>
+        <translation>Шаблон:</translation>
+    </message>
 </context>
 <context>
     <name>UpdateWidget</name>
@@ -16236,6 +16312,24 @@ Delete the database?</source>
         <location filename="../client/workers/video_worker.cc" line="48"/>
         <source>An error occurred while writing the recording.</source>
         <translation>Произошла ошибка во время записи.</translation>
+    </message>
+</context>
+<context>
+    <name>UpdateServerPresets</name>
+    <message>
+        <location filename="../common/desktop/update_server_presets.cc" line="147"/>
+        <source>Main server (aspia.kn1ght.ru)</source>
+        <translation>Основной сервер (aspia.kn1ght.ru)</translation>
+    </message>
+    <message>
+        <location filename="../common/desktop/update_server_presets.cc" line="149"/>
+        <source>GitHub Pages mirror</source>
+        <translation>Зеркало GitHub Pages</translation>
+    </message>
+    <message>
+        <location filename="../common/desktop/update_server_presets.cc" line="151"/>
+        <source>Custom server...</source>
+        <translation>Свой сервер...</translation>
     </message>
 </context>
 </TS>

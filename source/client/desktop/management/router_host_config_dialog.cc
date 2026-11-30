@@ -24,14 +24,15 @@
 #include <QLineEdit>
 #include <QPushButton>
 #include <QMessageBox>
+#include <QSignalBlocker>
 #include <QUrl>
 #include <QVBoxLayout>
 
 #include "base/logging.h"
-#include "client/desktop/management/update_server_presets.h"
 #include "client/router/router_controller.h"
 #include "client/router/router_session.h"
 #include "common/desktop/msg_box.h"
+#include "common/desktop/update_server_presets.h"
 #include "proto/router_admin.h"
 #include "proto/router_client.h"
 
@@ -66,6 +67,10 @@ RouterHostConfigDialog::RouterHostConfigDialog(qint64 host_id, QWidget* parent)
 
     auto* layout = new QFormLayout(this);
 
+    combo_preset_ = new QComboBox(this);
+    fillUpdateServerPresetCombo(combo_preset_);
+    layout->addRow(tr("Preset:"), combo_preset_);
+
     edit_server_ = new QLineEdit(this);
     edit_server_->setPlaceholderText(tr("https://... (empty = default)"));
     layout->addRow(tr("Update server:"), edit_server_);
@@ -73,6 +78,22 @@ RouterHostConfigDialog::RouterHostConfigDialog(qint64 host_id, QWidget* parent)
     edit_public_key_ = new QLineEdit(this);
     edit_public_key_->setPlaceholderText(tr("32 bytes hex (empty = default)"));
     layout->addRow(tr("Public key:"), edit_public_key_);
+
+    connect(combo_preset_, QOverload<int>::of(&QComboBox::currentIndexChanged),
+            this, [this](int index)
+    {
+        if (index == kCustomUpdateServerPreset)
+            return;
+
+        // Filling the fields must not be taken for a manual edit that switches the combo back.
+        const QSignalBlocker server_blocker(edit_server_);
+        const QSignalBlocker key_blocker(edit_public_key_);
+        applyUpdateServerPreset(index, edit_server_, edit_public_key_);
+    });
+
+    // A manually entered address or key is no preset anymore.
+    connect(edit_server_, &QLineEdit::textEdited, this, [this]() { selectCustomPreset(); });
+    connect(edit_public_key_, &QLineEdit::textEdited, this, [this]() { selectCustomPreset(); });
 
     combo_channel_ = new QComboBox(this);
     combo_channel_->addItem("stable");
@@ -176,7 +197,8 @@ void RouterHostConfigDialog::onTelemetryReceived(const proto::router::HostTeleme
     const QJsonObject update = doc.object().value("update").toObject();
     if (!update.isEmpty())
     {
-        edit_server_->setText(update.value("address").toString());
+        const QString address = update.value("address").toString();
+        edit_server_->setText(address);
         check_auto_update_->setChecked(update.value("auto_update").toBool());
         const int frequency_index =
             combo_frequency_->findData(update.value("check_frequency").toInt(7));
@@ -185,6 +207,7 @@ void RouterHostConfigDialog::onTelemetryReceived(const proto::router::HostTeleme
         const QString key = update.value("public_key").toString();
         if (!key.isEmpty())
             edit_public_key_->setText(key);
+        selectPresetForServer(address);
     }
 
     label_status_->setText(tr("Current settings loaded."));
@@ -251,13 +274,32 @@ void RouterHostConfigDialog::applyResult(const proto::router::HostResult& result
 //--------------------------------------------------------------------------------------------------
 void RouterHostConfigDialog::applyOriginalServerPreset()
 {
-    edit_server_->setText(QString::fromLatin1(kOriginalUpdateServer));
-    edit_public_key_->setText(QString::fromLatin1(kOriginalUpdatePublicKey));
+    const QSignalBlocker server_blocker(edit_server_);
+    const QSignalBlocker key_blocker(edit_public_key_);
+    applyUpdateServerPreset(kOriginalUpdateServerPreset, edit_server_, edit_public_key_);
+    selectCustomPreset();
 }
 
 //--------------------------------------------------------------------------------------------------
 void RouterHostConfigDialog::clearServerAndKey()
 {
+    const QSignalBlocker server_blocker(edit_server_);
+    const QSignalBlocker key_blocker(edit_public_key_);
     edit_server_->clear();
     edit_public_key_->clear();
+    selectCustomPreset();
+}
+
+//--------------------------------------------------------------------------------------------------
+void RouterHostConfigDialog::selectPresetForServer(const QString& server)
+{
+    const QSignalBlocker blocker(combo_preset_);
+    combo_preset_->setCurrentIndex(presetIndexForServer(server));
+}
+
+//--------------------------------------------------------------------------------------------------
+void RouterHostConfigDialog::selectCustomPreset()
+{
+    const QSignalBlocker blocker(combo_preset_);
+    combo_preset_->setCurrentIndex(kCustomUpdateServerPreset);
 }

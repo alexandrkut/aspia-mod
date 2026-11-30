@@ -22,11 +22,12 @@
 #include <QLineEdit>
 #include <QPushButton>
 #include <QMessageBox>
+#include <QSignalBlocker>
 #include <QUrl>
 #include <QVBoxLayout>
 
 #include "common/desktop/msg_box.h"
-#include "client/desktop/management/update_server_presets.h"
+#include "common/desktop/update_server_presets.h"
 
 namespace {
 
@@ -67,6 +68,10 @@ RouterHostBulkConfigDialog::RouterHostBulkConfigDialog(const QString& fleet_summ
     auto* form = new QFormLayout();
     layout->addLayout(form);
 
+    combo_preset_ = new QComboBox(this);
+    fillUpdateServerPresetCombo(combo_preset_);
+    form->addRow(tr("Preset:"), combo_preset_);
+
     check_server_ = new QCheckBox(tr("Update server:"), this);
     edit_server_ = new QLineEdit(this);
     edit_server_->setPlaceholderText(tr("https://... (empty = default)"));
@@ -76,6 +81,23 @@ RouterHostBulkConfigDialog::RouterHostBulkConfigDialog(const QString& fleet_summ
     edit_key_ = new QLineEdit(this);
     edit_key_->setPlaceholderText(tr("32 bytes hex (empty = default)"));
     form->addRow(check_key_, edit_key_);
+
+    connect(combo_preset_, QOverload<int>::of(&QComboBox::currentIndexChanged),
+            this, [this](int index)
+    {
+        if (index == kCustomUpdateServerPreset)
+            return;
+
+        QSignalBlocker server_blocker(edit_server_);
+        QSignalBlocker key_blocker(edit_key_);
+        applyUpdateServerPreset(index, edit_server_, edit_key_);
+        check_server_->setChecked(true);
+        check_key_->setChecked(true);
+    });
+
+    // A manually entered address or key is no preset anymore.
+    connect(edit_server_, &QLineEdit::textEdited, this, [this]() { selectCustomPreset(); });
+    connect(edit_key_, &QLineEdit::textEdited, this, [this]() { selectCustomPreset(); });
 
     check_channel_ = new QCheckBox(tr("Channel:"), this);
     combo_channel_ = new QComboBox(this);
@@ -193,18 +215,32 @@ void RouterHostBulkConfigDialog::onButtonClicked(QAbstractButton* button)
 void RouterHostBulkConfigDialog::applyOriginalServerPreset()
 {
     check_server_->setChecked(true);
-    edit_server_->setText(QString::fromLatin1(kOriginalUpdateServer));
     check_key_->setChecked(true);
-    edit_key_->setText(QString::fromLatin1(kOriginalUpdatePublicKey));
+
+    QSignalBlocker server_blocker(edit_server_);
+    QSignalBlocker key_blocker(edit_key_);
+    applyUpdateServerPreset(kOriginalUpdateServerPreset, edit_server_, edit_key_);
+    selectCustomPreset();
 }
 
 //--------------------------------------------------------------------------------------------------
 void RouterHostBulkConfigDialog::clearServerAndKey()
 {
     check_server_->setChecked(true);
-    edit_server_->clear();
     check_key_->setChecked(true);
+
+    QSignalBlocker server_blocker(edit_server_);
+    QSignalBlocker key_blocker(edit_key_);
+    edit_server_->clear();
     edit_key_->clear();
+    selectCustomPreset();
+}
+
+//--------------------------------------------------------------------------------------------------
+void RouterHostBulkConfigDialog::selectCustomPreset()
+{
+    QSignalBlocker blocker(combo_preset_);
+    combo_preset_->setCurrentIndex(kCustomUpdateServerPreset);
 }
 
 //--------------------------------------------------------------------------------------------------

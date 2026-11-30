@@ -1816,6 +1816,30 @@
         <source>Export the users of this host</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../host/ui/config_dialog.ui" line="108"/>
+        <source>Preset:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.ui" line="191"/>
+        <source>Original Aspia server</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.cc" line="177"/>
+        <source>Switch to the original update server</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.cc" line="178"/>
+        <source>The host will check for updates at https://aspia.org/updates using the public key of the original Aspia.
+
+Updates from our server will no longer be offered.
+When the original Aspia releases a version newer than the installed one, the host will update to the original build; host settings and ID are kept.
+This is a one-way switch: to return to the mod, the server and key must be entered again, and the host may need reinstalling.</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>ConnectConfirmDialog</name>
@@ -7704,6 +7728,11 @@ Hosts to be changed: %1.</source>
         <source>A public key without a server is not allowed.</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="73"/>
+        <source>Preset:</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>RouterHostBulkDialog</name>
@@ -8049,6 +8078,11 @@ Clear the server and key?</source>
     <message>
         <location filename="../client/desktop/management/router_host_config_dialog.cc" line="247"/>
         <source>Failed to apply: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="72"/>
+        <source>Preset:</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -10391,6 +10425,35 @@ Sections: %2. Users in file: %3.</source>
     <message>
         <location filename="../client/desktop/settings_tab.ui" line="304"/>
         <source>Export Preconfigured QS Client</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.ui" line="1134"/>
+        <source>Preset:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.ui" line="1201"/>
+        <source>Original Aspia server</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.cc" line="1095"/>
+        <source>Switch to the original update server</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.cc" line="1099"/>
+        <source>The client will check for updates at https://aspia.org/updates using the public key of the original Aspia.
+
+Updates from our server will no longer be offered.
+When the original Aspia releases a version newer than the installed one, the client will update to the original build; client settings are kept.
+This is a one-way switch: to return to the mod, the server and key must be entered again.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/settings_tab.cc" line="1132"/>
+        <source>Failed to save the update server.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -15664,6 +15727,11 @@ Ta bort databasen?</translation>
         <source>Failed to save the update server.</source>
         <translation>Det gick inte att spara uppdateringsservern.</translation>
     </message>
+    <message>
+        <location filename="../client/desktop/update_server_dialog.ui" line="25"/>
+        <source>Preset:</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>UpdateWidget</name>
@@ -16125,6 +16193,24 @@ Ta bort databasen?</translation>
         <location filename="../client/workers/video_worker.cc" line="48"/>
         <source>An error occurred while writing the recording.</source>
         <translation>Ett fel uppstod vid skrivning av inspelningen.</translation>
+    </message>
+</context>
+<context>
+    <name>UpdateServerPresets</name>
+    <message>
+        <location filename="../common/desktop/update_server_presets.cc" line="147"/>
+        <source>Main server (aspia.kn1ght.ru)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../common/desktop/update_server_presets.cc" line="149"/>
+        <source>GitHub Pages mirror</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../common/desktop/update_server_presets.cc" line="151"/>
+        <source>Custom server...</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>

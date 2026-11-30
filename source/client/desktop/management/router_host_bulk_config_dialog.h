@@ -51,7 +51,9 @@ private:
     bool validate() const;
     void applyOriginalServerPreset();
     void clearServerAndKey();
+    void selectCustomPreset();
 
+    QComboBox* combo_preset_ = nullptr;
     QCheckBox* check_server_ = nullptr;
     QLineEdit* edit_server_ = nullptr;
     QCheckBox* check_key_ = nullptr;

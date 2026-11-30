@@ -71,6 +71,7 @@ if (APPLE)
 endif()
 
 list(APPEND SOURCE_COMMON_TESTS
+    desktop/update_server_presets_unittest.cc
     file_depacketizer_unittest.cc
     file_packetizer_unittest.cc
     tests_main.cc)

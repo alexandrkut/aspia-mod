@@ -70,6 +70,7 @@
 #include "common/desktop/msg_box.h"
 #include "common/desktop/no_wheel_combo_filter.h"
 #include "common/desktop/update_dialog.h"
+#include "common/desktop/update_server_presets.h"
 #include "proto/peer.h"
 #endif // defined(Q_OS_ANDROID)
 
@@ -292,6 +293,25 @@ int main(int argc, char* argv[])
 
             if (update_server)
             {
+                // The preset form is used by the settings tab of an unprivileged client: it must
+                // write the address and the key without showing a dialog of its own.
+                if (argc == 4)
+                {
+                    const QString preset_name = option_value(argv[3], "--preset=");
+                    const int preset = presetIndexFromName(preset_name);
+                    if (preset < 0)
+                    {
+                        LOG(ERROR) << "Invalid update server preset argument";
+                        return 2;
+                    }
+
+                    SystemSettings settings;
+                    settings.setUpdateServer(presetServer(preset));
+                    settings.setUpdatePublicKey(
+                        QByteArray::fromHex(presetPublicKey(preset).toLatin1()));
+                    return settings.sync() ? 0 : 1;
+                }
+
                 UpdateServerDialog dialog;
                 return dialog.exec() == QDialog::Accepted ? 0 : 1;
             }

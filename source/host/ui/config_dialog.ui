@@ -101,6 +101,24 @@
            </layout>
           </item>
           <item>
+           <layout class="QHBoxLayout" name="layout_update_preset">
+            <item>
+             <widget class="QLabel" name="label_update_server_preset">
+              <property name="text">
+               <string>Preset:</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QComboBox" name="combobox_update_server_preset">
+              <property name="sizeAdjustPolicy">
+               <enum>QComboBox::SizeAdjustPolicy::AdjustToContents</enum>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
            <layout class="QHBoxLayout" name="layout_update_server">
             <item>
              <widget class="QLabel" name="label_update_server">
@@ -166,6 +184,13 @@
                </size>
               </property>
              </spacer>
+            </item>
+            <item>
+             <widget class="QPushButton" name="button_original_update_server">
+              <property name="text">
+               <string>Original Aspia server</string>
+              </property>
+             </widget>
             </item>
             <item>
              <widget class="QPushButton" name="button_check_updates">

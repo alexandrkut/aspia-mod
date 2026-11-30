@@ -20,9 +20,11 @@
 
 #include <QCheckBox>
 #include <QCollator>
+#include <QComboBox>
 #include <QDir>
 #include <QFileDialog>
 #include <QMenu>
+#include <QSignalBlocker>
 #include <QStandardPaths>
 #include <QTimer>
 #include <QTranslator>
@@ -39,6 +41,7 @@
 #include "base/peer/user.h"
 #include "common/desktop/msg_box.h"
 #include "common/desktop/update_dialog.h"
+#include "common/desktop/update_server_presets.h"
 #include "host/database.h"
 #include "host/host_storage.h"
 #include "host/screen_capturer.h"
@@ -155,6 +158,43 @@ ConfigDialog::ConfigDialog(QWidget* parent)
     ui->combobox_update_channel->addItem(tr("Beta"), kBetaUpdateChannel);
     ui->combobox_update_channel->addItem(tr("Alpha"), kAlphaUpdateChannel);
 
+    fillUpdateServerPresetCombo(ui->combobox_update_server_preset);
+    connect(ui->combobox_update_server_preset,
+            QOverload<int>::of(&QComboBox::currentIndexChanged),
+            this, [this](int index)
+    {
+        if (index == kCustomUpdateServerPreset)
+            return;
+
+        QSignalBlocker server_blocker(ui->edit_update_server);
+        QSignalBlocker key_blocker(ui->edit_update_public_key);
+        applyUpdateServerPreset(index, ui->edit_update_server, ui->edit_update_public_key);
+    });
+
+    connect(ui->button_original_update_server, &QPushButton::clicked, this, [this]()
+    {
+        MsgBox box(QMessageBox::Question,
+                   tr("Switch to the original update server"),
+                   tr("The host will check for updates at https://aspia.org/updates using the "
+                      "public key of the original Aspia.\n\n"
+                      "Updates from our server will no longer be offered.\n"
+                      "When the original Aspia releases a version newer than the installed one, "
+                      "the host will update to the original build; host settings and ID are kept.\n"
+                      "This is a one-way switch: to return to the mod, the server and key must be "
+                      "entered again, and the host may need reinstalling."),
+                   QMessageBox::Yes | QMessageBox::No, this);
+        box.setDefaultButton(QMessageBox::No);
+        if (box.exec() != QMessageBox::Yes)
+            return;
+
+        QSignalBlocker server_blocker(ui->edit_update_server);
+        QSignalBlocker key_blocker(ui->edit_update_public_key);
+        applyUpdateServerPreset(kOriginalUpdateServerPreset, ui->edit_update_server,
+                                ui->edit_update_public_key);
+        selectCustomPreset();
+        onConfigChanged();
+    });
+
     connect(ui->combobox_update_check_freq, QOverload<int>::of(&QComboBox::currentIndexChanged),
             this, [this](int /* index */)
     {
@@ -177,6 +217,10 @@ ConfigDialog::ConfigDialog(QWidget* parent)
 
     connect(ui->edit_update_server, &QLineEdit::textChanged, this, &ConfigDialog::onConfigChanged);
     connect(ui->edit_update_public_key, &QLineEdit::textChanged, this, &ConfigDialog::onConfigChanged);
+
+    // A manually typed address or key is no preset anymore.
+    connect(ui->edit_update_server, &QLineEdit::textEdited, this, [this]() { selectCustomPreset(); });
+    connect(ui->edit_update_public_key, &QLineEdit::textEdited, this, [this]() { selectCustomPreset(); });
 
     connect(ui->button_check_updates, &QPushButton::clicked, this, [this]()
     {
@@ -996,6 +1040,8 @@ void ConfigDialog::reloadAll()
     ui->edit_update_server->setText(settings.updateServer());
     ui->edit_update_public_key->setText(QString::fromLatin1(settings.updatePublicKey().toHex()));
 
+    selectPresetForServer(settings.updateServer());
+
     switch (db.passwordProtectionState())
     {
         case Database::PasswordProtection::DISABLED:
@@ -1048,4 +1094,18 @@ void ConfigDialog::reloadUserList()
 
     ui->action_modify->setEnabled(false);
     ui->action_delete->setEnabled(false);
+}
+
+//--------------------------------------------------------------------------------------------------
+void ConfigDialog::selectPresetForServer(const QString& server)
+{
+    QSignalBlocker blocker(ui->combobox_update_server_preset);
+    ui->combobox_update_server_preset->setCurrentIndex(presetIndexForServer(server));
+}
+
+//--------------------------------------------------------------------------------------------------
+void ConfigDialog::selectCustomPreset()
+{
+    QSignalBlocker blocker(ui->combobox_update_server_preset);
+    ui->combobox_update_server_preset->setCurrentIndex(kCustomUpdateServerPreset);
 }
