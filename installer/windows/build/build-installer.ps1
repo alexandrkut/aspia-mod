@@ -188,7 +188,8 @@ try
     # The package replaces and reinstalls, so the page that asks whether to change, repair or
     # remove the product is not wanted: the transition from the maintenance welcome page to it is
     # removed, and the wizard goes to the confirmation of the install instead (the wxs files
-    # publish it). Windows Installer keeps the first dialog it is told to show only after all the
+    # publish it, together with the reinstall mode the confirmation takes its action button from).
+    # Windows Installer keeps the first dialog it is told to show only after all the
     # events of the control are published, and two of them make the result depend on the order
     # the rows happen to be stored in - so the stock row is deleted rather than overridden.
     $view = $database.OpenView(

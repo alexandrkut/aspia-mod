@@ -120,7 +120,12 @@
         <Publish Dialog="VerifyReadyDlg" Control="Back" Event="NewDialog" Value="LicenseAgreementDlg" Order="10">NOT Installed</Publish>
 
         <!-- The same for the wizard: the page that asks whether to change, repair or remove
-             is skipped, and the wizard goes straight to the confirmation of the install. -->
+             is skipped, and the wizard goes straight to the confirmation of the install.
+             The confirmation shows its action button by the mode property only, so the mode
+             is chosen here: the package rewrites its files, and the action that rewrites them
+             is the repair. Without it the confirmation has no action button at all. -->
+        <Publish Dialog="MaintenanceWelcomeDlg" Control="Next" Event="[WixUI_InstallMode]"
+                 Value="Repair" Order="1" />
         <Publish Dialog="MaintenanceWelcomeDlg" Control="Next" Event="NewDialog"
                  Value="VerifyReadyDlg" Order="2" />
 
