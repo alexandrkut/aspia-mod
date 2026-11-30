@@ -21,6 +21,7 @@
 #include <QAbstractButton>
 #include <QComboBox>
 #include <QLineEdit>
+#include <QPushButton>
 #include <QSignalBlocker>
 #include <QTimer>
 #include <QUrl>
@@ -79,6 +80,30 @@ UpdateServerDialog::UpdateServerDialog(QWidget* parent)
     connect(ui->edit_public_key, &QLineEdit::textEdited, this, [this]()
     {
         const QSignalBlocker blocker(ui->combobox_update_server_preset);
+        ui->combobox_update_server_preset->setCurrentIndex(kCustomUpdateServerPreset);
+    });
+
+    connect(ui->button_original_update_server, &QPushButton::clicked, this, [this]()
+    {
+        MsgBox box(QMessageBox::Question,
+                   tr("Switch to the original update server"),
+                   tr("The client will check for updates at https://aspia.org/updates using the "
+                      "public key of the original Aspia.\n\n"
+                      "Updates from our server will no longer be offered.\n"
+                      "When the original Aspia releases a version newer than the installed one, "
+                      "the client will update to the original build; client settings are kept.\n"
+                      "This is a one-way switch: to return to the mod, the server and key must be "
+                      "entered again."),
+                   QMessageBox::Yes | QMessageBox::No, this);
+        box.setDefaultButton(QMessageBox::No);
+        if (box.exec() != QMessageBox::Yes)
+            return;
+
+        // The original server is not a preset of the combo; the fields are saved by OK.
+        const QSignalBlocker server_blocker(ui->edit_server);
+        const QSignalBlocker key_blocker(ui->edit_public_key);
+        applyUpdateServerPreset(kOriginalUpdateServerPreset, ui->edit_server, ui->edit_public_key);
+        const QSignalBlocker combo_blocker(ui->combobox_update_server_preset);
         ui->combobox_update_server_preset->setCurrentIndex(kCustomUpdateServerPreset);
     });
 

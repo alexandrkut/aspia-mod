@@ -70,9 +70,9 @@ RouterHostBulkConfigDialog::RouterHostBulkConfigDialog(const QString& fleet_summ
 
     combo_preset_ = new QComboBox(this);
     fillUpdateServerPresetCombo(combo_preset_);
-    form->addRow(tr("Preset:"), combo_preset_);
+    form->addRow(tr("Update server:"), combo_preset_);
 
-    check_server_ = new QCheckBox(tr("Update server:"), this);
+    check_server_ = new QCheckBox(tr("Server address:"), this);
     edit_server_ = new QLineEdit(this);
     edit_server_->setPlaceholderText(tr("https://... (empty = default)"));
     form->addRow(check_server_, edit_server_);

@@ -69,11 +69,11 @@ RouterHostConfigDialog::RouterHostConfigDialog(qint64 host_id, QWidget* parent)
 
     combo_preset_ = new QComboBox(this);
     fillUpdateServerPresetCombo(combo_preset_);
-    layout->addRow(tr("Preset:"), combo_preset_);
+    layout->addRow(tr("Update server:"), combo_preset_);
 
     edit_server_ = new QLineEdit(this);
     edit_server_->setPlaceholderText(tr("https://... (empty = default)"));
-    layout->addRow(tr("Update server:"), edit_server_);
+    layout->addRow(tr("Server address:"), edit_server_);
 
     edit_public_key_ = new QLineEdit(this);
     edit_public_key_->setPlaceholderText(tr("32 bytes hex (empty = default)"));

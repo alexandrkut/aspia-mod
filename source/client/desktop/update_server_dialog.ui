@@ -22,7 +22,7 @@
      <item row="0" column="0">
       <widget class="QLabel" name="label_preset">
        <property name="text">
-        <string>Preset:</string>
+        <string>Update server:</string>
        </property>
       </widget>
      </item>
@@ -32,7 +32,7 @@
      <item row="1" column="0">
       <widget class="QLabel" name="label_server">
        <property name="text">
-        <string>Update server:</string>
+        <string>Server address:</string>
        </property>
       </widget>
      </item>
@@ -58,6 +58,13 @@
      </property>
      <property name="wordWrap">
       <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="button_original_update_server">
+     <property name="text">
+      <string>Original Aspia server</string>
      </property>
     </widget>
    </item>

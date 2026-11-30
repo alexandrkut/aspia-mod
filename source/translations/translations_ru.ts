@@ -1820,11 +1820,6 @@
         <translation>Выгружать пользователей этого хоста</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="108"/>
-        <source>Preset:</source>
-        <translation>Шаблон:</translation>
-    </message>
-    <message>
         <location filename="../host/ui/config_dialog.ui" line="191"/>
         <source>Original Aspia server</source>
         <translation>Оригинальный сервер Aspia</translation>
@@ -1846,6 +1841,11 @@ This is a one-way switch: to return to the mod, the server and key must be enter
 Обновления с нашего сервера больше не будут предлагаться.
 Когда оригинальная Aspia выпустит версию новее установленной, хост обновится до оригинальной сборки; настройки и ID хоста сохранятся.
 Это одностороннее переключение: чтобы вернуться к моду, нужно снова указать сервер и ключ, а хост, возможно, придётся переустановить.</translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.ui" line="126"/>
+        <source>Server address:</source>
+        <translation>Адрес сервера:</translation>
     </message>
 </context>
 <context>
@@ -7666,7 +7666,7 @@ Credentials replaced: %2</source>
         <translation>Настройка обновлений на хостах</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="70"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="73"/>
         <source>Update server:</source>
         <translation>Сервер обновлений:</translation>
     </message>
@@ -7791,9 +7791,9 @@ Hosts to be changed: %1.</source>
         <translation>Ключ без сервера недопустим.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="73"/>
-        <source>Preset:</source>
-        <translation>Шаблон:</translation>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="75"/>
+        <source>Server address:</source>
+        <translation>Адрес сервера:</translation>
     </message>
 </context>
 <context>
@@ -8018,7 +8018,7 @@ Detail: %1</source>
         <translation>https://... (пусто — по умолчанию)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="71"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="72"/>
         <source>Update server:</source>
         <translation>Сервер обновлений:</translation>
     </message>
@@ -8155,9 +8155,9 @@ Clear the server and key?</source>
         <translation>Не удалось применить: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="72"/>
-        <source>Preset:</source>
-        <translation>Шаблон:</translation>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="76"/>
+        <source>Server address:</source>
+        <translation>Адрес сервера:</translation>
     </message>
 </context>
 <context>
@@ -10524,39 +10524,6 @@ Sections: %2. Users in file: %3.</source>
         <location filename="../client/desktop/settings_tab.ui" line="304"/>
         <source>Export Preconfigured QS Client</source>
         <translation>Экспорт преднастроенного клиента QS</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.ui" line="1134"/>
-        <source>Preset:</source>
-        <translation>Шаблон:</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.ui" line="1201"/>
-        <source>Original Aspia server</source>
-        <translation>Оригинальный сервер Aspia</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1095"/>
-        <source>Switch to the original update server</source>
-        <translation>Переход на оригинальный сервер обновлений</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1099"/>
-        <source>The client will check for updates at https://aspia.org/updates using the public key of the original Aspia.
-
-Updates from our server will no longer be offered.
-When the original Aspia releases a version newer than the installed one, the client will update to the original build; client settings are kept.
-This is a one-way switch: to return to the mod, the server and key must be entered again.</source>
-        <translation>Клиент будет проверять обновления по https://aspia.org/updates с публичным ключом оригинальной Aspia.
-
-Обновления с нашего сервера больше не будут предлагаться.
-Когда оригинальная Aspia выпустит версию новее установленной, клиент обновится до оригинальной сборки; настройки клиента сохранятся.
-Это одностороннее переключение: чтобы вернуться к моду, нужно снова указать сервер и ключ.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1132"/>
-        <source>Failed to save the update server.</source>
-        <translation>Не удалось сохранить сервер обновлений.</translation>
     </message>
 </context>
 <context>
@@ -15842,9 +15809,32 @@ Delete the database?</source>
         <translation>Не удалось сохранить настройки сервера обновлений.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="25"/>
-        <source>Preset:</source>
-        <translation>Шаблон:</translation>
+        <location filename="../client/desktop/update_server_dialog.ui" line="35"/>
+        <source>Server address:</source>
+        <translation>Адрес сервера:</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/update_server_dialog.ui" line="67"/>
+        <source>Original Aspia server</source>
+        <translation>Оригинальный сервер Aspia</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/update_server_dialog.cc" line="89"/>
+        <source>Switch to the original update server</source>
+        <translation>Переход на оригинальный сервер обновлений</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/update_server_dialog.cc" line="90"/>
+        <source>The client will check for updates at https://aspia.org/updates using the public key of the original Aspia.
+
+Updates from our server will no longer be offered.
+When the original Aspia releases a version newer than the installed one, the client will update to the original build; client settings are kept.
+This is a one-way switch: to return to the mod, the server and key must be entered again.</source>
+        <translation>Клиент будет проверять обновления по https://aspia.org/updates с публичным ключом оригинальной Aspia.
+
+Обновления с нашего сервера больше не будут предлагаться.
+Когда оригинальная Aspia выпустит версию новее установленной, клиент обновится до оригинальной сборки; настройки клиента сохранятся.
+Это одностороннее переключение: чтобы вернуться к моду, нужно снова указать сервер и ключ.</translation>
     </message>
 </context>
 <context>

@@ -1814,11 +1814,6 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="108"/>
-        <source>Preset:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../host/ui/config_dialog.ui" line="191"/>
         <source>Original Aspia server</source>
         <translation type="unfinished"></translation>
@@ -1835,6 +1830,11 @@
 Updates from our server will no longer be offered.
 When the original Aspia releases a version newer than the installed one, the host will update to the original build; host settings and ID are kept.
 This is a one-way switch: to return to the mod, the server and key must be entered again, and the host may need reinstalling.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../host/ui/config_dialog.ui" line="126"/>
+        <source>Server address:</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7581,7 +7581,7 @@ Credentials replaced: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="70"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="73"/>
         <source>Update server:</source>
         <translation type="unfinished">更新伺服器：</translation>
     </message>
@@ -7696,8 +7696,8 @@ Hosts to be changed: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="73"/>
-        <source>Preset:</source>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="75"/>
+        <source>Server address:</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -7918,7 +7918,7 @@ Detail: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="71"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="72"/>
         <source>Update server:</source>
         <translation type="unfinished">更新伺服器：</translation>
     </message>
@@ -8047,8 +8047,8 @@ Clear the server and key?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="72"/>
-        <source>Preset:</source>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="76"/>
+        <source>Server address:</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -10368,35 +10368,6 @@ Sections: %2. Users in file: %3.</source>
     <message>
         <location filename="../client/desktop/settings_tab.ui" line="304"/>
         <source>Export Preconfigured QS Client</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.ui" line="1134"/>
-        <source>Preset:</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.ui" line="1201"/>
-        <source>Original Aspia server</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1095"/>
-        <source>Switch to the original update server</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1099"/>
-        <source>The client will check for updates at https://aspia.org/updates using the public key of the original Aspia.
-
-Updates from our server will no longer be offered.
-When the original Aspia releases a version newer than the installed one, the client will update to the original build; client settings are kept.
-This is a one-way switch: to return to the mod, the server and key must be entered again.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1132"/>
-        <source>Failed to save the update server.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -15663,8 +15634,27 @@ Delete the database?</source>
         <translation>無法儲存更新伺服器。</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="25"/>
-        <source>Preset:</source>
+        <location filename="../client/desktop/update_server_dialog.ui" line="35"/>
+        <source>Server address:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/update_server_dialog.ui" line="67"/>
+        <source>Original Aspia server</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/update_server_dialog.cc" line="89"/>
+        <source>Switch to the original update server</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/update_server_dialog.cc" line="90"/>
+        <source>The client will check for updates at https://aspia.org/updates using the public key of the original Aspia.
+
+Updates from our server will no longer be offered.
+When the original Aspia releases a version newer than the installed one, the client will update to the original build; client settings are kept.
+This is a one-way switch: to return to the mod, the server and key must be entered again.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
