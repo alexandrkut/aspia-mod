@@ -515,6 +515,8 @@ int main(int argc, char* argv[])
     if (isMigrationNeeded())
         doMigration();
 
+    Settings::load();
+
     application.addWorker(std::make_unique<ClientWorker>());
     application.addWorker(std::make_unique<EmailWorker>());
     application.addWorker(std::make_unique<HostWorker>());

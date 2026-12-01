@@ -81,8 +81,6 @@ public:
 
     void sendMessage(quint8 channel_id, const QByteArray& message);
 
-    void setStunInfo(quint16 port);
-
     bool isTwoFactorCompleted() const { return two_factor_completed_; }
     bool isSyncUsed() const { return sync_storage_.isValid(); }
 
@@ -164,7 +162,6 @@ private:
     TimePoint start_time_;
 
     TcpChannel* tcp_channel_ = nullptr;
-    quint16 stun_port_ = 0;
 
     TwoFactorHandler two_factor_;
     bool two_factor_completed_ = false;
