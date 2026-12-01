@@ -198,6 +198,33 @@ try
     $view.Execute()
     $view.Close()
 
+    # The confirmation shows its action button by WixUI_InstallMode. The mode is normally
+    # chosen on the page that the installer skips above, so the button stays hidden and the
+    # page looks empty on a reinstall. Show the repair action for an installed product while
+    # no other mode has been chosen; the standard repair path keeps working as before.
+    $repairCondition = '(Installed AND NOT WixUI_InstallMode) OR WixUI_InstallMode = "Repair"'
+    $repairRows = @(
+        @('Repair', 'Show'),
+        @('Repair', 'Enable'),
+        @('Repair', 'Default'),
+        @('RepairTitle', 'Show'),
+        @('RepairText', 'Show')
+    )
+    foreach ($row in $repairRows)
+    {
+        $delete = $database.OpenView(
+            "DELETE FROM ``ControlCondition`` WHERE ``Dialog_``='VerifyReadyDlg' " +
+            "AND ``Control_``='$($row[0])' AND ``Action``='$($row[1])'")
+        $delete.Execute()
+        $delete.Close()
+
+        $insert = $database.OpenView(
+            "INSERT INTO ``ControlCondition`` (``Dialog_``, ``Control_``, ``Action``, ``Condition``) " +
+            "VALUES ('VerifyReadyDlg', '$($row[0])', '$($row[1])', '$repairCondition')")
+        $insert.Execute()
+        $insert.Close()
+    }
+
     $database.Commit()
 
     [System.Runtime.InteropServices.Marshal]::ReleaseComObject($database) | Out-Null
