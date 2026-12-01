@@ -45,6 +45,7 @@ const QByteArray kWhiteListKey = "white_list"_ba;
 constexpr auto kWhiteListSeparator = ',';
 
 constexpr quint16 kDefaultAccessLogDays = 45;
+constexpr quint16 kDefaultDeviceTokenDays = 14;
 
 constexpr quint16 kDefaultSmtpPort = 587;
 constexpr Settings::SmtpSecurity kDefaultSmtpSecurity = Settings::SmtpSecurity::STARTTLS;
@@ -151,6 +152,7 @@ void Settings::reset()
     setTwoFactorForManager(true);
     setTwoFactorForOperator(true);
     setAccessLogDays(kDefaultAccessLogDays);
+    setDeviceTokenDays(kDefaultDeviceTokenDays);
     setSmtpServer(QString());
     setSmtpPort(kDefaultSmtpPort);
     setSmtpSecurity(kDefaultSmtpSecurity);
@@ -422,6 +424,26 @@ bool Settings::isTwoFactorEnabledFor(quint32 session_type) const
             LOG(WARNING) << "Unknown role " << session_type << ". The second factor stays required";
             return true;
     }
+}
+
+//--------------------------------------------------------------------------------------------------
+void Settings::setDeviceTokenDays(quint16 days)
+{
+    ini_.setUInt16Value(kRouterSection, "device_token_days", days);
+}
+
+//--------------------------------------------------------------------------------------------------
+quint16 Settings::deviceTokenDays() const
+{
+    static constexpr qint64 kMinDeviceTokenDays = 1;
+    static constexpr qint64 kMaxDeviceTokenDays = 30;
+
+    const qint64 days = ini_.int64Value(kRouterSection, "device_token_days", kDefaultDeviceTokenDays);
+    const qint64 clamped = std::clamp(days, kMinDeviceTokenDays, kMaxDeviceTokenDays);
+    if (clamped != days)
+        LOG(WARNING) << "Device token days" << days << "out of range, using" << clamped;
+
+    return static_cast<quint16>(clamped);
 }
 
 //--------------------------------------------------------------------------------------------------
