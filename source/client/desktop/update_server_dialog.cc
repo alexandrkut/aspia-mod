@@ -63,7 +63,14 @@ UpdateServerDialog::UpdateServerDialog(QWidget* parent)
             this, [this](int index)
     {
         if (index == kCustomUpdateServerPreset)
+        {
+            // A custom server is typed from scratch: drop the values of the previous preset.
+            const QSignalBlocker server_blocker(ui->edit_server);
+            const QSignalBlocker key_blocker(ui->edit_public_key);
+            ui->edit_server->clear();
+            ui->edit_public_key->clear();
             return;
+        }
 
         // A preset fills both fields at once; the fields must not report that as a manual edit.
         const QSignalBlocker server_blocker(ui->edit_server);

@@ -164,7 +164,14 @@ ConfigDialog::ConfigDialog(QWidget* parent)
             this, [this](int index)
     {
         if (index == kCustomUpdateServerPreset)
+        {
+            // A custom server is typed from scratch: drop the values of the previous preset.
+            QSignalBlocker server_blocker(ui->edit_update_server);
+            QSignalBlocker key_blocker(ui->edit_update_public_key);
+            ui->edit_update_server->clear();
+            ui->edit_update_public_key->clear();
             return;
+        }
 
         QSignalBlocker server_blocker(ui->edit_update_server);
         QSignalBlocker key_blocker(ui->edit_update_public_key);

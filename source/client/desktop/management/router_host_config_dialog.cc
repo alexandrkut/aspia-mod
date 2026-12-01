@@ -83,7 +83,14 @@ RouterHostConfigDialog::RouterHostConfigDialog(qint64 host_id, QWidget* parent)
             this, [this](int index)
     {
         if (index == kCustomUpdateServerPreset)
+        {
+            // A custom server is typed from scratch: drop the values of the previous preset.
+            const QSignalBlocker server_blocker(edit_server_);
+            const QSignalBlocker key_blocker(edit_public_key_);
+            edit_server_->clear();
+            edit_public_key_->clear();
             return;
+        }
 
         // Filling the fields must not be taken for a manual edit that switches the combo back.
         const QSignalBlocker server_blocker(edit_server_);

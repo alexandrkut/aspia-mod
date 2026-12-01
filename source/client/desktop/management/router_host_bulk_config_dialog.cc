@@ -86,7 +86,15 @@ RouterHostBulkConfigDialog::RouterHostBulkConfigDialog(const QString& fleet_summ
             this, [this](int index)
     {
         if (index == kCustomUpdateServerPreset)
+        {
+            // A custom server is typed from scratch: drop the values of the previous preset.
+            // The "change" checkboxes stay as they are; only the text fields are cleared.
+            QSignalBlocker server_blocker(edit_server_);
+            QSignalBlocker key_blocker(edit_key_);
+            edit_server_->clear();
+            edit_key_->clear();
             return;
+        }
 
         QSignalBlocker server_blocker(edit_server_);
         QSignalBlocker key_blocker(edit_key_);
