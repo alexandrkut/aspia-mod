@@ -48,7 +48,6 @@ public:
     bool confirmClose() final;
 
 signals:
-    void sig_desktopConfigChanged();
     void sig_lockTimeoutChanged();
     void sig_hostsPerPageChanged(qint64 page_size);
     void sig_routerChanged();
@@ -68,13 +67,6 @@ private slots:
     void onProxyTypeChanged();
     void onAutoUnlockToggled();
     void onSaveGeneral();
-    void onProfileChanged();
-    void onAddProfile();
-    void onRenameProfile();
-    void onDeleteProfile();
-    void onProfilesChanged();
-    void onDesktopFeatureChanged();
-    void onSelectRecordingPath();
     void onHostsPerPageChanged();
     void onMcpEnabledChanged();
     void onMcpAutoConfirmChanged();
@@ -100,18 +92,11 @@ private:
     bool saveRouter(RouterConfig router);
     void showRouterError(QLineEdit* edit, const QString& message);
     void updateRouterFields();
-    void loadProfileList(qint64 profile_id, bool warn);
-    void reloadProfiles(qint64 profile_id, bool warn = true);
-    void showProfile(bool warn = true);
-    ProfileConfig profileFromUi() const;
-    QString askProfileName(const QString& title, const QString& name, qint64 own_profile_id);
-    void saveProfile();
 
     std::unique_ptr<Ui::SettingsTab> ui;
     QButtonGroup* category_group_ = nullptr;
     QButtonGroup* mcp_session_types_ = nullptr;
     bool router_changed_ = false;
-    qint64 profile_modify_time_ = 0;
 
     Q_DISABLE_COPY_MOVE(SettingsTab)
 };

@@ -93,6 +93,7 @@ private slots:
     void onAfterThemeChanged();
     void onQuickConnect();
     void onCredentials();
+    void onProfiles();
     void onSettings();
     void onChangeDatabase();
     void onLock();
@@ -113,6 +114,7 @@ private slots:
     void onMcpConnector(bool enable);
     void onMcpClientsChanged(const QStringList& clients);
     void onLockRequested();
+    void onDesktopConfigChanged();
 
 private:
     // What a host named on the command line resolves to in the local address book.
