@@ -510,7 +510,7 @@ void InputInjectorWin::injectKey(const proto::input::KeyEvent& event)
     {
         pressed_keys_.insert(event.usb_keycode());
 
-        if (event.usb_keycode() == kUsbCodeDelete && isCtrlAndAltPressed())
+        if (event.usb_keycode() == KeycodeConverter::kUsbDelete && isCtrlAndAltPressed())
         {
             LOG(INFO) << "CTRL+ALT+DEL detected";
             injectSAS();
