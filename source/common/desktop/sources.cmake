@@ -20,6 +20,8 @@ collect_sources(SOURCE_COMMON_DESKTOP
     about_dialog.cc
     about_dialog.h
     about_dialog.ui
+    combo_box_shadow.cc
+    combo_box_shadow.h
     chat_status_message.cc
     chat_status_message.h
     chat_status_message.ui

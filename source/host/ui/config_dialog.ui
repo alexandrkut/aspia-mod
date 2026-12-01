@@ -110,7 +110,7 @@
              </widget>
             </item>
             <item>
-             <widget class="QComboBox" name="combobox_update_server_preset">
+             <widget class="ComboBoxShadow" name="combobox_update_server_preset">
               <property name="sizeAdjustPolicy">
                <enum>QComboBox::SizeAdjustPolicy::AdjustToContents</enum>
               </property>
@@ -802,6 +802,11 @@
   </action>
  </widget>
  <customwidgets>
+   <customwidget>
+    <class>ComboBoxShadow</class>
+    <extends>QComboBox</extends>
+    <header>common/desktop/combo_box_shadow.h</header>
+   </customwidget>
   <customwidget>
    <class>DialogButtonBox</class>
    <extends>QDialogButtonBox</extends>

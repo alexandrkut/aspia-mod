@@ -28,8 +28,9 @@ class HostTelemetryResult;
 class QComboBox;
 class QLineEdit;
 class QCheckBox;
-class QComboBox;
 class QLabel;
+
+class ComboBoxShadow;
 
 class RouterHostConfigDialog final : public QDialog
 {
@@ -54,7 +55,7 @@ private:
 
     qint64 host_id_ = 0;
 
-    QComboBox* combo_preset_ = nullptr;
+    ComboBoxShadow* combo_preset_ = nullptr;
     QLineEdit* edit_server_ = nullptr;
     QLineEdit* edit_public_key_ = nullptr;
     QComboBox* combo_channel_ = nullptr;

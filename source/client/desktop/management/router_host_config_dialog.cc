@@ -31,6 +31,7 @@
 #include "base/logging.h"
 #include "client/router/router_controller.h"
 #include "client/router/router_session.h"
+#include "common/desktop/combo_box_shadow.h"
 #include "common/desktop/msg_box.h"
 #include "common/desktop/update_server_presets.h"
 #include "proto/router_admin.h"
@@ -67,7 +68,7 @@ RouterHostConfigDialog::RouterHostConfigDialog(qint64 host_id, QWidget* parent)
 
     auto* layout = new QFormLayout(this);
 
-    combo_preset_ = new QComboBox(this);
+    combo_preset_ = new ComboBoxShadow(this);
     fillUpdateServerPresetCombo(combo_preset_);
     layout->addRow(tr("Update server:"), combo_preset_);
 

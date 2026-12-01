@@ -20,7 +20,8 @@ class QAbstractButton;
 class QCheckBox;
 class QComboBox;
 class QLineEdit;
-class QComboBox;
+
+class ComboBoxShadow;
 
 // Bulk update-server settings: uniform values for the fleet, but every field has its own
 // "change" checkbox. Unchecked fields are omitted from the params, so hosts keep them.
@@ -53,7 +54,7 @@ private:
     void clearServerAndKey();
     void selectCustomPreset();
 
-    QComboBox* combo_preset_ = nullptr;
+    ComboBoxShadow* combo_preset_ = nullptr;
     QCheckBox* check_server_ = nullptr;
     QLineEdit* edit_server_ = nullptr;
     QCheckBox* check_key_ = nullptr;

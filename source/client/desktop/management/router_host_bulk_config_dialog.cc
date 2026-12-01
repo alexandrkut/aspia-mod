@@ -26,6 +26,7 @@
 #include <QUrl>
 #include <QVBoxLayout>
 
+#include "common/desktop/combo_box_shadow.h"
 #include "common/desktop/msg_box.h"
 #include "common/desktop/update_server_presets.h"
 
@@ -68,7 +69,7 @@ RouterHostBulkConfigDialog::RouterHostBulkConfigDialog(const QString& fleet_summ
     auto* form = new QFormLayout();
     layout->addLayout(form);
 
-    combo_preset_ = new QComboBox(this);
+    combo_preset_ = new ComboBoxShadow(this);
     fillUpdateServerPresetCombo(combo_preset_);
     form->addRow(tr("Update server:"), combo_preset_);
 
