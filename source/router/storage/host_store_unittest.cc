@@ -701,7 +701,7 @@ TEST_F(HostStoreTest, MembershipPrimaryFollowsTheFirstAdded)
 
     // The host is listed in both workspaces.
     proto::router::HostList in_second;
-    hosts_.list(ws2, -1, 0, proto::router::kMaxHostPageSize, &in_second);
+    hosts_.list(ws2, -1, proto::router::HostSort(), 0, proto::router::kMaxHostPageSize, &in_second);
     ASSERT_EQ(in_second.error_code(), proto::router::kErrorOk);
     EXPECT_EQ(in_second.host_size(), 1);
 
@@ -747,7 +747,7 @@ TEST_F(HostStoreTest, RemovingAWorkspaceKeepsHostsOfTheOthers)
     EXPECT_EQ(remaining[0], ws2);
 
     proto::router::HostList still_listed;
-    hosts_.list(ws2, -1, 0, proto::router::kMaxHostPageSize, &still_listed);
+    hosts_.list(ws2, -1, proto::router::HostSort(), 0, proto::router::kMaxHostPageSize, &still_listed);
     ASSERT_EQ(still_listed.error_code(), proto::router::kErrorOk);
     EXPECT_EQ(still_listed.host_size(), 1);
 }
@@ -778,7 +778,7 @@ TEST_F(HostStoreTest, RemovingAGroupClearsOnlyItsWorkspace)
     EXPECT_EQ(stored.group_id(), 0);
 
     proto::router::HostList in_other_group;
-    hosts_.list(ws2, group2, 0, proto::router::kMaxHostPageSize, &in_other_group);
+    hosts_.list(ws2, group2, proto::router::HostSort(), 0, proto::router::kMaxHostPageSize, &in_other_group);
     ASSERT_EQ(in_other_group.error_code(), proto::router::kErrorOk);
     EXPECT_EQ(in_other_group.host_size(), 1);
 }
@@ -814,7 +814,7 @@ TEST_F(HostStoreTest, ModifyHostSynchronizesTheMembershipList)
     EXPECT_EQ(findHost(host_id).workspace_id(), ws1);
 
     proto::router::HostList dropped_scope;
-    hosts_.list(ws2, -1, 0, proto::router::kMaxHostPageSize, &dropped_scope);
+    hosts_.list(ws2, -1, proto::router::HostSort(), 0, proto::router::kMaxHostPageSize, &dropped_scope);
     EXPECT_EQ(dropped_scope.host_size(), 0);
 }
 
@@ -837,7 +837,8 @@ TEST_F(HostStoreTest, HostListAttachesEveryMembership)
     ASSERT_EQ(hosts_.addMembership(host_id, ws2, group2), proto::router::kErrorOk);
 
     proto::router::HostList list;
-    hosts_.list(proto::router::HostFilter(), 0, proto::router::kMaxHostPageSize, &list);
+    hosts_.list(proto::router::HostFilter(), proto::router::HostSort(), 0,
+        proto::router::kMaxHostPageSize, &list);
     ASSERT_EQ(list.error_code(), proto::router::kErrorOk);
     ASSERT_EQ(list.host_size(), 1);
 
