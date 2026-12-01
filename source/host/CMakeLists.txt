@@ -71,12 +71,17 @@ if (ANDROID)
     set_property(TARGET aspia_host PROPERTY AUTORCC ON)
     qt_import_plugins(aspia_host INCLUDE "" EXCLUDE "" INCLUDE_BY_TYPE imageformats iconengines EXCLUDE_BY_TYPE "")
 
+if (LINUX)
+    qt_import_plugins(aspia_host INCLUDE Qt6::QComposePlatformInputContextPlugin)
+endif()
+
     set_target_properties(aspia_host PROPERTIES
         QT_ANDROID_PACKAGE_NAME "org.aspia.host"
         QT_ANDROID_APP_NAME "Aspia Host"
         QT_ANDROID_APP_ICON "@mipmap/ic_launcher"
         QT_ANDROID_VERSION_CODE ${GIT_COMMIT_COUNT}
         QT_ANDROID_VERSION_NAME "${ASPIA_VERSION_MAJOR}.${ASPIA_VERSION_MINOR}.${ASPIA_VERSION_PATCH}.${GIT_COMMIT_COUNT}"
+        QT_ANDROID_MIN_SDK_VERSION 33
         QT_ANDROID_PACKAGE_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/android/packaging")
 
     if (NOT ASPIA_GOOGLE_PLAY)

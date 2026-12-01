@@ -35,6 +35,7 @@
 #include "client/workers/network_worker.h"
 #include "client/workers/video_worker.h"
 #include "common/clipboard.h"
+#include "common/desktop_session_constants.h"
 #include "proto/desktop_control.h"
 #include "proto/desktop_cursor.h"
 #include "proto/desktop_input.h"
@@ -99,9 +100,9 @@ private slots:
     void onFrameChanged(const QSize& screen_size, SharedFrame frame);
     void onCursorPositionChanged(const proto::cursor::Position& position);
 
-    void onMouseEvent(const proto::input::MouseEvent& event);
-    void onKeyEvent(const proto::input::KeyEvent& event);
-    void onTextEvent(const proto::input::TextEvent& event);
+    void onMouseEvent(const QPoint& pos, const QSize& frame_size, quint32 mask);
+    void onKeyEvent(quint32 usb_keycode, quint32 flags);
+    void onTextEvent(const QString& text);
     void onCurrentScreenChanged(const proto::screen::Screen& screen);
     void onPowerControl(proto::power::Control::Action action);
     void onSwitchSession(quint32 session_id);
@@ -172,7 +173,7 @@ private:
     // True once a session has been established at least once, so a connection lost in the background
     // is auto-reconnected when the app returns to the foreground.
     bool was_connected_ = false;
-    bool host_is_windows_ = false;
+    HostOs host_os_ = HostOs::UNKNOWN;
     bool host_is_portable_ = false;
     bool host_is_elevated_ = false;
     bool power_control_available_ = false;

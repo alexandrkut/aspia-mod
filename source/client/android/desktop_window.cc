@@ -179,7 +179,7 @@ void DesktopWindow::onShowActions()
         action_sheet_->addItem(tr("Keyboard"), ":/img/material/keyboard.svg");
 
         // The portable host with the rights of the user cannot send Ctrl+Alt+Del.
-        if (host_is_windows_ && (!host_is_portable_ || host_is_elevated_))
+        if (host_os_ == HostOs::WINDOWS && (!host_is_portable_ || host_is_elevated_))
         {
             ctrl_alt_del_index = next_index++;
             action_sheet_->addItem(tr("Ctrl+Alt+Del"), ":/img/material/lock.svg");
@@ -325,28 +325,41 @@ void DesktopWindow::onCursorPositionChanged(const proto::cursor::Position& posit
 }
 
 //--------------------------------------------------------------------------------------------------
-void DesktopWindow::onMouseEvent(const proto::input::MouseEvent& event)
+void DesktopWindow::onMouseEvent(const QPoint& pos, const QSize& frame_size, quint32 mask)
 {
     proto::input::ClientToHost& message = outgoing_message_.newMessage<proto::input::ClientToHost>();
-    message.mutable_mouse()->CopyFrom(event);
+    proto::input::MouseEvent* event = message.mutable_mouse();
+    event->set_x(pos.x());
+    event->set_y(pos.y());
+    event->set_frame_width(frame_size.width());
+    event->set_frame_height(frame_size.height());
+    event->set_mask(mask);
+
     sendMessage(proto::desktop::CHANNEL_ID_INPUT,
                 outgoing_message_.serialize<proto::input::ClientToHost>());
 }
 
 //--------------------------------------------------------------------------------------------------
-void DesktopWindow::onKeyEvent(const proto::input::KeyEvent& event)
+void DesktopWindow::onKeyEvent(quint32 usb_keycode, quint32 flags)
 {
     proto::input::ClientToHost& message = outgoing_message_.newMessage<proto::input::ClientToHost>();
-    message.mutable_key()->CopyFrom(event);
+    proto::input::KeyEvent* event = message.mutable_key();
+    event->set_usb_keycode(usb_keycode);
+    event->set_flags(flags);
+
     sendMessage(proto::desktop::CHANNEL_ID_INPUT,
                 outgoing_message_.serialize<proto::input::ClientToHost>());
 }
 
 //--------------------------------------------------------------------------------------------------
-void DesktopWindow::onTextEvent(const proto::input::TextEvent& event)
+void DesktopWindow::onTextEvent(const QString& text)
 {
+    qsizetype length = qMin(text.size(), kMaxTextEventLength);
+    if (length < text.size() && text.at(length - 1).isHighSurrogate())
+        --length;
+
     proto::input::ClientToHost& message = outgoing_message_.newMessage<proto::input::ClientToHost>();
-    message.mutable_text()->CopyFrom(event);
+    message.mutable_text()->set_text(text.left(length).toStdString());
     sendMessage(proto::desktop::CHANNEL_ID_INPUT,
                 outgoing_message_.serialize<proto::input::ClientToHost>());
 }
@@ -671,7 +684,7 @@ void DesktopWindow::showPowerActions()
     sheet->addItem(tr("Reboot"), ":/img/material/restart.svg");
 
     // Safe mode is a Windows-only feature, and the portable host does not run in it.
-    const bool safe_mode = host_is_windows_ && !host_is_portable_;
+    const bool safe_mode = host_os_ == HostOs::WINDOWS && !host_is_portable_;
     if (safe_mode)
         sheet->addItem(tr("Safe Mode"), ":/img/material/restart.svg");
     sheet->addItem(tr("Logoff"), ":/img/material/logout.svg");
@@ -854,7 +867,13 @@ void DesktopWindow::onCapabilitiesChanged(const proto::control::Capabilities& ca
     {
         const std::string& name = capabilities.flag(i).name();
         if (name == kFlagOSWindows)
-            host_is_windows_ = true;
+            host_os_ = HostOs::WINDOWS;
+        else if (name == kFlagOSMacOS)
+            host_os_ = HostOs::MACOS;
+        else if (name == kFlagOSLinux)
+            host_os_ = HostOs::LINUX;
+        else if (name == kFlagOSAndroid)
+            host_os_ = HostOs::ANDROID_OS;
         else if (name == kFlagPowerControl)
             power_control_available_ = capabilities.flag(i).value();
         else if (name == kFlagPortable)

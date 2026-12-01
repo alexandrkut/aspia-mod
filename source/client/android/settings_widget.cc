@@ -47,6 +47,7 @@
 #include "common/android/icon_button.h"
 #include "common/android/label.h"
 #include "common/android/line_edit.h"
+#include "common/android/menu.h"
 #include "common/android/message_dialog.h"
 #include "common/android/scroll_area.h"
 #include "common/android/switch.h"
@@ -89,14 +90,17 @@ SettingsWidget::SettingsWidget(QWidget* parent)
       update_page_(new UpdateWidget(kClientUpdatePackage)),
       master_password_page_(new MasterPasswordWidget()),
       button_credentials_(new IconButton(":/img/material/key.svg", this)),
-      button_about_(new IconButton(":/img/material/info.svg", this))
+      button_profiles_(new IconButton(":/img/material/dashboard.svg", this)),
+      button_overflow_(new IconButton(":/img/material/more_vert.svg", this))
 {
     // The actions live in the app bar; AppBar::setActions() reparents and shows them. Hidden by
     // default so they do not linger in this widget.
     button_credentials_->hide();
-    button_about_->hide();
+    button_profiles_->hide();
+    button_overflow_->hide();
     connect(button_credentials_, &IconButton::clicked, this, &SettingsWidget::onShowCredentials);
-    connect(button_about_, &IconButton::clicked, this, &SettingsWidget::onShowAbout);
+    connect(button_profiles_, &IconButton::clicked, this, &SettingsWidget::onShowProfiles);
+    connect(button_overflow_, &IconButton::clicked, this, &SettingsWidget::onShowMenu);
 
     connect(credentials_page_, &CredentialsWidget::sig_titleChanged,
             this, &SettingsWidget::onCredentialsTitleChanged);
@@ -136,7 +140,7 @@ QList<QWidget*> SettingsWidget::appBarActions() const
         return about_page_->appBarActions();
     if (isUpdatePage() || isMasterPasswordPage())
         return {};
-    return { button_credentials_, button_about_ };
+    return { button_credentials_, button_profiles_, button_overflow_ };
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -178,6 +182,18 @@ void SettingsWidget::resetToSettings()
 
     master_password_page_->clear();
     stack_->setCurrentWidget(settings_page_);
+}
+
+//--------------------------------------------------------------------------------------------------
+bool SettingsWidget::isEditorPage() const
+{
+    if (isCredentialsPage())
+        return !credentials_page_->isListPage();
+
+    if (isProfilesPage())
+        return !profiles_page_->isListPage();
+
+    return isMasterPasswordPage();
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -256,6 +272,28 @@ void SettingsWidget::onShowAbout()
 }
 
 //--------------------------------------------------------------------------------------------------
+void SettingsWidget::onShowMenu()
+{
+    enum { kAbout, kChangeDatabase };
+
+    Menu* menu = new Menu(this);
+    menu->addItem(tr("About"), ":/img/material/info.svg");
+    menu->addItem(tr("Change Database"), ":/img/material/lock.svg");
+
+    connect(menu, &Menu::sig_triggered, this, [this](int index)
+    {
+        switch (index)
+        {
+            case kAbout: onShowAbout(); break;
+            case kChangeDatabase: emit sig_changeDatabaseRequested(); break;
+            default: break;
+        }
+    });
+
+    menu->popup(QRect(button_overflow_->mapToGlobal(QPoint(0, 0)), button_overflow_->size()));
+}
+
+//--------------------------------------------------------------------------------------------------
 void SettingsWidget::onAddFolder()
 {
     const QUrl url = QFileDialog::getExistingDirectoryUrl(this, tr("Add folder"));
@@ -322,7 +360,6 @@ void SettingsWidget::buildSettings()
 
     buildInterfaceSection(layout);
     buildSecuritySection(layout);
-    buildProfilesSection(layout);
     buildFileTransferSection(layout);
 #if !defined(ASPIA_GOOGLE_PLAY)
     buildUpdateSection(layout);
@@ -427,16 +464,6 @@ void SettingsWidget::buildSecuritySection(QVBoxLayout* layout)
         label->setWordWrap(true);
         layout->addWidget(label);
     }
-}
-
-//--------------------------------------------------------------------------------------------------
-void SettingsWidget::buildProfilesSection(QVBoxLayout* layout)
-{
-    addSectionHeader(layout, tr("Profiles"));
-
-    Button* manage = new Button(tr("Manage Profiles"), Button::Role::FILLED);
-    connect(manage, &Button::clicked, this, &SettingsWidget::onShowProfiles);
-    layout->addWidget(manage);
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -576,13 +603,12 @@ bool SettingsWidget::setBiometricEnabled(bool enable)
     if (!enable)
     {
         store.clearBiometricUnlock();
-        BiometricGate::deleteKey();
         return true;
     }
 
     // Confirm the master password before binding its key to a biometric, so a momentarily unlocked
     // app cannot be used to enroll someone else's fingerprint.
-    AutoQPointer<MasterPasswordDialog> dialog(new MasterPasswordDialog(MasterPasswordDialog::Mode::UNLOCK, this));
+    AutoQPointer<MasterPasswordDialog> dialog(new MasterPasswordDialog(this));
     if (dialog->exec() != QDialog::Accepted)
         return false;
 
