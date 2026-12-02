@@ -341,7 +341,9 @@ int main(int argc, char* argv[])
 #endif // !defined(Q_OS_ANDROID)
 
     Application application(argc, argv);
+#if !defined(Q_OS_ANDROID)
     installNoWheelComboFilter(&application);
+#endif
 
     LOG(INFO) << "Version:" << ASPIA_VERSION_STRING << "(arch:" << QSysInfo::buildCpuArchitecture() << ")";
 #if defined(GIT_CURRENT_BRANCH) && defined(GIT_COMMIT_HASH)

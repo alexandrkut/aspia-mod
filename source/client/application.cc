@@ -20,7 +20,12 @@
 
 #include <QIcon>
 #include <QLocale>
+#include <QProcess>
 #include <QUuid>
+
+#if defined(Q_OS_ANDROID)
+#include <QJniObject>
+#endif // defined(Q_OS_ANDROID)
 
 #if defined(Q_OS_WINDOWS)
 #include <qt_windows.h>
@@ -235,4 +240,19 @@ void Application::activateWindow()
 #endif
 
     sendMessage(kActivateWindow);
+}
+
+//--------------------------------------------------------------------------------------------------
+// static
+void Application::restart()
+{
+#if defined(Q_OS_ANDROID)
+    QJniObject activity = QJniObject::callStaticObjectMethod(
+        "org/qtproject/qt/android/QtNative", "activity", "()Landroid/app/Activity;");
+    if (activity.isValid())
+        activity.callMethod<void>("recreate");
+#else
+    QProcess::startDetached(QCoreApplication::applicationFilePath(), QCoreApplication::arguments());
+    QCoreApplication::quit();
+#endif
 }

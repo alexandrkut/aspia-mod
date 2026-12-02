@@ -37,6 +37,10 @@ public:
     static void setQuickSupportMode(bool enable);
     static bool isQuickSupportMode();
 
+    // Restarts the application. Used by the Android database switcher after the
+    // selected database or its master password has changed.
+    static void restart();
+
 public slots:
     void activateWindow();
 

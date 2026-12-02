@@ -33,6 +33,8 @@ if (ANDROID)
         database.h
         host_storage.cc
         host_storage.h
+        host_config_applier.cc
+        host_config_applier.h
         host_user_list.cc
         host_user_list.h
         input_injector.cc

@@ -664,7 +664,7 @@ void UnlockWidget::create()
 
     Database::select(id);
 
-    if (MasterPassword::setNewLocked(SecureString(edit_password_->text())) != MasterPassword::Result::SUCCESS ||
+    if (MasterPassword::setNew(SecureString(edit_password_->text())) != MasterPassword::Result::SUCCESS ||
         !SettingsStore().setName(name))
     {
         LOG(ERROR) << "Unable to create the database";
