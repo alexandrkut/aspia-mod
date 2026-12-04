@@ -463,6 +463,7 @@ void NetworkWorker::startConnection()
         LOG(INFO) << "Authenticating with view_only=" << session_state_->viewOnly();
         auth->setViewOnly(session_state_->viewOnly());
         auth->setDisplayName(session_state_->displayName());
+        auth->setMinimumHandshakeVersion(proto::key_exchange::HANDSHAKE_VERSION_0);
     };
 
     if (session_state_->isConnectionByHostId())

@@ -44,6 +44,7 @@
 #include "common/desktop/update_server_presets.h"
 #include "host/database.h"
 #include "host/host_storage.h"
+#include "host/router_manager.h"
 #include "host/screen_capturer.h"
 #include "host/service.h"
 #include "host/settings_util.h"
@@ -876,7 +877,7 @@ void ConfigDialog::onButtonBoxClicked(QAbstractButton* button)
 
             QByteArray router_public_key =
                 QByteArray::fromHex(ui->edit_router_public_key->toPlainText().toUtf8());
-            if (router_public_key.size() != 32)
+            if (!RouterManager::isValidPublicKey(router_public_key))
             {
                 MsgBox::warning(this, tr("Incorrect router public key entered."));
                 ui->edit_router_public_key->setFocus();

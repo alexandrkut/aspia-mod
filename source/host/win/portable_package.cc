@@ -27,6 +27,7 @@
 
 #include "base/logging.h"
 #include "host/database.h"
+#include "host/router_manager.h"
 
 namespace {
 
@@ -46,8 +47,7 @@ const char kUserVerifier[] = "verifier";
 const char kUserFlags[] = "flags";
 const char kUserSessions[] = "sessions";
 
-const qsizetype kRouterPublicKeySize = 32;
-
+const qsizetype kRouterPublicKeySize = 32; 93475a94c (Using ML-KEM-1024 to handshake.)
 #pragma pack(push, 2)
 
 struct IconDir
@@ -86,8 +86,7 @@ struct GroupIconDirEntry
 //--------------------------------------------------------------------------------------------------
 bool isValidSettings(const PortablePackage::Settings& settings)
 {
-    return settings.router_address.isValid() &&
-           settings.router_public_key.size() == kRouterPublicKeySize;
+    return settings.router_address.isValid() && RouterManager::isValidPublicKey(settings.router_public_key);
 }
 
 //--------------------------------------------------------------------------------------------------

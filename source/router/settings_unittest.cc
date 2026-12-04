@@ -23,6 +23,7 @@
 
 #include <gtest/gtest.h>
 
+#include "base/crypto/secure_byte_array.h"
 #include "proto/router.h"
 
 class RouterSettingsTest : public testing::Test
@@ -367,4 +368,37 @@ TEST_F(RouterSettingsTest, ResetWritesTheThreeTwoFactorKeysIntoTheFile)
     EXPECT_TRUE(Settings().isTwoFactorEnabledFor(proto::router::SESSION_TYPE_ADMIN));
     EXPECT_TRUE(Settings().isTwoFactorEnabledFor(proto::router::SESSION_TYPE_MANAGER));
     EXPECT_TRUE(Settings().isTwoFactorEnabledFor(proto::router::SESSION_TYPE_OPERATOR));
+}
+
+//--------------------------------------------------------------------------------------------------
+// The seeds of hosts and relays are kept apart, in the sections of their own.
+TEST_F(RouterSettingsTest, MlkemSeedsReadBack)
+{
+    const SecureByteArray host_seed(QByteArray(64, '\x01'));
+    const SecureByteArray relay_seed(QByteArray(64, '\x02'));
+
+    {
+        Settings settings;
+        settings.setHostMlkemSeed(host_seed);
+        settings.setRelayMlkemSeed(relay_seed);
+        ASSERT_TRUE(settings.sync());
+    }
+
+    Settings settings;
+    EXPECT_TRUE(settings.hostMlkemSeed() == host_seed);
+    EXPECT_TRUE(settings.relayMlkemSeed() == relay_seed);
+}
+
+//--------------------------------------------------------------------------------------------------
+// A host key that does not read is not a missing one.
+TEST_F(RouterSettingsTest, DamagedHostPrivateKeyIsNotMissing)
+{
+    writeConfig(QByteArray("[host]\nprivate_key=\n"));
+    EXPECT_FALSE(Settings().hostPrivateKey().has_value());
+
+    writeConfig(QByteArray("[host]\nprivate_key=0123456789abcdeg\n"));
+
+    const std::optional<SecureByteArray> private_key = Settings().hostPrivateKey();
+    ASSERT_TRUE(private_key.has_value());
+    EXPECT_TRUE(private_key->isEmpty());
 }
