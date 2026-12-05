@@ -142,6 +142,7 @@ void Settings::reset()
     setRelayListenInterface(QString());
     setStunListenInterface(QString());
     setHostPrivateKey(SecureByteArray());
+    setClientMlkemSeed(SecureByteArray());
     setHostMlkemSeed(SecureByteArray());
     setRelayMlkemSeed(SecureByteArray());
     setClientWhiteList(WhiteList());
@@ -266,6 +267,21 @@ std::optional<SecureByteArray> Settings::hostPrivateKey() const
         return std::nullopt;
 
     return SecureByteArray(ini_.binaryValue(kHostSection, "private_key"));
+}
+
+//--------------------------------------------------------------------------------------------------
+void Settings::setClientMlkemSeed(const SecureByteArray& seed)
+{
+    ini_.setBinaryValue(kClientSection, kMlkemSeedKey, seed.toByteArray());
+}
+
+//--------------------------------------------------------------------------------------------------
+std::optional<SecureByteArray> Settings::clientMlkemSeed() const
+{
+    if (ini_.stringValue(kClientSection, kMlkemSeedKey).isEmpty())
+        return std::nullopt;
+
+    return SecureByteArray(ini_.binaryValue(kClientSection, kMlkemSeedKey));
 }
 
 //--------------------------------------------------------------------------------------------------

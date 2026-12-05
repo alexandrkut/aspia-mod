@@ -167,6 +167,7 @@ private:
     void setClientTitle(const HostConfig& host, proto::peer::SessionType session_type);
     bool askCredentials(HostConfig* host);
     void askCredentialsAgain();
+    void askHostKeyReplacement();
     void startConnection(HostConfig host, const ProfileConfig& profile, const QString& display_name,
                          bool view_only = false);
     void fetchConnectionOffer();

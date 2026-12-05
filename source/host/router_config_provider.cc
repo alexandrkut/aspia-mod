@@ -154,6 +154,12 @@ bool DatabaseConfigProvider::setHostKey(const QByteArray& key)
 }
 
 //--------------------------------------------------------------------------------------------------
+SecureByteArray DatabaseConfigProvider::mlkemSeed()
+{
+    return database_.mlkemSeed();
+}
+
+//--------------------------------------------------------------------------------------------------
 QVector<User> DatabaseConfigProvider::userList() const
 {
     return database_.userList();
@@ -249,6 +255,12 @@ bool PortableConfigProvider::setHostKey(const QByteArray& /* key */)
 {
     // The temporary key is never stored.
     return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+SecureByteArray PortableConfigProvider::mlkemSeed()
+{
+    return SecureByteArray();
 }
 
 //--------------------------------------------------------------------------------------------------

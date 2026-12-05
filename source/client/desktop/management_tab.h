@@ -125,6 +125,7 @@ private slots:
     void onHostTelemetryAction();
     void onOnlineCheckToggled(bool checked);
     void onTwoFactorRequired();
+    void onRouterKeyChanged(const QString& address);
 
 private:
     void showNextTwoFactorPrompt();

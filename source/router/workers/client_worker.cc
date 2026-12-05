@@ -25,6 +25,7 @@
 #include "base/scoped_qpointer.h"
 #include "base/serialization.h"
 #include "base/version_constants.h"
+#include "base/crypto/mlkem_key_pair.h"
 #include "base/crypto/random.h"
 #include "base/net/net_utils.h"
 #include "base/net/tcp_channel.h"
@@ -93,6 +94,13 @@ void ClientWorker::onPrepare()
 
     removeUnusedSyncStorages(Database::instance());
 
+    SecureByteArray mlkem_seed(settings.clientMlkemSeed().value_or(SecureByteArray()));
+    if (!MlkemKeyPair::fromSeed(mlkem_seed).isValid())
+    {
+        LOG(ERROR) << "The client ML-KEM seed is missing or invalid in the configuration file";
+        return;
+    }
+
     QString listen_interface = settings.clientListenInterface();
     if (!NetUtils::isValidListenInterface(listen_interface))
     {
@@ -153,6 +161,7 @@ void ClientWorker::onPrepare()
     connect(server_, &TcpServer::sig_newConnection, this, &ClientWorker::onNewConnection);
 
     server_->setUserList(user_list);
+    server_->setMlkemSeed(mlkem_seed);
     server_->setMaxPendingConnections(kMaxPendingConnections);
     server_->setMaxConnectionsPerMinute(kMaxConnectionsPerMinute);
     server_->setWhiteList(white_list);
