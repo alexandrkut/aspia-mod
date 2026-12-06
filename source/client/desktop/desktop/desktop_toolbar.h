@@ -79,6 +79,7 @@ public:
     void startRecording(bool enable);
     void setSendKeyCombinations(bool enable);
     void setHostOs(HostOs os);
+    void resetFullscreenButton();
 
     // Quick Support only: checkable session settings. No-op in the regular client
     // (the menu is not created there).
