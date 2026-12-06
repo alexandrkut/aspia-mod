@@ -1342,7 +1342,10 @@ void ManagementTab::onTempHostContextMenu(const QPoint& pos)
     };
 
     if (can_approve)
+    {
         menu->addAction(ui->action_host_approve);
+        menu->addAction(ui->action_host_remove);
+    }
 
     if (hosts.size() == 1)
     {
@@ -1926,6 +1929,8 @@ void ManagementTab::onRemoveHostAction()
 {
     if (current_content_ == router_hosts_widget_)
         router_hosts_widget_->onRemoveHost();
+    else if (current_content_ == router_temp_hosts_widget_)
+        router_temp_hosts_widget_->onRemoveHost();
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -2201,7 +2206,9 @@ void ManagementTab::updateActionsState()
     }
     else if (sidebar_item && sidebar_item->itemType() == SidebarItem::ROUTER_TEMP_HOSTS)
     {
-        ui->action_host_approve->setVisible(!router_temp_hosts_widget_->selectedHosts().isEmpty());
+        const bool has_hosts = !router_temp_hosts_widget_->selectedHosts().isEmpty();
+        ui->action_host_approve->setVisible(has_hosts);
+        ui->action_host_remove->setVisible(has_hosts);
     }
 
     // The address book is saved and restored as a whole, the router included, so its actions go with
