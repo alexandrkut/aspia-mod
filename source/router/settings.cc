@@ -436,7 +436,7 @@ void Settings::setDeviceTokenDays(quint16 days)
 quint16 Settings::deviceTokenDays() const
 {
     static constexpr qint64 kMinDeviceTokenDays = 1;
-    static constexpr qint64 kMaxDeviceTokenDays = 30;
+    static constexpr qint64 kMaxDeviceTokenDays = 365;
 
     const qint64 days = ini_.int64Value(kRouterSection, "device_token_days", kDefaultDeviceTokenDays);
     const qint64 clamped = std::clamp(days, kMinDeviceTokenDays, kMaxDeviceTokenDays);

@@ -157,9 +157,9 @@ TEST_F(RouterSettingsTest, DeviceTokenDaysOutOfRangeAreClamped)
         { "0", 1 },
         { "-5", 1 },
         { "1", 1 },
-        { "30", 30 },
-        { "31", 30 },
-        { "100000", 30 }
+        { "365", 365 },
+        { "366", 365 },
+        { "100000", 365 }
     };
 
     for (const auto& test_case : kCases)
