@@ -36,7 +36,7 @@ public:
     // Shows the overlay with an in-progress message (busy indicator visible) or a final error
     // message (busy indicator hidden). Hide the overlay with hide() once the session is up.
     void setProgress(const QString& message);
-    void setError(const QString& message);
+    void setError(const QString& message, bool can_reconnect);
 
     // Shows (seconds > 0) or hides the countdown line under the message. When retry is true the
     // text reads "Retry in: N s", otherwise "Time left: N s".
@@ -48,6 +48,7 @@ public:
 signals:
     // Emitted when the user clicks the close button to cancel the connection or dismiss an error.
     void sig_closeRequested();
+    void sig_reconnectRequested();
 
     // Emitted when the user clicks the reconnect button on an error screen.
     void sig_reconnectRequested();
@@ -62,6 +63,7 @@ private:
     QLabel* message_label_ = nullptr;
     QLabel* countdown_label_ = nullptr;
     QProgressBar* busy_bar_ = nullptr;
+    QPushButton* reconnect_button_ = nullptr;
     QPushButton* close_button_ = nullptr;
     QPushButton* reconnect_button_ = nullptr;
 

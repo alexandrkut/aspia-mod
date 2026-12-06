@@ -101,6 +101,7 @@ ClientWindow::ClientWindow(proto::peer::SessionType session_type, QWidget* paren
 
     // Closing the status overlay closes the session window.
     connect(status_overlay_, &StatusOverlay::sig_closeRequested, this, &ClientWindow::close);
+    connect(status_overlay_, &StatusOverlay::sig_reconnectRequested, this, &ClientWindow::onReconnect);
 
     // Reconnecting from the status overlay reuses the existing connection path.
     connect(status_overlay_, &StatusOverlay::sig_reconnectRequested, this, &ClientWindow::onReconnectRequested);
@@ -113,7 +114,7 @@ ClientWindow::ClientWindow(proto::peer::SessionType session_type, QWidget* paren
     {
         session_state_->setReconnecting(false);
         session_state_->setAutoReconnect(false);
-        onErrorOccurred(tr("Timeout waiting for reconnection to host."));
+        onErrorOccurred(tr("Timeout waiting for reconnection to host."), true);
     });
 
     connection_timeout_timer_->setSingleShot(true);
@@ -196,10 +197,10 @@ void ClientWindow::restoreState(const QVariantMap& /* state */)
 }
 
 //--------------------------------------------------------------------------------------------------
-void ClientWindow::onErrorOccurred(const QString& message)
+void ClientWindow::onErrorOccurred(const QString& message, bool can_reconnect)
 {
     onInternalReset();
-    status_overlay_->setError(message);
+    status_overlay_->setError(message, can_reconnect);
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -238,7 +239,7 @@ void ClientWindow::onConnectionAttemptTimedOut()
         return;
 
     session_state_->setReconnecting(true);
-    onErrorOccurred(tr("Timeout waiting for reconnection to host."));
+    onErrorOccurred(tr("Timeout waiting for reconnection to host."), true);
 
     armReconnectDelay();
 }
@@ -421,7 +422,7 @@ void ClientWindow::onStatusChanged(NetworkWorker::Status status, const QVariant&
             break;
 
         case NetworkWorker::Status::RELAY_ERROR:
-            onErrorOccurred(data.toString());
+            onErrorOccurred(data.toString(), true);
             break;
 
         case NetworkWorker::Status::HOST_CONNECTING:
@@ -453,7 +454,7 @@ void ClientWindow::onStatusChanged(NetworkWorker::Status status, const QVariant&
                 if (error_code == TcpChannel::ErrorCode::ACCESS_DENIED)
                     forgetRefusedCredentials();
 
-                onErrorOccurred(TcpChannel::errorToString(error_code));
+                onErrorOccurred(TcpChannel::errorToString(error_code), NetworkWorker::canReconnectAfter(error_code));
 
                 if (error_code == TcpChannel::ErrorCode::ACCESS_DENIED)
                 {
@@ -474,7 +475,7 @@ void ClientWindow::onStatusChanged(NetworkWorker::Status status, const QVariant&
         break;
 
         case NetworkWorker::Status::WAIT_FOR_HOST:
-            onErrorOccurred(tr("Host is unavailable yet. Waiting to reconnect..."));
+            onErrorOccurred(tr("Host is unavailable yet. Waiting to reconnect..."), true);
             armReconnectDelay();
             break;
 
@@ -484,7 +485,7 @@ void ClientWindow::onStatusChanged(NetworkWorker::Status status, const QVariant&
             QString client_version = kCurrentVersion.toString();
 
             onErrorOccurred(tr("The Host version is newer than the Client version (%1 > %2). "
-                               "Please update the application.").arg(host_version, client_version));
+                               "Please update the application.").arg(host_version, client_version), false);
         }
         break;
 
@@ -558,6 +559,14 @@ void ClientWindow::onNetworkConnected()
 
     // Now the session will receive incoming messages.
     emit sig_sessionReady();
+}
+
+//--------------------------------------------------------------------------------------------------
+void ClientWindow::onReconnect()
+{
+    LOG(INFO) << "[ACTION] Reconnecting to host";
+    reconnect_timeout_timer_->stop();
+    connectToHost(session_state_->host(), session_state_->profile(), session_state_->displayName());
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -820,11 +829,11 @@ void ClientWindow::fetchConnectionOffer()
         // not online yet.
         const RouterStatus router_status = RouterController::status();
         if (router_status == RouterStatus::OFFLINE)
-            onErrorOccurred(tr("The specified router is unavailable."));
+            onErrorOccurred(tr("The specified router is unavailable."), true);
         else if (router_status == RouterStatus::UNREADABLE)
-            onErrorOccurred(tr("The data of the router is damaged. Edit the router and enter it again."));
+            onErrorOccurred(tr("The data of the router is damaged. Edit the router and enter it again."), false);
         else
-            onErrorOccurred(tr("The specified router is offline."));
+            onErrorOccurred(tr("The specified router is offline."), true);
 
         connection_timeout_timer_->stop();
         if (!connection_timeout_timer_->isActive() && !reconnect_delay_timer_->isActive())
@@ -859,7 +868,7 @@ void ClientWindow::fetchConnectionOffer()
         }
 
         onErrorOccurred(tr("Error requesting connection via router.") + ' ' +
-                        routerErrorText(offer.error_code()));
+                        routerErrorText(offer.error_code()), true);
     } });
 }
 
