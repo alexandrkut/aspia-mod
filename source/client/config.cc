@@ -532,6 +532,15 @@ QStringList HostConfig::notifySettingsKeys() const
 }
 
 //--------------------------------------------------------------------------------------------------
+bool HostConfig::hasPermanentId() const
+{
+    if (entry_id_ > 0)
+        return true;
+
+    return isHostId(address_) && !isTempHostId(stringToHostId(address_));
+}
+
+//--------------------------------------------------------------------------------------------------
 proto::control::Config defaultDesktopConfig()
 {
     proto::control::Config config;
