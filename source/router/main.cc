@@ -365,8 +365,6 @@ int createConfig(QTextStream& out)
     }
 
     out << "Configuration successfully created." << Qt::endl;
-    out << "Host public key file: " << host_public_key_file << Qt::endl;
-    out << "Relay public key file: " << relay_public_key_file << Qt::endl;
     out << "Host ML-KEM public key file: " << host_mlkem_public_key_file << Qt::endl;
     out << "Relay ML-KEM public key file: " << relay_mlkem_public_key_file << Qt::endl;
     out << "Second factor: required for administrators, managers and operators." << Qt::endl;

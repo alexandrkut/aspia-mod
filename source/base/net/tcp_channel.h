@@ -283,7 +283,6 @@ private:
     bool notify_suppressed_ = false;
     bool view_only_ = false;
     bool caller_is_admin_ = false;
-    std::string mlkem_public_key_;
 
     qint64 total_tx_ = 0;
     qint64 total_rx_ = 0;
