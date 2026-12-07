@@ -138,7 +138,11 @@ QByteArray UpdateSignatures::publicKey(const SecureByteArray& private_key)
 // static
 bool UpdateSignatures::isValidPublicKey(const QByteArray& public_key)
 {
-    return public_key.size() == kPublicKeySize;
+    // A scheme-2 key, or the plain 32-byte Ed25519 key of the 3.6.x line. Our update server still
+    // signs with Ed25519 only, and the built-in kUpdatePublicKeys and the presets carry the 32-byte
+    // key until the server publishes scheme-2 signatures - the dialog must keep accepting it.
+    return public_key.size() == kPublicKeySize ||
+           public_key.size() == Ed25519Signature::kPublicKeySize;
 }
 
 //--------------------------------------------------------------------------------------------------
