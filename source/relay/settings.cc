@@ -49,6 +49,39 @@ QString configFilePath()
     return BasePaths::appConfigDir() + "/relay.conf";
 }
 
+constexpr qint64 kDefaultPeerIdleTimeoutMinutes = 5;
+constexpr quint32 kDefaultMaxPeerCount = 100;
+
+// How a key of the table below is stored, which says both the accessor and the default it takes.
+enum class ValueKind { UINT16, UINT32, INT64, TEXT };
+
+struct KnownKey
+{
+    const QByteArray& section;
+    const QByteArray& key;
+    ValueKind kind;
+    qlonglong number; // UINT16, UINT32 and INT64 keep their value here.
+    const char* text; // TEXT keeps its value here.
+};
+
+// Every key the getters read, each with the value a file that does not mention it gets. load()
+// writes these into a configuration that predates them, so an upgraded installation ends up with
+// the whole key set. The relay keeps no secret in this file - its key to the router is a
+// separate file - so nothing is left out of the table.
+const KnownKey kKnownKeys[] =
+{
+    // [router]
+    { kRouterSection, "address"_ba, ValueKind::TEXT, 0, "" },
+    { kRouterSection, "port"_ba, ValueKind::UINT16, kDefaultRouterRelayTcpPort, "" },
+
+    // [peer]
+    { kPeerSection, "listen_interface"_ba, ValueKind::TEXT, 0, "" },
+    { kPeerSection, "public_address"_ba, ValueKind::TEXT, 0, "" },
+    { kPeerSection, "port"_ba, ValueKind::UINT16, kDefaultRelayPeerTcpPort, "" },
+    { kPeerSection, "idle_timeout"_ba, ValueKind::INT64, kDefaultPeerIdleTimeoutMinutes, "" },
+    { kPeerSection, "max_count"_ba, ValueKind::UINT32, kDefaultMaxPeerCount, "" }
+};
+
 } // namespace
 
 //--------------------------------------------------------------------------------------------------
@@ -66,7 +99,9 @@ Settings::~Settings() = default;
 // static
 void Settings::load()
 {
-    g_instance = std::make_unique<const Settings>();
+    std::unique_ptr<Settings> settings = std::make_unique<Settings>();
+    settings->fillMissingKeys();
+    g_instance = std::move(settings);
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -111,6 +146,59 @@ void Settings::reset()
 bool Settings::sync()
 {
     return ini_.sync();
+}
+
+//--------------------------------------------------------------------------------------------------
+void Settings::fillMissingKeys()
+{
+    // A file that was not read as a whole is never written: it stays for its owner to repair.
+    if (ini_.hasErrors())
+        return;
+
+    // No file means no configuration at all - --create-config writes one, and a file of defaults
+    // would only get in the way of that.
+    if (!QFileInfo::exists(ini_.filePath()))
+        return;
+
+    bool added = false;
+
+    for (const KnownKey& known : kKnownKeys)
+    {
+        if (ini_.contains(known.section, known.key))
+            continue;
+
+        switch (known.kind)
+        {
+            case ValueKind::UINT16:
+                ini_.setUInt16Value(known.section, known.key,
+                                    static_cast<quint16>(known.number));
+                break;
+
+            case ValueKind::UINT32:
+                ini_.setUInt32Value(known.section, known.key,
+                                    static_cast<quint32>(known.number));
+                break;
+
+            case ValueKind::INT64:
+                ini_.setInt64Value(known.section, known.key, known.number);
+                break;
+
+            case ValueKind::TEXT:
+                ini_.setStringValue(known.section, known.key, QString::fromUtf8(known.text));
+                break;
+        }
+
+        added = true;
+    }
+
+    // A file that already has every key is not touched, so its mtime and its formatting survive.
+    if (!added)
+        return;
+
+    if (sync())
+        LOG(INFO) << "Added the keys missing from" << ini_.filePath();
+    else
+        LOG(ERROR) << "Unable to write the keys missing from" << ini_.filePath();
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -203,7 +291,7 @@ void Settings::setPeerIdleTimeout(Minutes timeout)
 //--------------------------------------------------------------------------------------------------
 Minutes Settings::peerIdleTimeout() const
 {
-    return Minutes(ini_.int64Value(kPeerSection, "idle_timeout", 5));
+    return Minutes(ini_.int64Value(kPeerSection, "idle_timeout", kDefaultPeerIdleTimeoutMinutes));
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -217,7 +305,7 @@ quint32 Settings::maxPeerCount() const
 {
     static constexpr quint32 kMaxPeerCount = 1000;
 
-    const quint32 count = ini_.uint32Value(kPeerSection, "max_count", 100);
+    const quint32 count = ini_.uint32Value(kPeerSection, "max_count", kDefaultMaxPeerCount);
     if (count > kMaxPeerCount)
     {
         LOG(WARNING) << "Max peer count" << count << "exceeds limit" << kMaxPeerCount << ". Clamping";

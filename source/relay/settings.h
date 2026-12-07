@@ -68,6 +68,11 @@ public:
     quint32 maxPeerCount() const;
 
 private:
+    // Writes the keys the getters know about but the file does not mention, each with the value
+    // the getter returns for it. Called by load() once the file is read. A file that does not
+    // exist yet is left alone: --create-config writes it.
+    void fillMissingKeys();
+
     IniFile ini_;
 };
 
