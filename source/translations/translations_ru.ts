@@ -452,27 +452,27 @@
     <message>
         <location filename="../client/android/main_window.cc" line="751"/>
         <source>Router %1 presented a different key. If it was not reinstalled, someone may be intercepting the connection.</source>
-        <translation type="unfinished"></translation>
+        <translation>Роутер %1 представил другой ключ. Если он не переустанавливался, кто-то может перехватывать соединение.</translation>
     </message>
     <message>
         <location filename="../client/android/main_window.cc" line="754"/>
         <source>Router key changed</source>
-        <translation type="unfinished"></translation>
+        <translation>Ключ роутера изменился</translation>
     </message>
     <message>
         <location filename="../client/android/main_window.cc" line="754"/>
         <source>Replace</source>
-        <translation type="unfinished">Заменить</translation>
+        <translation>Заменить</translation>
     </message>
     <message>
         <location filename="../client/android/main_window.cc" line="763"/>
         <source>Error</source>
-        <translation type="unfinished">Ошибка</translation>
+        <translation>Ошибка</translation>
     </message>
     <message>
         <location filename="../client/android/main_window.cc" line="763"/>
         <source>Failed to save the router.</source>
-        <translation type="unfinished">Не удалось сохранить настройки маршрутизатора.</translation>
+        <translation>Не удалось сохранить роутер.</translation>
     </message>
     <message>
         <location filename="../client/android/main_window.cc" line="769"/>
@@ -1327,12 +1327,16 @@
 This happens when the host is reinstalled or its keys are recreated. Otherwise someone may be impersonating the host to intercept the connection and your password.
 
 Replace the saved key and connect?</source>
-        <translation type="unfinished"></translation>
+        <translation>Ключ хоста %1 не совпадает с ключом, сохранённым при первом подключении.
+
+Это бывает, когда хост переустанавливают или ключи пересоздают. В противном случае кто-то может выдавать себя за хост, чтобы перехватить подключение и ваш пароль.
+
+Заменить сохранённый ключ и подключиться?</translation>
     </message>
     <message>
         <location filename="../client/desktop/client_window.cc" line="774"/>
         <source>Failed to replace the key of the host.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось заменить ключ хоста.</translation>
     </message>
     <message>
         <location filename="../client/desktop/client_window.cc" line="837"/>
@@ -3274,7 +3278,7 @@ Credentials replaced: %2</source>
     <message>
         <location filename="../client/android/desktop_window.cc" line="113"/>
         <source>Reconnect</source>
-        <translation type="unfinished">Переподключиться</translation>
+        <translation>Переподключиться</translation>
     </message>
     <message>
         <location filename="../client/android/desktop_window.cc" line="190"/>
@@ -4248,27 +4252,27 @@ Credentials replaced: %2</source>
     <message>
         <location filename="../client/android/host_key_dialog.cc" line="31"/>
         <source>Host %1 presented a different key. If it was not reinstalled, someone may be intercepting the connection.</source>
-        <translation type="unfinished"></translation>
+        <translation>Хост %1 представил другой ключ. Если он не переустанавливался, кто-то может перехватывать соединение.</translation>
     </message>
     <message>
         <location filename="../client/android/host_key_dialog.cc" line="34"/>
         <source>Host key changed</source>
-        <translation type="unfinished"></translation>
+        <translation>Ключ хоста изменился</translation>
     </message>
     <message>
         <location filename="../client/android/host_key_dialog.cc" line="34"/>
         <source>Replace</source>
-        <translation type="unfinished">Заменить</translation>
+        <translation>Заменить</translation>
     </message>
     <message>
         <location filename="../client/android/host_key_dialog.cc" line="44"/>
         <source>Error</source>
-        <translation type="unfinished">Ошибка</translation>
+        <translation>Ошибка</translation>
     </message>
     <message>
         <location filename="../client/android/host_key_dialog.cc" line="44"/>
         <source>Failed to replace the key of the host.</source>
-        <translation type="unfinished"></translation>
+        <translation>Не удалось заменить ключ хоста.</translation>
     </message>
 </context>
 <context>
@@ -5191,7 +5195,7 @@ Credentials replaced: %2</source>
     <message>
         <location filename="../client/android/local_widget.cc" line="315"/>
         <source>Change Database</source>
-        <translation type="unfinished"></translation>
+        <translation>Сменить базу данных</translation>
     </message>
     <message>
         <location filename="../client/android/local_widget.cc" line="347"/>
@@ -5951,12 +5955,16 @@ Credentials replaced: %2</source>
 This happens when the router is reinstalled or its keys are recreated. Otherwise someone may be impersonating the router to intercept the connection and your password.
 
 Replace the saved key and connect?</source>
-        <translation type="unfinished"></translation>
+        <translation>Ключ роутера %1 не совпадает с ключом, сохранённым при первом подключении.
+
+Это бывает, когда роутер переустанавливают или ключи пересоздают. В противном случае кто-то может выдавать себя за роутер, чтобы перехватить подключение и ваш пароль.
+
+Заменить сохранённый ключ и подключиться?</translation>
     </message>
     <message>
         <location filename="../client/desktop/management_tab.cc" line="1982"/>
         <source>Failed to save the router.</source>
-        <translation type="unfinished">Не удалось сохранить настройки маршрутизатора.</translation>
+        <translation>Не удалось сохранить роутер.</translation>
     </message>
     <message>
         <location filename="../client/desktop/management_tab.cc" line="2147"/>
@@ -7375,7 +7383,7 @@ Replace the saved key and connect?</source>
     <message>
         <location filename="../client/android/remote_widget.cc" line="455"/>
         <source>Change Database</source>
-        <translation type="unfinished"></translation>
+        <translation>Сменить базу данных</translation>
     </message>
     <message>
         <location filename="../client/android/remote_widget.cc" line="491"/>
@@ -9326,38 +9334,38 @@ Sections: %2. Users in file: %3.</source>
     <message>
         <location filename="../host/android/router_settings_widget.cc" line="42"/>
         <source>Enable the use of a router</source>
-        <translation type="unfinished">Включить использование маршрутизатора</translation>
+        <translation>Разрешить использование роутера</translation>
     </message>
     <message>
         <location filename="../host/android/router_settings_widget.cc" line="52"/>
         <source>Address</source>
-        <translation type="unfinished">Адрес</translation>
+        <translation>Адрес</translation>
     </message>
     <message>
         <location filename="../host/android/router_settings_widget.cc" line="54"/>
         <source>Public Key</source>
-        <translation type="unfinished">Публичный ключ</translation>
+        <translation>Публичный ключ</translation>
     </message>
     <message>
         <location filename="../host/android/router_settings_widget.cc" line="57"/>
         <source>A router is required to connect to a computer if there is no direct connection (bypass NAT). Aspia does not provide a public router, but you can install your own. You can download the router on the &lt;a href=&quot;https://aspia.org&quot;&gt;official website&lt;/a&gt;.</source>
-        <translation type="unfinished">Маршрутизатор необходим для подключения к компьютеру при невозможности прямого подключения (обхода NAT). Aspia не предоставляет публичного маршрутизатора, но вы можете установить свой собственный. Загрузить маршрутизатор вы можете на &lt;a href=&quot;https://aspia.org&quot;&gt;официальном сайте&lt;/a&gt;.</translation>
+        <translation>Маршрутизатор необходим для подключения к компьютеру при невозможности прямого подключения (обхода NAT). Aspia не предоставляет публичного маршрутизатора, но вы можете установить свой собственный. Загрузить маршрутизатор вы можете на &lt;a href=&quot;https://aspia.org&quot;&gt;официальном сайте&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../host/android/router_settings_widget.cc" line="113"/>
         <location filename="../host/android/router_settings_widget.cc" line="121"/>
         <source>Error</source>
-        <translation type="unfinished">Ошибка</translation>
+        <translation>Ошибка</translation>
     </message>
     <message>
         <location filename="../host/android/router_settings_widget.cc" line="113"/>
         <source>Incorrect router address entered.</source>
-        <translation type="unfinished">Введен некорректный адрес маршрутизатора.</translation>
+        <translation>Введён некорректный адрес роутера.</translation>
     </message>
     <message>
         <location filename="../host/android/router_settings_widget.cc" line="121"/>
         <source>Incorrect router public key entered.</source>
-        <translation type="unfinished">Введен некорректный публичный ключ маршрутизатора.</translation>
+        <translation>Введён некорректный публичный ключ роутера.</translation>
     </message>
 </context>
 <context>
@@ -9458,25 +9466,21 @@ Sections: %2. Users in file: %3.</source>
     <message>
         <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="298"/>
         <source>Deleting a host will result in all its configuration for connecting to the router being deleted, and the application will be uninstalled on the host. This operation is irreversible. Are you sure you want to do this?</source>
-        <translation type="unfinished">Удаление хоста приведет к удалению всей его конфигурации для подключения к маршрутизатору, а приложение на хосте будет удалено. Это действие необратимо. Вы уверены, что хотите продолжить?</translation>
+        <translation>Удаление хоста приведёт к удалению всей его конфигурации подключения к роутеру, а с хоста будет удалено приложение. Эта операция необратима. Вы уверены, что хотите продолжить?</translation>
     </message>
     <message numerus="yes">
         <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="303"/>
         <source>%n hosts will be deleted.</source>
-        <translation type="unfinished">
-            <numerusform>Будет удален %n хост.</numerusform>
+        <translation>
+            <numerusform>Будет удалён %n хост.</numerusform>
             <numerusform>Будут удалены %n хоста.</numerusform>
-            <numerusform>Будут удалены %n хостов.</numerusform>
+            <numerusform>Будет удалено %n хостов.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="348"/>
         <source>Failed to remove %n of the selected hosts.</source>
-        <translation type="unfinished">
-            <numerusform>Не удалось удалить %n из выбранных хостов.</numerusform>
-            <numerusform>Не удалось удалить %n из выбранных хостов.</numerusform>
-            <numerusform>Не удалось удалить %n из выбранных хостов.</numerusform>
-        </translation>
+        <translation>Не удалось удалить %n из выбранных хостов.</translation>
     </message>
 </context>
 <context>
@@ -9776,12 +9780,12 @@ Sections: %2. Users in file: %3.</source>
     <message>
         <location filename="../client/android/router_widget.cc" line="254"/>
         <source>Clear Events</source>
-        <translation type="unfinished">Очистить события</translation>
+        <translation>Очистить события</translation>
     </message>
     <message>
         <location filename="../client/android/router_widget.cc" line="255"/>
         <source>Change Database</source>
-        <translation type="unfinished"></translation>
+        <translation>Сменить базу данных</translation>
     </message>
 </context>
 <context>
@@ -10170,12 +10174,12 @@ Sections: %2. Users in file: %3.</source>
     <message>
         <location filename="../client/android/session_status_widget.cc" line="101"/>
         <source>Reconnect</source>
-        <translation type="unfinished">Переподключиться</translation>
+        <translation>Переподключиться</translation>
     </message>
     <message>
         <location filename="../client/android/session_status_widget.cc" line="102"/>
         <source>Cancel</source>
-        <translation type="unfinished">Отмена</translation>
+        <translation>Отмена</translation>
     </message>
 </context>
 <context>
@@ -10792,7 +10796,7 @@ Sections: %2. Users in file: %3.</source>
     <message>
         <location filename="../client/android/settings_widget.cc" line="285"/>
         <source>Change Database</source>
-        <translation type="unfinished"></translation>
+        <translation>Сменить базу данных</translation>
     </message>
     <message>
         <location filename="../client/android/settings_widget.cc" line="406"/>
@@ -15741,940 +15745,132 @@ Delete the database?</source>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="173"/>
         <source>Unlock with biometrics</source>
-        <translation type="unfinished">Разблокировать с помощью биометрии</translation>
+        <translation>Разблокировать биометрией</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="188"/>
         <source>Name</source>
-        <translation type="unfinished">Имя</translation>
+        <translation>Имя</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="190"/>
         <source>Password</source>
-        <translation type="unfinished">Пароль</translation>
+        <translation>Пароль</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="192"/>
         <source>Confirm Password</source>
-        <translation type="unfinished">Подтверждение пароля</translation>
+        <translation>Подтверждение пароля</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="195"/>
         <source>OK</source>
-        <translation type="unfinished"></translation>
+        <translation>ОК</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="332"/>
         <location filename="../client/android/unlock_widget.cc" line="391"/>
         <source>Unlock</source>
-        <translation type="unfinished">Разблокировка</translation>
+        <translation>Разблокировать</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="333"/>
         <source>Use password</source>
-        <translation type="unfinished">Использовать пароль</translation>
+        <translation>Использовать пароль</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="350"/>
         <location filename="../client/android/unlock_widget.cc" line="358"/>
         <source>Biometric unlock failed. Enter the master password.</source>
-        <translation type="unfinished">Не удалось разблокировать с помощью биометрии. Введите мастер-пароль.</translation>
+        <translation>Биометрическая разблокировка не удалась. Введите мастер-пароль.</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="354"/>
         <source>Biometrics changed. Enter the master password to continue.</source>
-        <translation type="unfinished">Биометрические данные изменились. Введите мастер-пароль, чтобы продолжить.</translation>
+        <translation>Биометрические данные изменились. Введите мастер-пароль, чтобы продолжить.</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="398"/>
         <source>Set Master Password</source>
-        <translation type="unfinished">Установка мастер-пароля</translation>
+        <translation>Задать мастер-пароль</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="399"/>
         <source>Set a master password required to unlock the application.</source>
-        <translation type="unfinished">Установите мастер-пароль, необходимый для разблокировки приложения.</translation>
+        <translation>Задать мастер-пароль, необходимый для разблокировки приложения.</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="400"/>
         <source>Database #1</source>
-        <translation type="unfinished">База данных #1</translation>
+        <translation>База данных №1</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="405"/>
         <source>Create Database</source>
-        <translation type="unfinished"></translation>
+        <translation>Создать базу данных</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="406"/>
         <source>Enter the name and the master password of the new database.</source>
-        <translation type="unfinished">Введите имя и мастер-пароль новой базы данных.</translation>
+        <translation>Введите имя и мастер-пароль новой базы данных.</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="411"/>
         <source>Rename Database</source>
-        <translation type="unfinished"></translation>
+        <translation>Переименовать базу данных</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="412"/>
         <source>Enter the new name of the database.</source>
-        <translation type="unfinished">Введите новое имя базы данных.</translation>
+        <translation>Введите новое имя базы данных.</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="463"/>
         <location filename="../client/android/unlock_widget.cc" line="528"/>
         <source>Unnamed database</source>
-        <translation type="unfinished">База данных без имени</translation>
+        <translation>Безымянная база данных</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="482"/>
         <source>Rename</source>
-        <translation type="unfinished"></translation>
+        <translation>Переименовать</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="483"/>
         <location filename="../client/android/unlock_widget.cc" line="530"/>
         <source>Delete</source>
-        <translation type="unfinished">Удалить</translation>
+        <translation>Удалить</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="527"/>
         <source>The database &quot;%1&quot; with all its records and settings will be deleted.
 Delete the database?</source>
-        <translation type="unfinished">База данных &quot;%1&quot; со всеми записями и настройками будет удалена.
+        <translation>База данных &quot;%1&quot; со всеми записями и настройками будет удалена.
 Удалить базу данных?</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="530"/>
         <source>Delete Database</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить базу данных</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="542"/>
         <source>Unable to delete the database.</source>
-        <translation type="unfinished">Не удалось удалить базу данных.</translation>
+        <translation>Не удалось удалить базу данных.</translation>
     </message>
     <message>
         <location filename="../client/android/unlock_widget.cc" line="564"/>
         <source>Name cannot be empty.</source>
-        <translation type="unfinished">Имя не может быть пустым.</translation>
+        <translation>Имя не может быть пустым.</translation>
     </message>
     <message numerus="yes">
         <location filename="../client/android/unlock_widget.cc" line="571"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>Слишком длинное имя. Максимальная длина имени %n символ.</numerusform>
             <numerusform>Слишком длинное имя. Максимальная длина имени %n символа.</numerusform>
             <numerusform>Слишком длинное имя. Максимальная длина имени %n символов.</numerusform>
         </translation>
-    </message>
-    <message>
-        <location filename="../client/android/unlock_widget.cc" line="580"/>
-        <source>A database with this name already exists.</source>
-        <translation type="unfinished">База данных с таким именем уже существует.</translation>
-    </message>
-    <message numerus="yes">
-        <location filename="../client/android/unlock_widget.cc" line="594"/>
-        <source>The password can not be shorter than %n characters.</source>
-        <translation type="unfinished">
-            <numerusform>Пароль не должен быть короче %n символа.</numerusform>
-            <numerusform>Пароль не должен быть короче %n символов.</numerusform>
-            <numerusform>Пароль не должен быть короче %n символов.</numerusform>
-        </translation>
-    </message>
-    <message>
-        <location filename="../client/android/unlock_widget.cc" line="602"/>
-        <source>The entered passwords do not match.</source>
-        <translation type="unfinished">Введенные пароли не совпадают.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/unlock_widget.cc" line="620"/>
-        <source>Invalid master password.</source>
-        <translation type="unfinished">Неверный мастер-пароль.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/unlock_widget.cc" line="626"/>
-        <source>Unable to unlock the database.</source>
-        <translation type="unfinished">Не удалось разблокировать базу данных.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/unlock_widget.cc" line="642"/>
-        <source>Unable to set master password.</source>
-        <translation type="unfinished">Не удалось установить мастер-пароль.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/unlock_widget.cc" line="673"/>
-        <source>Unable to create the database.</source>
-        <translation type="unfinished">Не удалось создать базу данных.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/unlock_widget.cc" line="705"/>
-        <source>Unable to rename the database.</source>
-        <translation type="unfinished">Не удалось переименовать базу данных.</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateDialog</name>
-    <message>
-        <location filename="../common/desktop/update_dialog.ui" line="14"/>
-        <source>Update</source>
-        <translation>Обновление</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="375"/>
-        <source>Checking for updates</source>
-        <translation>Проверка наличия обновлений</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.ui" line="59"/>
-        <source>Current version:</source>
-        <translation>Текущая версия:</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.ui" line="66"/>
-        <source>Available version:</source>
-        <translation>Доступная версия:</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.ui" line="75"/>
-        <source>URL:</source>
-        <translation></translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.ui" line="136"/>
-        <source>Update description:</source>
-        <translation>Описание обновления:</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.ui" line="185"/>
-        <source>Downloading update in progress...</source>
-        <translation>Выполняется загрузка обновления...</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.ui" line="223"/>
-        <source>Update now!</source>
-        <translation>Обновить сейчас!</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="380"/>
-        <source>Close</source>
-        <translation>Закрыть</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="72"/>
-        <source>Receiving information...</source>
-        <translation>Получение информации...</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="159"/>
-        <source>Install the update yourself: %1</source>
-        <translation>Установите обновление самостоятельно: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="165"/>
-        <source>An update will be downloaded. After the download is complete, the application will automatically close.</source>
-        <translation>Обновление будет загружено. После завершения скачивания обновления, приложение будет автоматически закрыто.</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="167"/>
-        <source>All connected sessions will be terminated. You cannot establish a connection until the update is complete.</source>
-        <translation>Все подключенные сессии будут завершены. Вы не сможете установить подключение до завершения обновления.</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="169"/>
-        <source>All unsaved data will be lost.</source>
-        <translation>Все несохраненные данные будут потеряны.</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="170"/>
-        <source>Continue?</source>
-        <translation>Продолжить?</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="200"/>
-        <location filename="../common/desktop/update_dialog.cc" line="221"/>
-        <location filename="../common/desktop/update_dialog.cc" line="246"/>
-        <location filename="../common/desktop/update_dialog.cc" line="342"/>
-        <source>An error occurred while installing the update.</source>
-        <translation>Произошла ошибка при установке обновления.</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="315"/>
-        <source>An error occurred while downloading the update: %1</source>
-        <translation>Произошла ошибка при загрузке обновления: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="340"/>
-        <source>The downloaded file is damaged.</source>
-        <translation>Загруженный файл поврежден.</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="375"/>
-        <source>Downloading the update</source>
-        <translation>Загрузка обновления</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="380"/>
-        <source>Cancel</source>
-        <translation>Отмена</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="292"/>
-        <source>Unknown</source>
-        <translation>Неизвестно</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="293"/>
-        <source>Error retrieving update information.</source>
-        <translation>Ошибка при получении информации об обновлении.</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="350"/>
-        <source>Installing the update. Please wait.</source>
-        <translation>Установка обновления. Пожалуйста, подождите.</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_dialog.cc" line="268"/>
-        <source>No updates available.</source>
-        <translation>Нет доступных обновлений.</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateServerDialog</name>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="14"/>
-        <source>Update Server</source>
-        <translation>Сервер обновлений</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="25"/>
-        <source>Update server:</source>
-        <translation>Сервер обновлений:</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="45"/>
-        <source>Public key:</source>
-        <translation>Публичный ключ:</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="57"/>
-        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
-        <translation>Если сервер обновлений не указан, используется сервер по умолчанию. Если публичный ключ не указан, используется встроенный ключ.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="140"/>
-        <source>An invalid update server address was entered.</source>
-        <translation>Был введен неверный адрес сервера обновлений.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="148"/>
-        <source>Enter the update server address.</source>
-        <translation>Введите адрес сервера обновлений.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="158"/>
-        <source>An invalid public key was entered.</source>
-        <translation>Введен некорректный публичный ключ.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="172"/>
-        <source>Failed to save the update server.</source>
-        <translation>Не удалось сохранить настройки сервера обновлений.</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="35"/>
-        <source>Server address:</source>
-        <translation>Адрес сервера:</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.ui" line="67"/>
-        <source>Original Aspia server</source>
-        <translation>Оригинальный сервер Aspia</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="90"/>
-        <source>Switch to the original update server</source>
-        <translation>Переход на оригинальный сервер обновлений</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="91"/>
-        <source>The client will check for updates at https://aspia.org/updates using the public key of the original Aspia.
-
-Updates from our server will no longer be offered.
-When the original Aspia releases a version newer than the installed one, the client will update to the original build; client settings are kept.
-This is a one-way switch: to return to the mod, the server and key must be entered again.</source>
-        <translation>Клиент будет проверять обновления по https://aspia.org/updates с публичным ключом оригинальной Aspia.
-
-Обновления с нашего сервера больше не будут предлагаться.
-Когда оригинальная Aspia выпустит версию новее установленной, клиент обновится до оригинальной сборки; настройки клиента сохранятся.
-Это одностороннее переключение: чтобы вернуться к моду, нужно снова указать сервер и ключ.</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateServerPresets</name>
-    <message>
-        <location filename="../common/desktop/update_server_presets.cc" line="146"/>
-        <source>Main server (aspia.kn1ght.ru)</source>
-        <translation>Основной сервер (aspia.kn1ght.ru)</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_server_presets.cc" line="149"/>
-        <source>GitHub Pages mirror</source>
-        <translation>Зеркало GitHub Pages</translation>
-    </message>
-    <message>
-        <location filename="../common/desktop/update_server_presets.cc" line="151"/>
-        <source>Custom server...</source>
-        <translation>Свой сервер...</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateSettingsWidget</name>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="65"/>
-        <source>Check for updates on startup</source>
-        <translation type="unfinished">Проверять обновления при запуске</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="76"/>
-        <location filename="../host/android/update_settings_widget.cc" line="73"/>
-        <source>Update channel</source>
-        <translation type="unfinished">Канал обновлений</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="77"/>
-        <location filename="../host/android/update_settings_widget.cc" line="74"/>
-        <source>Stable</source>
-        <translation type="unfinished">Стабильный</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="78"/>
-        <location filename="../host/android/update_settings_widget.cc" line="75"/>
-        <source>Beta</source>
-        <translation type="unfinished">Бета</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="79"/>
-        <location filename="../host/android/update_settings_widget.cc" line="76"/>
-        <source>Alpha</source>
-        <translation type="unfinished">Альфа</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="81"/>
-        <location filename="../host/android/update_settings_widget.cc" line="78"/>
-        <source>Update server</source>
-        <translation type="unfinished">Сервер обновлений</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="83"/>
-        <location filename="../host/android/update_settings_widget.cc" line="80"/>
-        <source>Public key</source>
-        <translation type="unfinished">Публичный ключ</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="86"/>
-        <location filename="../host/android/update_settings_widget.cc" line="83"/>
-        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
-        <translation type="unfinished">Если сервер обновлений не указан, используется сервер по умолчанию. Если публичный ключ не указан, используется встроенный ключ.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="91"/>
-        <location filename="../host/android/update_settings_widget.cc" line="88"/>
-        <source>Check for updates</source>
-        <translation type="unfinished">Проверить обновления</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="146"/>
-        <location filename="../client/android/update_settings_widget.cc" line="155"/>
-        <location filename="../client/android/update_settings_widget.cc" line="166"/>
-        <location filename="../host/android/update_settings_widget.cc" line="138"/>
-        <location filename="../host/android/update_settings_widget.cc" line="147"/>
-        <source>Error</source>
-        <translation type="unfinished">Ошибка</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="146"/>
-        <location filename="../host/android/update_settings_widget.cc" line="138"/>
-        <source>An invalid update server address was entered.</source>
-        <translation type="unfinished">Был введен неверный адрес сервера обновлений.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="155"/>
-        <location filename="../host/android/update_settings_widget.cc" line="147"/>
-        <source>An invalid public key was entered.</source>
-        <translation type="unfinished">Введен некорректный публичный ключ.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/update_settings_widget.cc" line="166"/>
-        <source>Failed to save the update server.</source>
-        <translation type="unfinished">Не удалось сохранить настройки сервера обновлений.</translation>
-    </message>
-</context>
-<context>
-    <name>UpdateWidget</name>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="76"/>
-        <location filename="../common/android/update_widget.cc" line="273"/>
-        <location filename="../common/android/update_widget.cc" line="282"/>
-        <location filename="../common/android/update_widget.cc" line="292"/>
-        <source>Update</source>
-        <translation>Обновление</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="82"/>
-        <source>Check again</source>
-        <translation>Проверить снова</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="85"/>
-        <source>What&apos;s new</source>
-        <translation>Что нового</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="210"/>
-        <location filename="../common/android/update_widget.cc" line="359"/>
-        <source>Installed version: %1</source>
-        <translation>Установленная версия: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="166"/>
-        <source>Receiving information...</source>
-        <translation>Получение информации...</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="192"/>
-        <source>No updates available.</source>
-        <translation>Нет доступных обновлений.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="211"/>
-        <source>Error retrieving update information.</source>
-        <translation>Ошибка при получении информации об обновлении.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="240"/>
-        <source>An error occurred while downloading the update: %1</source>
-        <translation>Произошла ошибка при загрузке обновления: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="261"/>
-        <source>The downloaded file is damaged.</source>
-        <translation>Загруженный файл поврежден.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="263"/>
-        <location filename="../common/android/update_widget.cc" line="319"/>
-        <source>An error occurred while installing the update.</source>
-        <translation>Произошла ошибка при установке обновления.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="274"/>
-        <source>Install the update yourself: %1</source>
-        <translation>Установите обновление самостоятельно: %1</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="283"/>
-        <source>To install the update, allow this application to install unknown apps on the next screen.</source>
-        <translation>Чтобы установить обновление, разрешите этому приложению установку неизвестных приложений на следующем экране.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="284"/>
-        <source>Allow</source>
-        <translation>Разрешить</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="293"/>
-        <source>An update will be downloaded. All connected sessions will be terminated and all unsaved data will be lost.</source>
-        <translation>Обновление будет загружено. Все подключенные сессии будут завершены, все несохраненные данные будут потеряны.</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="294"/>
-        <source>Continue</source>
-        <translation>Продолжить</translation>
-    </message>
-    <message>
-        <location filename="../common/android/update_widget.cc" line="333"/>
-        <source>Downloading the update. Please wait.</source>
-        <translation>Загрузка обновления. Пожалуйста, подождите.</translation>
-    </message>
-</context>
-<context>
-    <name>UserDialog</name>
-    <message>
-        <location filename="../host/ui/user_dialog.ui" line="14"/>
-        <source>User Properties</source>
-        <translation>Свойства пользователя</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.ui" line="24"/>
-        <source>User Name:</source>
-        <translation>Имя пользователя:</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.ui" line="31"/>
-        <source>Password:</source>
-        <translation>Пароль:</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.ui" line="38"/>
-        <source>Password (repeat):</source>
-        <translation>Пароль (повторить):</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.ui" line="62"/>
-        <source>Disable User Account</source>
-        <translation>Отключить аккаунт пользователя</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.ui" line="69"/>
-        <source>Allowed Session Types:</source>
-        <translation>Разрешенные типы сессий:</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.ui" line="86"/>
-        <source>Check all</source>
-        <translation>Отметить все</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.ui" line="112"/>
-        <source>Uncheck all</source>
-        <translation>Снять все отметки</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.cc" line="184"/>
-        <source>The user name can not be empty and can contain only alphabet characters, numbers and _, -, ., @ characters. It can not consist of digits only.</source>
-        <translation>Имя пользователя не может быть пустым и может содержать только буквы, цифры и символы _, -, ., @. Оно не может состоять только из цифр.</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.cc" line="202"/>
-        <source>The username you entered already exists.</source>
-        <translation>Введенное вами имя пользователя уже существует.</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.cc" line="211"/>
-        <source>The passwords you entered do not match.</source>
-        <translation>Введенные пароли не совпадают.</translation>
-    </message>
-    <message numerus="yes">
-        <location filename="../host/ui/user_dialog.cc" line="222"/>
-        <source>The password can not be shorter than %n characters.</source>
-        <translation>
-            <numerusform>Пароль не должен быть короче %n символа.</numerusform>
-            <numerusform>Пароль не должен быть короче %n символов.</numerusform>
-            <numerusform>Пароль не должен быть короче %n символов.</numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <location filename="../host/ui/user_dialog.cc" line="224"/>
-        <source>The password can not be longer than %n characters.</source>
-        <translation>
-            <numerusform>Пароль не должен превышать %n символ.</numerusform>
-            <numerusform>Пароль не должен превышать %n символа.</numerusform>
-            <numerusform>Пароль не должен превышать %n символов.</numerusform>
-        </translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.cc" line="236"/>
-        <source>Password you entered does not meet the security requirements!</source>
-        <translation>Введенный пароль не отвечает требованиям безопасности!</translation>
-    </message>
-    <message numerus="yes">
-        <location filename="../host/ui/user_dialog.cc" line="239"/>
-        <source>The password must contain lowercase and uppercase characters, numbers and should not be shorter than %n characters.</source>
-        <translation>
-            <numerusform>Пароль должен содержать строчные и прописные символы, цифры и не должен быть короче %n символа.</numerusform>
-            <numerusform>Пароль должен содержать строчные и прописные символы, цифры и не должен быть короче %n символов.</numerusform>
-            <numerusform>Пароль должен содержать строчные и прописные символы, цифры и не должен быть короче %n символов.</numerusform>
-        </translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.cc" line="243"/>
-        <source>Do you want to enter a different password?</source>
-        <translation>Вы хотите ввести другой пароль?</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.cc" line="246"/>
-        <source>Warning</source>
-        <translation>Предупреждение</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.cc" line="264"/>
-        <location filename="../host/ui/user_dialog.cc" line="294"/>
-        <location filename="../host/ui/user_dialog.cc" line="304"/>
-        <source>Unknown internal error when creating or modifying a user.</source>
-        <translation>Неизвестная внутренняя ошибка при создании или изменении пользователя.</translation>
-    </message>
-    <message>
-        <location filename="../host/ui/user_dialog.cc" line="342"/>
-        <source>Double-click to change</source>
-        <translation>Двойной щелчок для изменения</translation>
-    </message>
-</context>
-<context>
-    <name>UserEditorWidget</name>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="170"/>
-        <location filename="../host/android/user_editor_widget.cc" line="183"/>
-        <location filename="../host/android/user_editor_widget.cc" line="203"/>
-        <location filename="../host/android/user_editor_widget.cc" line="216"/>
-        <location filename="../host/android/user_editor_widget.cc" line="224"/>
-        <location filename="../host/android/user_editor_widget.cc" line="247"/>
-        <location filename="../host/android/user_editor_widget.cc" line="258"/>
-        <location filename="../host/android/user_editor_widget.cc" line="281"/>
-        <source>Error</source>
-        <translation>Ошибка</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="183"/>
-        <source>The username you entered already exists.</source>
-        <translation>Введенное вами имя пользователя уже существует.</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="203"/>
-        <source>The passwords you entered do not match.</source>
-        <translation>Введенные пароли не совпадают.</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="225"/>
-        <location filename="../host/android/user_editor_widget.cc" line="248"/>
-        <location filename="../host/android/user_editor_widget.cc" line="259"/>
-        <source>Unknown internal error when creating or modifying a user.</source>
-        <translation>Неизвестная внутренняя ошибка при создании или изменении пользователя.</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="114"/>
-        <source>User name</source>
-        <translation>Имя пользователя</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="116"/>
-        <source>Password</source>
-        <translation>Пароль</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="117"/>
-        <source>Password (repeat)</source>
-        <translation>Пароль (повторно)</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="118"/>
-        <source>Leave the password empty to keep the current one.</source>
-        <translation>Оставьте поле пароля пустым, чтобы сохранить текущий пароль.</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="119"/>
-        <source>User enabled</source>
-        <translation>Пользователь включен</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="120"/>
-        <source>Allowed sessions</source>
-        <translation>Разрешенные сессии</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="121"/>
-        <source>Desktop</source>
-        <translation>Рабочий стол</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="122"/>
-        <source>File Transfer</source>
-        <translation>Передача файлов</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="123"/>
-        <source>Delete user</source>
-        <translation>Удалить пользователя</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="171"/>
-        <source>The user name can not be empty and can contain only alphabet characters, numbers and &quot;_&quot;, &quot;-&quot;, &quot;.&quot;, &quot;@&quot; characters. It can not consist of digits only.</source>
-        <translation>Имя пользователя не может быть пустым и может содержать только буквы, цифры и символы &quot;_&quot;, &quot;-&quot;, &quot;.&quot;, &quot;@&quot;. Оно не может состоять только из цифр.</translation>
-    </message>
-    <message numerus="yes">
-        <location filename="../host/android/user_editor_widget.cc" line="211"/>
-        <source>The password can not be shorter than %n characters.</source>
-        <translation>
-            <numerusform>Пароль не должен быть короче %n символа.</numerusform>
-            <numerusform>Пароль не должен быть короче %n символов.</numerusform>
-            <numerusform>Пароль не должен быть короче %n символов.</numerusform>
-        </translation>
-    </message>
-    <message numerus="yes">
-        <location filename="../host/android/user_editor_widget.cc" line="213"/>
-        <source>The password can not be longer than %n characters.</source>
-        <translation>
-            <numerusform>Пароль не должен превышать %n символ.</numerusform>
-            <numerusform>Пароль не должен превышать %n символа.</numerusform>
-            <numerusform>Пароль не должен превышать %n символов.</numerusform>
-        </translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="273"/>
-        <source>Delete User</source>
-        <translation>Удалить пользователя</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="274"/>
-        <source>Delete the user &quot;%1&quot;?</source>
-        <translation>Удалить пользователя &quot;%1&quot;?</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="274"/>
-        <source>Delete</source>
-        <translation>Удалить</translation>
-    </message>
-    <message>
-        <location filename="../host/android/user_editor_widget.cc" line="281"/>
-        <source>Failed to delete the user.</source>
-        <translation>Не удалось удалить пользователя.</translation>
-    </message>
-</context>
-<context>
-    <name>UserItem</name>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="254"/>
-        <source>&lt;no user&gt;</source>
-        <translation>&lt;нет&gt;</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="289"/>
-        <source>Active</source>
-        <translation>Активен</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="291"/>
-        <source>Connected</source>
-        <translation>Подключен</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="293"/>
-        <source>Connect Query</source>
-        <translation>Подключение</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="295"/>
-        <source>Shadow</source>
-        <translation>Теневой</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="297"/>
-        <source>Disconnected</source>
-        <translation>Отключен</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="299"/>
-        <source>Idle</source>
-        <translation>Простой</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="301"/>
-        <source>Listen</source>
-        <translation>Прослушивание</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="303"/>
-        <source>Reset</source>
-        <translation>Сброс</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="305"/>
-        <source>Down</source>
-        <translation>Неактивен</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="307"/>
-        <source>Init</source>
-        <translation>Инициализация</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/desktop/task_manager_window.cc" line="309"/>
-        <source>Unknown</source>
-        <translation>Неизвестно</translation>
-    </message>
-</context>
-<context>
-    <name>UserListModel</name>
-    <message>
-        <location filename="../client/desktop/management/user_list_model.cc" line="143"/>
-        <source>Name</source>
-        <translation>Имя</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management/user_list_model.cc" line="146"/>
-        <source>Enabled</source>
-        <translation>Включен</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management/user_list_model.cc" line="149"/>
-        <source>Session Types</source>
-        <translation>Типы сессий</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management/user_list_model.cc" line="204"/>
-        <source>Yes</source>
-        <translation>Да</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management/user_list_model.cc" line="204"/>
-        <source>No</source>
-        <translation>Нет</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management/user_list_model.cc" line="211"/>
-        <source>Quick Support</source>
-        <translation>Быстрая поддержка</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management/user_list_model.cc" line="216"/>
-        <source>Administrator</source>
-        <translation>Администратор</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management/user_list_model.cc" line="218"/>
-        <source>Manager</source>
-        <translation>Менеджер</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/management/user_list_model.cc" line="220"/>
-        <source>Operator</source>
-        <translation>Оператор</translation>
-    </message>
-</context>
-<context>
-    <name>UsersWidget</name>
-    <message>
-        <location filename="../host/android/users_widget.cc" line="95"/>
-        <source>No users</source>
-        <translation>Нет пользователей</translation>
-    </message>
-    <message>
-        <location filename="../host/android/users_widget.cc" line="117"/>
-        <source>Enabled</source>
-        <translation>Включен</translation>
-    </message>
-    <message>
-        <location filename="../host/android/users_widget.cc" line="117"/>
-        <source>Disabled</source>
-        <translation>Отключен</translation>
-    </message>
-</context>
-<context>
-    <name>VideoWorker</name>
-    <message>
-        <location filename="../client/workers/video_worker.cc" line="44"/>
-        <source>Unable to create the directory for the recording.</source>
-        <translation>Не удалось создать директорию для файла записи.</translation>
-    </message>
-    <message>
-        <location filename="../client/workers/video_worker.cc" line="46"/>
-        <source>Unable to create the file for the recording.</source>
-        <translation>Не удалось создать файл записи.</translation>
-    </message>
-    <message>
-        <location filename="../client/workers/video_worker.cc" line="48"/>
-        <source>An error occurred while writing the recording.</source>
-        <translation>Произошла ошибка во время записи.</translation>
     </message>
 </context>
 </TS>
