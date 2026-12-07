@@ -28,7 +28,6 @@
 #include "client/page_model.h"
 #include "client/desktop/management/content_widget.h"
 #include "client/desktop/management/host_list_model.h"
-#include "client/router/router_rpc.h"
 #include "client/router/router_types.h"
 
 namespace Ui {
@@ -36,11 +35,9 @@ class RouterHostsWidget;
 } // namespace Ui
 
 class QTimer;
-class RouterSession;
 
 namespace proto::router {
 class HostFilter;
-class HostResult;
 } // namespace proto::router
 
 class RouterHostsWidget final : public ContentWidget
@@ -76,10 +73,6 @@ public:
 
 public slots:
     void onModifyHost();
-    void onDisconnectHost();
-    void onRemoveHost();
-    void onCheckHostUpdates();
-    void onHostTelemetry();
     void onHostUpdateConfig();
     void onHostUsers();
     void onHostFullConfig();
@@ -120,10 +113,6 @@ private:
     void startDrag();
     QString workspaceNameById(qint64 workspace_id) const;
     void saveHostsToFile();
-
-    using HostRequest = void (RouterSession::*)(HostId, RouterCallback<proto::router::HostResult>);
-    void sendHostRequests(const QList<RouterHost>& hosts, HostRequest request,
-                          const std::function<QString(int)>& error_text);
 
     std::unique_ptr<Ui::RouterHostsWidget> ui;
     QString mime_type_;
