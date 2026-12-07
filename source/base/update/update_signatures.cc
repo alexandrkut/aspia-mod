@@ -138,9 +138,10 @@ QByteArray UpdateSignatures::publicKey(const SecureByteArray& private_key)
 // static
 bool UpdateSignatures::isValidPublicKey(const QByteArray& public_key)
 {
-    // A scheme-2 key, or the plain 32-byte Ed25519 key of the 3.6.x line. Our update server still
-    // signs with Ed25519 only, and the built-in kUpdatePublicKeys and the presets carry the 32-byte
-    // key until the server publishes scheme-2 signatures - the dialog must keep accepting it.
+    // A scheme-2 key, or the plain 32-byte Ed25519 key of the 3.6.x line. The server signs its
+    // files with a scheme-2 key now, so a 32-byte key verifies nothing any more, but a machine
+    // configured with one still has it written down: the dialogs read the value and must not call
+    // it broken.
     return public_key.size() == kPublicKeySize ||
            public_key.size() == Ed25519Signature::kPublicKeySize;
 }
@@ -220,9 +221,13 @@ bool UpdateSignatures::verify(const QList<QByteArray>& public_keys, const QByteA
 
         const QString key = entry.value("key").toString();
 
+        // Only a scheme-2 key can have made this entry, and one of 32 bytes cannot: it would be
+        // sliced into an ML-DSA half and an Ed25519 half below, and the first half would read past
+        // the end of the array.
         auto public_key = std::ranges::find_if(public_keys, [&key](const QByteArray& candidate)
         {
-            return isValidPublicKey(candidate) && keyId(candidate) == key;
+            return candidate.size() == kPublicKeySize && isValidPublicKey(candidate) &&
+                   keyId(candidate) == key;
         });
         if (public_key == public_keys.cend())
         {
