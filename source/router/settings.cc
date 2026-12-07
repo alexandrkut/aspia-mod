@@ -130,7 +130,6 @@ const KnownKey kKnownKeys[] =
     { kRouterSection, "two_factor_admin"_ba, ValueKind::BOOLEAN, 1, "" },
     { kRouterSection, "two_factor_manager"_ba, ValueKind::BOOLEAN, 1, "" },
     { kRouterSection, "two_factor_operator"_ba, ValueKind::BOOLEAN, 1, "" },
-    { kRouterSection, "allow_legacy_handshake"_ba, ValueKind::BOOLEAN, 0, "" },
 
     // [stun]
     { kStunSection, "enabled"_ba, ValueKind::BOOLEAN, 1, "" },

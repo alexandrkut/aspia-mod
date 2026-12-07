@@ -463,7 +463,7 @@ TEST_F(RouterSettingsTest, MinimalConfigGetsEveryKnownKey)
         "client/listen_interface", "client/port", "client/white_list",
         "host/listen_interface", "host/port", "host/white_list",
         "relay/listen_interface", "relay/port", "relay/white_list",
-        "router/access_log_days", "router/allow_legacy_handshake",
+        "router/access_log_days",
         "router/device_token_days", "router/two_factor_admin",
         "router/two_factor_manager", "router/two_factor_operator",
         "smtp/from", "smtp/port", "smtp/security", "smtp/server", "smtp/user",
@@ -545,7 +545,6 @@ TEST_F(RouterSettingsTest, FilledValuesAreTheGettersDefaults)
     EXPECT_TRUE(settings.isTwoFactorForAdminEnabled());
     EXPECT_TRUE(settings.isTwoFactorForManagerEnabled());
     EXPECT_TRUE(settings.isTwoFactorForOperatorEnabled());
-    EXPECT_FALSE(settings.allowLegacyHandshake());
 
     EXPECT_TRUE(settings.smtpServer().isEmpty());
     EXPECT_EQ(settings.smtpPort(), 587);
