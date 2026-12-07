@@ -47,7 +47,7 @@ const char kUserVerifier[] = "verifier";
 const char kUserFlags[] = "flags";
 const char kUserSessions[] = "sessions";
 
-const qsizetype kRouterPublicKeySize = 32; 93475a94c (Using ML-KEM-1024 to handshake.)
+const qsizetype kRouterPublicKeySize = 32;
 #pragma pack(push, 2)
 
 struct IconDir

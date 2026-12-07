@@ -24,6 +24,7 @@
 
 class QComboBox;
 class QLineEdit;
+class QPlainTextEdit;
 
 // The entries of an update server preset combo. The custom entry is always the last one; the
 // original Aspia server is not an entry at all - the dialogs have a button of their own for it.
@@ -64,5 +65,8 @@ void fillUpdateServerPresetCombo(QComboBox* combo);
 
 // Puts the address and the key of the preset into the fields. The custom entry leaves them alone.
 void applyUpdateServerPreset(int preset, QLineEdit* server, QLineEdit* public_key);
+
+// The same for a multi-line key field (the host dialog keeps the combined key there).
+void applyUpdateServerPreset(int preset, QLineEdit* server, QPlainTextEdit* public_key);
 
 #endif // COMMON_DESKTOP_UPDATE_SERVER_PRESETS_H

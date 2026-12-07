@@ -47,7 +47,7 @@ UpdateServerDialog::UpdateServerDialog(QWidget* parent)
 
     ui->edit_server->setPlaceholderText(kUpdateServer);
     ui->edit_server->setText(settings.updateServer());
-    ui->edit_public_key->setPlainText(QString::fromLatin1(settings.updatePublicKey().toHex()));
+    ui->edit_public_key->setText(QString::fromLatin1(settings.updatePublicKey().toHex()));
 
     fillUpdateServerPresetCombo(ui->combobox_update_server_preset);
     ui->combobox_update_server_preset->setCurrentIndex(
@@ -129,7 +129,7 @@ void UpdateServerDialog::onButtonBoxClicked(QAbstractButton* button)
     }
 
     const QString server = ui->edit_server->text().trimmed();
-    const QString public_key = ui->edit_public_key->toPlainText().simplified().remove(' ');
+    const QString public_key = ui->edit_public_key->text().simplified().remove(' ');
 
     if (!server.isEmpty())
     {

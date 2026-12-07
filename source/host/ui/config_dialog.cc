@@ -227,7 +227,7 @@ ConfigDialog::ConfigDialog(QWidget* parent)
 
     // A manually typed address or key is no preset anymore.
     connect(ui->edit_update_server, &QLineEdit::textEdited, this, [this]() { selectCustomPreset(); });
-    connect(ui->edit_update_public_key, &QLineEdit::textEdited, this, [this]() { selectCustomPreset(); });
+    connect(ui->edit_update_public_key, &QPlainTextEdit::textChanged, this, [this]() { selectCustomPreset(); });
 
     connect(ui->button_check_updates, &QPushButton::clicked, this, [this]()
     {

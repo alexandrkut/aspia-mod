@@ -23,6 +23,7 @@
 #include <QComboBox>
 #include <QCoreApplication>
 #include <QLineEdit>
+#include <QPlainTextEdit>
 #include <QUrl>
 
 #include "base/build_config.h"
@@ -164,4 +165,18 @@ void applyUpdateServerPreset(int preset, QLineEdit* server, QLineEdit* public_ke
 
     server->setText(address);
     public_key->setText(presetPublicKey(preset));
+}
+
+//--------------------------------------------------------------------------------------------------
+void applyUpdateServerPreset(int preset, QLineEdit* server, QPlainTextEdit* public_key)
+{
+    if (!server || !public_key || preset == kCustomUpdateServerPreset)
+        return;
+
+    const QString address = presetServer(preset);
+    if (address.isEmpty())
+        return;
+
+    server->setText(address);
+    public_key->setPlainText(presetPublicKey(preset));
 }
