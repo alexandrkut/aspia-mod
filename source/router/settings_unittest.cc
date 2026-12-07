@@ -19,10 +19,12 @@
 #include "router/settings.h"
 
 #include <QFile>
+#include <QFileInfo>
 #include <QTemporaryDir>
 
 #include <gtest/gtest.h>
 
+#include "base/build_config.h"
 #include "base/crypto/secure_byte_array.h"
 #include "proto/router.h"
 
@@ -46,6 +48,46 @@ protected:
         QFile file(file_path_);
         ASSERT_TRUE(file.open(QFile::WriteOnly));
         ASSERT_EQ(file.write(content), content.size());
+    }
+
+    QByteArray readConfig() const
+    {
+        QFile file(file_path_);
+        if (!file.open(QFile::ReadOnly))
+            return QByteArray();
+
+        return file.readAll();
+    }
+
+    // The keys the file mentions, as "section/key", sorted the way IniFile writes them. Sections
+    // and keys are written in alphabetical order, so a complete file reads back in one order.
+    static QStringList keysOf(const QByteArray& content)
+    {
+        QStringList result;
+        QString section;
+
+        for (const QByteArray& raw_line : content.split('\n'))
+        {
+            const QString line = QString::fromUtf8(raw_line).trimmed();
+            if (line.isEmpty() || line.startsWith(QLatin1Char(';')) ||
+                line.startsWith(QLatin1Char('#')))
+            {
+                continue;
+            }
+
+            if (line.startsWith(QLatin1Char('[')))
+            {
+                section = line.mid(1, line.indexOf(QLatin1Char(']')) - 1);
+                continue;
+            }
+
+            const int position = line.indexOf(QLatin1Char('='));
+            if (position > 0)
+                result.append(section + QLatin1Char('/') + line.left(position));
+        }
+
+        result.sort();
+        return result;
     }
 
     QTemporaryDir temp_dir_;
@@ -449,4 +491,121 @@ TEST_F(RouterSettingsTest, DamagedHostPrivateKeyIsNotMissing)
     const std::optional<SecureByteArray> private_key = Settings().hostPrivateKey();
     ASSERT_TRUE(private_key.has_value());
     EXPECT_TRUE(private_key->isEmpty());
+}
+
+//--------------------------------------------------------------------------------------------------
+// A configuration written before the keys existed gains every key the code reads, and the key it
+// already has keeps its value.
+TEST_F(RouterSettingsTest, MinimalConfigGetsEveryKnownKey)
+{
+    writeConfig("[router]\naccess_log_days=10\n");
+
+    Settings::load();
+
+    const QStringList expected =
+    {
+        "client/listen_interface", "client/port", "client/white_list",
+        "host/listen_interface", "host/port", "host/white_list",
+        "relay/listen_interface", "relay/port", "relay/white_list",
+        "router/access_log_days", "router/allow_legacy_handshake",
+        "router/device_token_days", "router/two_factor_admin",
+        "router/two_factor_manager", "router/two_factor_operator",
+        "smtp/from", "smtp/port", "smtp/security", "smtp/server", "smtp/user",
+        "stun/enabled", "stun/listen_interface", "stun/port"
+    };
+
+    EXPECT_EQ(keysOf(readConfig()), expected);
+
+    // The key the file mentioned is not overwritten by the fill.
+    EXPECT_EQ(Settings().accessLogDays(), 10);
+}
+
+//--------------------------------------------------------------------------------------------------
+// A file that mentions every key has nothing to gain from a load, so it is not written: the
+// comment below would not survive a rewrite.
+TEST_F(RouterSettingsTest, CompleteConfigIsNotRewritten)
+{
+    {
+        Settings settings;
+        settings.reset();
+        ASSERT_TRUE(settings.sync());
+    }
+
+    QByteArray complete = readConfig();
+    ASSERT_FALSE(complete.isEmpty());
+    complete += "; kept by the operator\n";
+    writeConfig(complete);
+
+    Settings::load();
+
+    EXPECT_EQ(readConfig(), complete);
+}
+
+//--------------------------------------------------------------------------------------------------
+// The fill happens once: the second load finds every key and writes nothing.
+TEST_F(RouterSettingsTest, SecondLoadChangesNothing)
+{
+    writeConfig("[router]\n");
+
+    Settings::load();
+    const QByteArray filled = readConfig();
+    ASSERT_FALSE(filled.isEmpty());
+
+    Settings::load();
+
+    EXPECT_EQ(readConfig(), filled);
+}
+
+//--------------------------------------------------------------------------------------------------
+// What the fill writes is what the getters fall back to, so no value of the running router
+// changes when the keys appear.
+TEST_F(RouterSettingsTest, FilledValuesAreTheGettersDefaults)
+{
+    writeConfig("[router]\n");
+
+    Settings::load();
+
+    const Settings settings;
+
+    EXPECT_EQ(settings.hostPort(), kDefaultRouterHostTcpPort);
+    EXPECT_EQ(settings.clientPort(), kDefaultRouterClientTcpPort);
+    EXPECT_EQ(settings.relayPort(), kDefaultRouterRelayTcpPort);
+
+    EXPECT_TRUE(settings.hostListenInterface().isEmpty());
+    EXPECT_TRUE(settings.clientListenInterface().isEmpty());
+    EXPECT_TRUE(settings.relayListenInterface().isEmpty());
+    EXPECT_TRUE(settings.stunListenInterface().isEmpty());
+
+    EXPECT_TRUE(settings.hostWhiteList().isEmpty());
+    EXPECT_TRUE(settings.clientWhiteList().isEmpty());
+    EXPECT_TRUE(settings.relayWhiteList().isEmpty());
+
+    EXPECT_TRUE(settings.isStunEnabled());
+    EXPECT_EQ(settings.stunPort(), kDefaultStunPort);
+
+    EXPECT_EQ(settings.accessLogDays(), 45);
+    EXPECT_EQ(settings.deviceTokenDays(), 14);
+
+    EXPECT_TRUE(settings.isTwoFactorForAdminEnabled());
+    EXPECT_TRUE(settings.isTwoFactorForManagerEnabled());
+    EXPECT_TRUE(settings.isTwoFactorForOperatorEnabled());
+    EXPECT_FALSE(settings.allowLegacyHandshake());
+
+    EXPECT_TRUE(settings.smtpServer().isEmpty());
+    EXPECT_EQ(settings.smtpPort(), 587);
+    EXPECT_EQ(settings.smtpSecurity(), Settings::SmtpSecurity::STARTTLS);
+    EXPECT_TRUE(settings.smtpUser().isEmpty());
+    EXPECT_TRUE(settings.smtpFrom().isEmpty());
+}
+
+//--------------------------------------------------------------------------------------------------
+// No file means no configuration at all. It is written by --create-config, which also writes the
+// secrets a file of defaults could not, so a load must not conjure one up.
+TEST_F(RouterSettingsTest, MissingFileIsNotCreated)
+{
+    ASSERT_FALSE(QFileInfo::exists(file_path_));
+
+    Settings::load();
+
+    EXPECT_FALSE(QFileInfo::exists(file_path_));
 }

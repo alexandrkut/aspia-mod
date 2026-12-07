@@ -18,6 +18,8 @@
 
 #include "router/settings.h"
 
+#include <QFileInfo>
+
 #include "base/build_config.h"
 #include "base/logging.h"
 #include "base/crypto/secure_byte_array.h"
@@ -86,6 +88,63 @@ QString configFilePath()
     return BasePaths::appConfigDir() + "/router.conf";
 }
 
+// How a key of the table below is stored, which says both the accessor and the default it takes.
+enum class ValueKind { UINT16, INT64, BOOLEAN, TEXT };
+
+struct KnownKey
+{
+    const QByteArray& section;
+    const QByteArray& key;
+    ValueKind kind;
+    qlonglong number; // UINT16, INT64 and BOOLEAN keep their value here.
+    const char* text; // TEXT keeps its value here.
+};
+
+// Every key the getters read, each with the value a file that does not mention it gets. load()
+// writes these into a configuration that predates them, so an upgraded installation ends up with
+// the whole key set and the file says what the router actually uses.
+//
+// The values are the ones the getters fall back to, taken from the same constants, so the table
+// and the getters cannot drift apart. Secrets are deliberately absent: a private key, a seed and
+// a password have no default to write - --create-config creates them.
+const KnownKey kKnownKeys[] =
+{
+    // [host]
+    { kHostSection, "port"_ba, ValueKind::UINT16, kDefaultRouterHostTcpPort, "" },
+    { kHostSection, kListenInterfaceKey, ValueKind::TEXT, 0, "" },
+    { kHostSection, kWhiteListKey, ValueKind::TEXT, 0, "" },
+
+    // [client]
+    { kClientSection, "port"_ba, ValueKind::UINT16, kDefaultRouterClientTcpPort, "" },
+    { kClientSection, kListenInterfaceKey, ValueKind::TEXT, 0, "" },
+    { kClientSection, kWhiteListKey, ValueKind::TEXT, 0, "" },
+
+    // [relay]
+    { kRelaySection, "port"_ba, ValueKind::UINT16, kDefaultRouterRelayTcpPort, "" },
+    { kRelaySection, kListenInterfaceKey, ValueKind::TEXT, 0, "" },
+    { kRelaySection, kWhiteListKey, ValueKind::TEXT, 0, "" },
+
+    // [router]
+    { kRouterSection, "access_log_days"_ba, ValueKind::INT64, kDefaultAccessLogDays, "" },
+    { kRouterSection, "device_token_days"_ba, ValueKind::INT64, kDefaultDeviceTokenDays, "" },
+    { kRouterSection, "two_factor_admin"_ba, ValueKind::BOOLEAN, 1, "" },
+    { kRouterSection, "two_factor_manager"_ba, ValueKind::BOOLEAN, 1, "" },
+    { kRouterSection, "two_factor_operator"_ba, ValueKind::BOOLEAN, 1, "" },
+    { kRouterSection, "allow_legacy_handshake"_ba, ValueKind::BOOLEAN, 0, "" },
+
+    // [stun]
+    { kStunSection, "enabled"_ba, ValueKind::BOOLEAN, 1, "" },
+    { kStunSection, "port"_ba, ValueKind::UINT16, kDefaultStunPort, "" },
+    { kStunSection, kListenInterfaceKey, ValueKind::TEXT, 0, "" },
+
+    // [smtp]
+    { kSmtpSection, "server"_ba, ValueKind::TEXT, 0, "" },
+    { kSmtpSection, "port"_ba, ValueKind::UINT16, kDefaultSmtpPort, "" },
+    { kSmtpSection, "security"_ba, ValueKind::TEXT, 0, smtpSecurityName(kDefaultSmtpSecurity) },
+    { kSmtpSection, "user"_ba, ValueKind::TEXT, 0, "" },
+    { kSmtpSection, "from"_ba, ValueKind::TEXT, 0, "" }
+};
+
 } // namespace
 //--------------------------------------------------------------------------------------------------
 Settings::Settings()
@@ -103,7 +162,9 @@ Settings::~Settings() = default;
 // static
 void Settings::load()
 {
-    g_instance = std::make_unique<const Settings>();
+    std::unique_ptr<Settings> settings = std::make_unique<Settings>();
+    settings->fillMissingKeys();
+    g_instance = std::move(settings);
 }
 
 //--------------------------------------------------------------------------------------------------
@@ -170,6 +231,58 @@ void Settings::reset()
 bool Settings::sync()
 {
     return ini_.sync();
+}
+
+//--------------------------------------------------------------------------------------------------
+void Settings::fillMissingKeys()
+{
+    // A file that was not read as a whole is never written: it stays for its owner to repair.
+    if (ini_.hasErrors())
+        return;
+
+    // No file means no configuration at all - --create-config writes one, secrets included, and a
+    // file of defaults without them would only get in the way of that.
+    if (!QFileInfo::exists(ini_.filePath()))
+        return;
+
+    bool added = false;
+
+    for (const KnownKey& known : kKnownKeys)
+    {
+        if (ini_.contains(known.section, known.key))
+            continue;
+
+        switch (known.kind)
+        {
+            case ValueKind::UINT16:
+                ini_.setUInt16Value(known.section, known.key,
+                                    static_cast<quint16>(known.number));
+                break;
+
+            case ValueKind::INT64:
+                ini_.setInt64Value(known.section, known.key, known.number);
+                break;
+
+            case ValueKind::BOOLEAN:
+                ini_.setBooleanValue(known.section, known.key, known.number != 0);
+                break;
+
+            case ValueKind::TEXT:
+                ini_.setStringValue(known.section, known.key, QString::fromUtf8(known.text));
+                break;
+        }
+
+        added = true;
+    }
+
+    // A file that already has every key is not touched, so its mtime and its formatting survive.
+    if (!added)
+        return;
+
+    if (sync())
+        LOG(INFO) << "Added the keys missing from" << ini_.filePath();
+    else
+        LOG(ERROR) << "Unable to write the keys missing from" << ini_.filePath();
 }
 
 //--------------------------------------------------------------------------------------------------
