@@ -142,6 +142,12 @@ bool IniFile::isEmpty() const
 }
 
 //--------------------------------------------------------------------------------------------------
+bool IniFile::contains(const QByteArray& section, const QByteArray& key) const
+{
+    return rawValue(section, key) != nullptr;
+}
+
+//--------------------------------------------------------------------------------------------------
 bool IniFile::sync()
 {
     // The settings of a file that did not read as a whole are empty, so writing them back would

@@ -55,6 +55,10 @@ public:
     bool isEmpty() const;
     bool hasErrors() const { return has_errors_; }
 
+    // Whether the file mentions the key at all. A key that is present with an empty value is
+    // contained; only one the file does not name is not.
+    bool contains(const QByteArray& section, const QByteArray& key) const;
+
     // Replaces the file as a whole, leaving the previous one untouched if writing fails. A file
     // that was not read correctly (hasErrors()) is never written, so its owner can repair it.
     bool sync();

@@ -101,6 +101,20 @@ TEST_F(IniFileTest, unknown_section_or_key_is_empty)
     EXPECT_TRUE(ini.stringValue("Peer", "port").isEmpty());
 }
 
+TEST_F(IniFileTest, contains_says_whether_the_file_mentions_a_key)
+{
+    writeFile("[Server]\nport=8060\nhost=\n");
+
+    IniFile ini(filePath());
+
+    EXPECT_TRUE(ini.contains("Server", "port"));
+    // A key present with an empty value is mentioned; only an absent one is not.
+    EXPECT_TRUE(ini.contains("Server", "host"));
+    EXPECT_FALSE(ini.contains("Server", "address"));
+    EXPECT_FALSE(ini.contains("Peer", "port"));
+    EXPECT_FALSE(ini.contains("server", "port"));
+}
+
 TEST_F(IniFileTest, spaces_are_trimmed)
 {
     writeFile("  [ Server ]  \n\t port \t = \t 8060 \t\n");
