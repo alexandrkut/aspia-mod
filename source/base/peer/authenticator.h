@@ -78,6 +78,11 @@ public:
     static const proto::key_exchange::HandshakeVersion kCurrentHandshakeVersion;
 
     void setMinimumHandshakeVersion(proto::key_exchange::HandshakeVersion version);
+
+    // Accepts SRP with a handshake version below V1 - the handshake of the 3.6.x peers, which
+    // carries no proof of the password. Off by default; only a listener that was told to open
+    // the transition sets it, so a router that never asked for it still speaks V1 alone.
+    void setAcceptLegacyHandshake(bool enable);
     void start();
 
     [[nodiscard]] proto::key_exchange::Identify identify() const { return identify_; }
@@ -152,6 +157,7 @@ protected:
     [[nodiscard]] bool setPeerDisplayName(std::string_view display_name);
 
     proto::key_exchange::HandshakeVersion minimum_handshake_version_;
+    bool accept_legacy_handshake_ = false;
 
     proto::key_exchange::Encryption encryption_;
     proto::key_exchange::Identify identify_;

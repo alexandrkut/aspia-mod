@@ -57,6 +57,10 @@ public:
 
     void setMinimumHandshakeVersion(proto::key_exchange::HandshakeVersion version);
 
+    // Passes the legacy (version 0) handshake allowance to every authenticator this server
+    // creates. Off by default, so a listener that never asks for it refuses SRP below V1.
+    void setAcceptLegacyHandshake(bool enable);
+
     // Maximum number of handshakes that may be in progress simultaneously. New TCP connections
     // are accepted and immediately closed once the cap is reached. Defaults to 32 - tuned for a
     // single host. The router serves many peers and should raise this (e.g. to 128).
@@ -106,6 +110,7 @@ private:
 
     quint32 anonymous_session_types_ = 0;
     proto::key_exchange::HandshakeVersion minimum_handshake_version_;
+    bool accept_legacy_handshake_ = false;
 
     // Empty list means any address is allowed.
     QStringList white_list_;

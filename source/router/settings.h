@@ -111,6 +111,13 @@ public:
     // this build does not know is answered as protected.
     bool isTwoFactorEnabledFor(quint32 session_type) const;
 
+    // Whether the client and relay listeners answer the legacy handshake (SRP with handshake
+    // version 0), which is what 3.6.x peers speak. Off by default: a router that never mentioned
+    // the key keeps the modern handshake only, and an operator who needs the transition writes
+    // "allow_legacy_handshake = true" into the [router] section.
+    void setAllowLegacyHandshake(bool enable);
+    bool allowLegacyHandshake() const;
+
     void setStunPort(quint16 port);
     quint16 stunPort() const;
 

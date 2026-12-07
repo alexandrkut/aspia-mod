@@ -293,7 +293,8 @@ void ServerAuthenticator::onClientHello(const QByteArray& buffer)
     handshake_version_ = std::min(offered_version, kCurrentHandshakeVersion);
 
     if (identify_ != proto::key_exchange::IDENTIFY_ANONYMOUS_V0 &&
-        handshake_version_ < proto::key_exchange::HANDSHAKE_VERSION_1)
+        handshake_version_ < proto::key_exchange::HANDSHAKE_VERSION_1 &&
+        !accept_legacy_handshake_)
     {
         CLOG(ERROR) << "Handshake version" << handshake_version_
                     << "is accepted for ANONYMOUS_V0 only";

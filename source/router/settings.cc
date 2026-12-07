@@ -155,6 +155,7 @@ void Settings::reset()
     setTwoFactorForAdmin(true);
     setTwoFactorForManager(true);
     setTwoFactorForOperator(true);
+    setAllowLegacyHandshake(false);
     setAccessLogDays(kDefaultAccessLogDays);
     setDeviceTokenDays(kDefaultDeviceTokenDays);
     setSmtpServer(QString());
@@ -464,6 +465,18 @@ bool Settings::isTwoFactorEnabledFor(quint32 session_type) const
             LOG(WARNING) << "Unknown role " << session_type << ". The second factor stays required";
             return true;
     }
+}
+
+//--------------------------------------------------------------------------------------------------
+void Settings::setAllowLegacyHandshake(bool enable)
+{
+    ini_.setBooleanValue(kRouterSection, "allow_legacy_handshake", enable);
+}
+
+//--------------------------------------------------------------------------------------------------
+bool Settings::allowLegacyHandshake() const
+{
+    return ini_.booleanValue(kRouterSection, "allow_legacy_handshake", false);
 }
 
 //--------------------------------------------------------------------------------------------------

@@ -285,6 +285,102 @@ protected:
         *server_to_client = SecureByteArray(key.result());
     }
 
+    // Plays a 3.6.x client by hand: SRP with handshake version 0, without ML-KEM and without a
+    // proof of the password - the exchange a router that opened the legacy handshake has to
+    // answer. The client reports the version of its own line, so the server cannot take it for a
+    // current peer that downgraded. Returns the key such a client derives for the messages of
+    // the server.
+    void handshakeLegacySrpByHand(SecureByteArray* server_to_client)
+    {
+        QList<QByteArray> server_messages;
+        from_server_ = [&server_messages](int /* index */, QByteArray* message)
+        {
+            server_messages.append(*message);
+        };
+
+        X25519KeyPair x25519_keys = X25519KeyPair::create();
+        ASSERT_TRUE(x25519_keys.isValid());
+
+        proto::key_exchange::ClientHello client_hello;
+        client_hello.set_encryption(proto::key_exchange::ENCRYPTION_AES256_GCM);
+        client_hello.set_identify(proto::key_exchange::IDENTIFY_SRP);
+        client_hello.set_x25519_public_key(x25519_keys.publicKey().toStdString());
+        client_hello.set_iv(QByteArray(12, 'c').toStdString());
+        const QByteArray client_hello_message = serialize(client_hello);
+
+        server_.start();
+        server_.onIncomingMessage(client_hello_message);
+        ASSERT_TRUE(wait([&server_messages]() { return server_messages.size() == 1; }));
+
+        proto::key_exchange::ServerHello server_hello;
+        ASSERT_TRUE(parse(server_messages[0], &server_hello));
+        ASSERT_EQ(server_hello.handshake_version(), proto::key_exchange::HANDSHAKE_VERSION_0);
+        ASSERT_TRUE(server_hello.mlkem_ciphertext().empty());
+
+        const QByteArray server_x25519_key =
+            QByteArray::fromStdString(server_hello.x25519_public_key());
+
+        // A 3.6.x client hashes the ClientHello, the X25519 secret and its ServerHello, and adds
+        // no ML-KEM secret: that handshake has none.
+        GenericHash transcript(GenericHash::SHA256);
+        transcript.addData(client_hello_message);
+        transcript.addData(x25519_keys.sessionKey(server_x25519_key));
+        transcript.addData(server_messages[0]);
+
+        proto::key_exchange::SrpIdentify identify;
+        identify.set_username(kUserName);
+        const QByteArray identify_message = serialize(identify);
+        transcript.addData(identify_message);
+
+        server_.onIncomingMessage(identify_message);
+        ASSERT_TRUE(wait([&server_messages]() { return server_messages.size() == 2; }));
+        transcript.addData(server_messages[1]);
+
+        proto::key_exchange::SrpServerKeyExchange server_key_exchange;
+        ASSERT_TRUE(parse(server_messages[1], &server_key_exchange));
+
+        const BigNum N = BigNum::fromStdString(server_key_exchange.number());
+        const BigNum g = BigNum::fromStdString(server_key_exchange.generator());
+        const BigNum s = BigNum::fromStdString(server_key_exchange.salt());
+        const BigNum B = BigNum::fromStdString(server_key_exchange.b());
+        const BigNum a = BigNum::fromByteArray(Random::byteArray(128));
+        const BigNum A = SrpMath::calc_A(a, N, g);
+        const BigNum u = SrpMath::calc_u(A, B, N);
+        const BigNum x =
+            SrpMath::calc_x(s, QLatin1String(kUserName), SecureString(QLatin1String(kPassword)));
+        const BigNum srp_key = SrpMath::calcClientKey(N, B, g, x, a, u);
+        ASSERT_TRUE(srp_key.isValid());
+
+        // Version 0 carries no proof: the server does not ask for one.
+        proto::key_exchange::SrpClientKeyExchange client_key_exchange;
+        client_key_exchange.set_a(A.toStdString());
+        client_key_exchange.set_iv(QByteArray(12, 'k').toStdString());
+
+        const QByteArray client_key_exchange_message = serialize(client_key_exchange);
+        transcript.addData(client_key_exchange_message);
+        transcript.addData(srp_key.toByteArray());
+
+        server_.onIncomingMessage(client_key_exchange_message);
+        ASSERT_TRUE(wait([&server_messages]() { return server_messages.size() == 3; }));
+
+        proto::key_exchange::SessionResponse response;
+        response.set_session_type(kSessionType);
+        setOldVersion(response.mutable_version());
+        response.set_os_name("Windows");
+        response.set_computer_name("client");
+        response.set_arch("x86_64");
+        response.set_cpu_cores(4);
+
+        server_.onIncomingMessage(serialize(response));
+        ASSERT_TRUE(wait([this]() { return server_result_.has_value(); }));
+
+        GenericHash key(GenericHash::SHA256);
+        key.addData(transcript.result());
+        key.addData(QByteArrayLiteral("aspia/v1/s2c"));
+
+        *server_to_client = SecureByteArray(key.result());
+    }
+
     ClientAuthenticator client_;
     ServerAuthenticator server_;
 
@@ -449,6 +545,69 @@ TEST_F(AuthenticatorTest, SrpOfVersionZeroIsRefused)
     ASSERT_TRUE(run([this]() { return server_result_.has_value(); }));
     EXPECT_EQ(*server_result_, Authenticator::ErrorCode::PROTOCOL_ERROR);
     EXPECT_EQ(server_messages_, 0);
+}
+
+//--------------------------------------------------------------------------------------------------
+// The same refusal with the switch at the value a configuration that never mentioned it has:
+// nothing opens the transition, so version 0 SRP does not get past ClientHello.
+TEST_F(AuthenticatorTest, SrpOfVersionZeroIsRefusedWhenTheLegacyHandshakeIsOff)
+{
+    server_.setAcceptLegacyHandshake(false);
+
+    from_client_ = [](int index, QByteArray* message)
+    {
+        if (index == kClientHello)
+            stripClientHello(message);
+    };
+
+    ASSERT_TRUE(run([this]() { return server_result_.has_value(); }));
+    EXPECT_EQ(*server_result_, Authenticator::ErrorCode::PROTOCOL_ERROR);
+    EXPECT_EQ(server_messages_, 0);
+}
+
+//--------------------------------------------------------------------------------------------------
+// With the switch on, a 3.6.x client completes the exchange: version 0 SRP without a proof, and
+// the server arrives at the key the client derives.
+TEST_F(AuthenticatorTest, SrpOfVersionZeroIsAcceptedWhenTheLegacyHandshakeIsAllowed)
+{
+    server_.setAcceptLegacyHandshake(true);
+
+    SecureByteArray server_to_client;
+    ASSERT_NO_FATAL_FAILURE(handshakeLegacySrpByHand(&server_to_client));
+
+    EXPECT_EQ(*server_result_, Authenticator::ErrorCode::SUCCESS);
+    EXPECT_TRUE(server_to_client == server_.sessionKey(Authenticator::Direction::ENCRYPT));
+}
+
+//--------------------------------------------------------------------------------------------------
+// The switch opens version 0 for the peers that speak it, not for a current peer that offers it:
+// a 3.7 client offering version 0 is still refused, and only by the server - the client has
+// already reported success by then.
+TEST_F(AuthenticatorTest, SrpOfVersionZeroFromACurrentPeerIsRefusedWhenTheLegacyHandshakeIsAllowed)
+{
+    server_.setAcceptLegacyHandshake(true);
+
+    from_client_ = [](int index, QByteArray* message)
+    {
+        if (index == kClientHello)
+            stripClientHello(message);
+    };
+
+    from_server_ = [](int index, QByteArray* message)
+    {
+        if (index != kSessionChallenge)
+            return;
+
+        // Let the client past its own guard, so that the refusal shown here is the server's.
+        proto::key_exchange::SessionChallenge challenge;
+        ASSERT_TRUE(parse(*message, &challenge));
+        setOldVersion(challenge.mutable_version());
+        *message = serialize(challenge);
+    };
+
+    ASSERT_TRUE(run([this]() { return client_result_ && server_result_; }));
+    EXPECT_EQ(*client_result_, Authenticator::ErrorCode::SUCCESS);
+    EXPECT_EQ(*server_result_, Authenticator::ErrorCode::PROTOCOL_ERROR);
 }
 
 //--------------------------------------------------------------------------------------------------

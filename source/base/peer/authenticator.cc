@@ -144,6 +144,13 @@ void Authenticator::setMinimumHandshakeVersion(proto::key_exchange::HandshakeVer
 }
 
 //--------------------------------------------------------------------------------------------------
+void Authenticator::setAcceptLegacyHandshake(bool enable)
+{
+    CLOG(TRACE) << "Accept legacy handshake:" << enable;
+    accept_legacy_handshake_ = enable;
+}
+
+//--------------------------------------------------------------------------------------------------
 void Authenticator::start()
 {
     if (state() != State::STOPPED)
