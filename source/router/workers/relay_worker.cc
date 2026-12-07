@@ -26,7 +26,6 @@
 #include "base/net/net_utils.h"
 #include "base/net/tcp_channel.h"
 #include "base/net/tcp_server.h"
-#include "proto/key_exchange.h"
 #include "router/relay.h"
 #include "router/settings.h"
 #include "router/shared_key_pool.h"
@@ -152,17 +151,6 @@ void RelayWorker::onPrepare()
     server_->setMaxPendingConnections(kMaxPendingConnections);
     server_->setMaxConnectionsPerMinute(kMaxConnectionsPerMinute);
     server_->setWhiteList(white_list);
-
-    // A relay before the ML-KEM handshake announces itself with handshake version 0. It reaches
-    // this listener only when the operator turns the transition on; otherwise the listener stays
-    // at version 1, the mode the router has shipped in until now.
-    const bool allow_legacy_handshake = settings.allowLegacyHandshake();
-    server_->setMinimumHandshakeVersion(allow_legacy_handshake ?
-        proto::key_exchange::HANDSHAKE_VERSION_0 : proto::key_exchange::HANDSHAKE_VERSION_1);
-    server_->setAcceptLegacyHandshake(allow_legacy_handshake);
-
-    LOG(INFO) << "Relay listener handshake:"
-              << (allow_legacy_handshake ? "legacy (version 0) allowed" : "version 1 required");
 }
 
 //--------------------------------------------------------------------------------------------------

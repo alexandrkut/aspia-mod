@@ -413,50 +413,6 @@ TEST_F(RouterSettingsTest, ResetWritesTheThreeTwoFactorKeysIntoTheFile)
 }
 
 //--------------------------------------------------------------------------------------------------
-// A configuration written before the key existed keeps the modern handshake only.
-TEST_F(RouterSettingsTest, LegacyHandshakeIsOffByDefault)
-{
-    EXPECT_FALSE(Settings().allowLegacyHandshake());
-}
-
-//--------------------------------------------------------------------------------------------------
-// What the router writes has to be what it reads back, in both directions.
-TEST_F(RouterSettingsTest, LegacyHandshakeReadBack)
-{
-    {
-        Settings settings;
-        settings.setAllowLegacyHandshake(true);
-        ASSERT_TRUE(settings.sync());
-    }
-
-    EXPECT_TRUE(Settings().allowLegacyHandshake());
-
-    writeConfig("[router]\nallow_legacy_handshake=false\n");
-    EXPECT_FALSE(Settings().allowLegacyHandshake());
-
-    writeConfig("[router]\nallow_legacy_handshake=true\n");
-    EXPECT_TRUE(Settings().allowLegacyHandshake());
-}
-
-//--------------------------------------------------------------------------------------------------
-// --create-config writes the key with its default, so an operator finds it in the file.
-TEST_F(RouterSettingsTest, ResetWritesTheLegacyHandshakeKey)
-{
-    {
-        Settings settings;
-        settings.setAllowLegacyHandshake(true);
-        settings.reset();
-        ASSERT_TRUE(settings.sync());
-    }
-
-    EXPECT_FALSE(Settings().allowLegacyHandshake());
-
-    QFile file(file_path_);
-    ASSERT_TRUE(file.open(QFile::ReadOnly));
-    EXPECT_TRUE(file.readAll().contains("allow_legacy_handshake"));
-}
-
-//--------------------------------------------------------------------------------------------------
 // The seeds of hosts, relays and clients are kept apart, in the sections of their own.
 
 TEST_F(RouterSettingsTest, MlkemSeedsReadBack)

@@ -94,12 +94,6 @@ void TcpServer::setMinimumHandshakeVersion(proto::key_exchange::HandshakeVersion
 }
 
 //--------------------------------------------------------------------------------------------------
-void TcpServer::setAcceptLegacyHandshake(bool enable)
-{
-    accept_legacy_handshake_ = enable;
-}
-
-//--------------------------------------------------------------------------------------------------
 void TcpServer::setMaxPendingConnections(int max_pending)
 {
     if (max_pending <= 0)
@@ -303,7 +297,6 @@ void TcpServer::doAccept()
             ScopedQPointer<ServerAuthenticator> authenticator(new ServerAuthenticator());
             authenticator->setUserList(user_list_);
             authenticator->setMinimumHandshakeVersion(minimum_handshake_version_);
-            authenticator->setAcceptLegacyHandshake(accept_legacy_handshake_);
 
             if (!private_key_.isEmpty() && !authenticator->setPrivateKey(private_key_))
             {

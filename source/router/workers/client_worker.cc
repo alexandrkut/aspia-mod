@@ -31,7 +31,6 @@
 #include "base/net/tcp_channel.h"
 #include "base/net/tcp_server.h"
 #include "base/threading/worker.h"
-#include "proto/key_exchange.h"
 #include "proto/router.h"
 #include "proto/router_admin.h"
 #include "proto/router_client.h"
@@ -166,17 +165,6 @@ void ClientWorker::onPrepare()
     server_->setMaxPendingConnections(kMaxPendingConnections);
     server_->setMaxConnectionsPerMinute(kMaxConnectionsPerMinute);
     server_->setWhiteList(white_list);
-
-    // 3.6.x clients speak SRP with handshake version 0. They reach this listener only when the
-    // operator turns the transition on; otherwise it stays at version 1, the mode the router has
-    // shipped in until now.
-    const bool allow_legacy_handshake = settings.allowLegacyHandshake();
-    server_->setMinimumHandshakeVersion(allow_legacy_handshake ?
-        proto::key_exchange::HANDSHAKE_VERSION_0 : proto::key_exchange::HANDSHAKE_VERSION_1);
-    server_->setAcceptLegacyHandshake(allow_legacy_handshake);
-
-    LOG(INFO) << "Client listener handshake:"
-              << (allow_legacy_handshake ? "legacy (version 0) allowed" : "version 1 required");
 }
 
 //--------------------------------------------------------------------------------------------------
