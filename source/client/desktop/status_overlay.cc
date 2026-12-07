@@ -20,7 +20,6 @@
 
 #include <QHBoxLayout>
 #include <QEvent>
-#include <QHBoxLayout>
 #include <QLabel>
 #include <QProgressBar>
 #include <QPushButton>
@@ -124,7 +123,8 @@ void StatusOverlay::showMessage(const QString& message, bool busy)
     message_label_->setText(message);
     busy_bar_->setVisible(busy);
     close_button_->setVisible(true);
-    reconnect_button_->setVisible(!busy);
+    // The reconnect button is owned by setError(), which decides by can_reconnect whether the
+    // error can be retried; showMessage() must not force it visible for every non-busy message.
     countdown_label_->hide();
     show();
     raise();
