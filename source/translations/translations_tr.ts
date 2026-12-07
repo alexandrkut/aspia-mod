@@ -414,30 +414,30 @@
 <context>
     <name>AndroidMainWindow</name>
     <message>
-        <location filename="../client/android/main_window.cc" line="151"/>
-        <location filename="../client/android/main_window.cc" line="326"/>
-        <location filename="../client/android/main_window.cc" line="374"/>
+        <location filename="../client/android/main_window.cc" line="149"/>
+        <location filename="../client/android/main_window.cc" line="340"/>
+        <location filename="../client/android/main_window.cc" line="388"/>
         <source>Local</source>
         <translation>Yerel</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="152"/>
-        <location filename="../client/android/main_window.cc" line="330"/>
-        <location filename="../client/android/main_window.cc" line="394"/>
+        <location filename="../client/android/main_window.cc" line="150"/>
+        <location filename="../client/android/main_window.cc" line="344"/>
+        <location filename="../client/android/main_window.cc" line="408"/>
         <source>Remote</source>
         <translation>Uzak</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="153"/>
-        <location filename="../client/android/main_window.cc" line="334"/>
-        <location filename="../client/android/main_window.cc" line="384"/>
+        <location filename="../client/android/main_window.cc" line="151"/>
+        <location filename="../client/android/main_window.cc" line="348"/>
+        <location filename="../client/android/main_window.cc" line="398"/>
         <source>Router</source>
         <translation>Yönlendirici</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="154"/>
-        <location filename="../client/android/main_window.cc" line="338"/>
-        <location filename="../client/android/main_window.cc" line="404"/>
+        <location filename="../client/android/main_window.cc" line="152"/>
+        <location filename="../client/android/main_window.cc" line="352"/>
+        <location filename="../client/android/main_window.cc" line="418"/>
         <location filename="../host/android/main_window.cc" line="84"/>
         <location filename="../host/android/main_window.cc" line="100"/>
         <location filename="../host/android/main_window.cc" line="390"/>
@@ -445,50 +445,75 @@
         <translation>Ayarlar</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="501"/>
+        <location filename="../client/android/main_window.cc" line="515"/>
         <source>Failed to retrieve host information from the local database.</source>
         <translation>Yerel veritabanından ana bilgisayar bilgileri alınamadı.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="726"/>
+        <location filename="../client/android/main_window.cc" line="751"/>
+        <source>Router %1 presented a different key. If it was not reinstalled, someone may be intercepting the connection.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="754"/>
+        <source>Router key changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="754"/>
+        <source>Replace</source>
+        <translation type="unfinished">Değiştir</translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="763"/>
+        <source>Error</source>
+        <translation type="unfinished">Hata</translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="763"/>
+        <source>Failed to save the router.</source>
+        <translation type="unfinished">Yönlendirici kaydedilemedi.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="769"/>
         <source>Update</source>
         <translation>Güncelle</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="727"/>
+        <location filename="../client/android/main_window.cc" line="770"/>
         <source>Version %1 is available.</source>
         <translation>%1 sürümü kullanılabilir.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="778"/>
+        <location filename="../client/android/main_window.cc" line="828"/>
         <source>The host is reached through a router, but no router is set. Add a router or enter the address of the host instead of its ID.</source>
         <translation>Ana bilgisayara bağlantı bir yönlendirici üzerinden yapılıyor, ancak yönlendirici ayarlanmamış. Bir yönlendirici ekleyin veya ana bilgisayarın ID&apos;si yerine adresini girin.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="781"/>
+        <location filename="../client/android/main_window.cc" line="831"/>
         <source>Failed to read the router.</source>
         <translation>Yönlendirici okunamadı.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="790"/>
+        <location filename="../client/android/main_window.cc" line="840"/>
         <source>The router is turned off. Turn it on in the router settings to connect to this host.</source>
         <translation>Yönlendirici devre dışı. Bu ana bilgisayara bağlanmak için yönlendiriciyi yönlendirici ayarlarında etkinleştirin.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="496"/>
+        <location filename="../client/android/main_window.cc" line="510"/>
         <source>The data of the host is damaged. Edit the host and enter it again.</source>
         <translation>Ana bilgisayarın verileri hasarlı. Ana bilgisayarı düzenleyin ve verileri yeniden girin.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="776"/>
+        <location filename="../client/android/main_window.cc" line="826"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Yönlendiricinin verileri hasarlı. Yönlendiriciyi düzenleyin ve verileri yeniden girin.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="495"/>
-        <location filename="../client/android/main_window.cc" line="500"/>
-        <location filename="../client/android/main_window.cc" line="783"/>
-        <location filename="../client/android/main_window.cc" line="789"/>
+        <location filename="../client/android/main_window.cc" line="509"/>
+        <location filename="../client/android/main_window.cc" line="514"/>
+        <location filename="../client/android/main_window.cc" line="833"/>
+        <location filename="../client/android/main_window.cc" line="839"/>
         <location filename="../host/android/main_window.cc" line="83"/>
         <location filename="../host/android/main_window.cc" line="99"/>
         <location filename="../host/android/main_window.cc" line="388"/>
@@ -501,7 +526,7 @@
         <translation>İzinler</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="727"/>
+        <location filename="../client/android/main_window.cc" line="770"/>
         <source>Open</source>
         <translation>Aç</translation>
     </message>
@@ -857,113 +882,113 @@
         <translation>F5</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="140"/>
+        <location filename="../client/android/chat_window.cc" line="143"/>
         <source>User %1 has joined the chat</source>
         <translation>%1 kullanıcısı sohbete katıldı</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="143"/>
+        <location filename="../client/android/chat_window.cc" line="146"/>
         <source>User %1 has left the chat</source>
         <translation>%1 kullanıcısı sohbetten ayrıldı</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="146"/>
+        <location filename="../client/android/chat_window.cc" line="149"/>
         <source>User %1 is logged in</source>
         <translation>%1 kullanıcısının oturumu açık</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="149"/>
+        <location filename="../client/android/chat_window.cc" line="152"/>
         <source>User %1 is not logged in</source>
         <translation>%1 kullanıcısının oturumu açık değil</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="152"/>
+        <location filename="../client/android/chat_window.cc" line="155"/>
         <source>There are no connected users</source>
         <translation>Bağlı kullanıcı yok</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="180"/>
-        <location filename="../client/android/chat_window.cc" line="364"/>
+        <location filename="../client/android/chat_window.cc" line="185"/>
+        <location filename="../client/android/chat_window.cc" line="404"/>
         <source>Chat</source>
         <translation>Sohbet</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="257"/>
+        <location filename="../client/android/chat_window.cc" line="276"/>
         <source>Connecting to host %1...</source>
         <translation>%1 ana bilgisayarına bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="275"/>
+        <location filename="../client/android/chat_window.cc" line="306"/>
         <source>The connection to the host has been lost.</source>
         <translation>Ana bilgisayarla bağlantı kesildi.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="505"/>
+        <location filename="../client/android/chat_window.cc" line="542"/>
         <source>The specified router is unavailable.</source>
         <translation>Belirtilen yönlendirici kullanılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="544"/>
+        <location filename="../client/android/chat_window.cc" line="581"/>
         <source>Error requesting connection via router.</source>
         <translation>Yönlendirici üzerinden bağlantı isteğinde hata oluştu.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="287"/>
+        <location filename="../client/android/chat_window.cc" line="319"/>
         <source>The host version is newer than the client. Please update the application.</source>
         <translation>Ana bilgisayar sürümü istemciden daha yeni. Lütfen uygulamayı güncelleyin.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="315"/>
+        <location filename="../client/android/chat_window.cc" line="347"/>
         <source>%1 is typing...</source>
         <translation>%1 yazıyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="481"/>
+        <location filename="../client/android/chat_window.cc" line="518"/>
         <source>Connecting...</source>
         <translation>Bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="504"/>
+        <location filename="../client/android/chat_window.cc" line="541"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Yönlendiricinin verileri hasarlı. Yönlendiriciyi düzenleyin ve verileri yeniden girin.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="511"/>
+        <location filename="../client/android/chat_window.cc" line="548"/>
         <source>Connecting to router...</source>
         <translation>Yönlendiriciye bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="532"/>
+        <location filename="../client/android/chat_window.cc" line="569"/>
         <source>Requesting connection to the host...</source>
         <translation>Ana bilgisayara bağlantı isteniyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="357"/>
+        <location filename="../client/android/chat_window.cc" line="397"/>
         <source>Save Chat</source>
         <translation>Sohbeti Kaydet</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="357"/>
+        <location filename="../client/android/chat_window.cc" line="397"/>
         <source>Text files (*.txt)</source>
         <translation>Metin dosyaları (*.txt)</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="364"/>
+        <location filename="../client/android/chat_window.cc" line="404"/>
         <source>Could not open the file for writing.</source>
         <translation>Dosya yazma için açılamadı.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="387"/>
+        <location filename="../client/android/chat_window.cc" line="427"/>
         <source>Clear Chat</source>
         <translation>Sohbeti Temizle</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="387"/>
+        <location filename="../client/android/chat_window.cc" line="427"/>
         <source>Clear the chat history?</source>
         <translation>Sohbet geçmişi temizlensin mi?</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="387"/>
+        <location filename="../client/android/chat_window.cc" line="427"/>
         <source>Clear</source>
         <translation>Temizle</translation>
     </message>
@@ -1054,85 +1079,85 @@
         <translation>Yedek oluşturulamadı.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="380"/>
+        <location filename="../client/main.cc" line="382"/>
         <source>Unable to move the address book into the new format. The old address book is not changed, and the next start tries again. The details are in the log.</source>
         <translation>Adres defteri yeni biçime taşınamadı. Eski adres defteri değiştirilmedi ve bir sonraki başlatmada yeniden denenecek. Ayrıntılar günlükte yer alıyor.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="387"/>
-        <location filename="../client/main.cc" line="437"/>
+        <location filename="../client/main.cc" line="389"/>
+        <location filename="../client/main.cc" line="439"/>
         <source>Aspia Client</source>
         <translation>Aspia Client</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="406"/>
+        <location filename="../client/main.cc" line="408"/>
         <source>Show the database selection dialog.</source>
         <translation>Veritabanı seçim iletişim kutusunu gösterir.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="409"/>
+        <location filename="../client/main.cc" line="411"/>
         <source>Connect to the host of the address book with this record ID or host ID, or connect directly to a host by its IP address (optionally with a port), which needs --username and --password. Display names and DNS host names are not accepted.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="413"/>
+        <location filename="../client/main.cc" line="415"/>
         <source>id</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="415"/>
+        <location filename="../client/main.cc" line="417"/>
         <source>Kind of the session to open: desktop, file, info, chat or terminal.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="417"/>
+        <location filename="../client/main.cc" line="419"/>
         <source>type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="420"/>
+        <location filename="../client/main.cc" line="422"/>
         <source>Log in with this user name. Requires --password.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="421"/>
-        <location filename="../client/main.cc" line="428"/>
+        <location filename="../client/main.cc" line="423"/>
+        <location filename="../client/main.cc" line="430"/>
         <source>name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="423"/>
+        <location filename="../client/main.cc" line="425"/>
         <source>Log in with this password. Requires --username.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="424"/>
-        <location filename="../client/main.cc" line="432"/>
+        <location filename="../client/main.cc" line="426"/>
+        <location filename="../client/main.cc" line="434"/>
         <source>password</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="426"/>
+        <location filename="../client/main.cc" line="428"/>
         <source>Open the database with this name or ID instead of the selection dialog.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="430"/>
+        <location filename="../client/main.cc" line="432"/>
         <source>Unlock the database with this master password instead of asking for it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="434"/>
+        <location filename="../client/main.cc" line="436"/>
         <source>Print the ID and the name of every database and exit.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="515"/>
+        <location filename="../client/main.cc" line="517"/>
         <source>--master-password cannot be used with --select-database: the database is not chosen yet.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="591"/>
+        <location filename="../client/main.cc" line="593"/>
         <source>Unable to open the database &quot;%1&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1238,69 +1263,83 @@
 <context>
     <name>ClientWindow</name>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="418"/>
+        <location filename="../client/desktop/client_window.cc" line="412"/>
         <source>Session started.</source>
         <translation>Oturum başladı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="786"/>
+        <location filename="../client/desktop/client_window.cc" line="823"/>
         <source>The specified router is unavailable.</source>
         <translation>Belirtilen yönlendirici kullanılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="788"/>
+        <location filename="../client/desktop/client_window.cc" line="825"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Yönlendiricinin verileri hasarlı. Yönlendiriciyi düzenleyin ve verileri yeniden girin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="790"/>
+        <location filename="../client/desktop/client_window.cc" line="827"/>
         <source>The specified router is offline.</source>
         <translation>Belirtilen yönlendirici çevrimdışı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="430"/>
+        <location filename="../client/desktop/client_window.cc" line="424"/>
         <source>Connecting to host %1...</source>
         <translation>%1 ana bilgisayarına bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="434"/>
+        <location filename="../client/desktop/client_window.cc" line="428"/>
         <source>Connecting to host %1:%2...</source>
         <translation>%1:%2 ana bilgisayarına bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="470"/>
+        <location filename="../client/desktop/client_window.cc" line="469"/>
         <source>Host is unavailable yet. Waiting to reconnect...</source>
         <translation>Ana bilgisayar henüz kullanılamıyor. Yeniden bağlanmak için bekleniyor...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="114"/>
-        <location filename="../client/desktop/client_window.cc" line="239"/>
+        <location filename="../client/desktop/client_window.cc" line="108"/>
+        <location filename="../client/desktop/client_window.cc" line="233"/>
         <source>Timeout waiting for reconnection to host.</source>
         <translation>Ana bilgisayara yeniden bağlanma beklenirken zaman aşımı oluştu.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="220"/>
-        <location filename="../client/desktop/client_window.cc" line="252"/>
+        <location filename="../client/desktop/client_window.cc" line="214"/>
+        <location filename="../client/desktop/client_window.cc" line="246"/>
         <source>Connecting to host...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="479"/>
+        <location filename="../client/desktop/client_window.cc" line="478"/>
         <source>The Host version is newer than the Client version (%1 &gt; %2). Please update the application.</source>
         <translation>Ana bilgisayar sürümü istemci sürümünden daha yeni (%1 &gt; %2). Lütfen uygulamayı güncelleyin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="800"/>
+        <location filename="../client/desktop/client_window.cc" line="759"/>
+        <source>The key of host %1 does not match the key saved at the first connection.
+
+This happens when the host is reinstalled or its keys are recreated. Otherwise someone may be impersonating the host to intercept the connection and your password.
+
+Replace the saved key and connect?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/client_window.cc" line="774"/>
+        <source>Failed to replace the key of the host.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/client_window.cc" line="837"/>
         <source>Requesting connection to the host...</source>
         <translation>Ana bilgisayara bağlantı isteniyor...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="808"/>
+        <location filename="../client/desktop/client_window.cc" line="845"/>
         <source>Connection offer received.</source>
         <translation>Bağlantı teklifi alındı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="824"/>
+        <location filename="../client/desktop/client_window.cc" line="861"/>
         <source>Error requesting connection via router.</source>
         <translation>Yönlendirici üzerinden bağlantı isteğinde hata oluştu.</translation>
     </message>
@@ -1309,8 +1348,8 @@
     <name>ConfigDialog</name>
     <message>
         <location filename="../host/ui/config_dialog.ui" line="14"/>
-        <location filename="../host/ui/config_dialog.ui" line="210"/>
-        <location filename="../host/ui/config_dialog.cc" line="142"/>
+        <location filename="../host/ui/config_dialog.ui" line="203"/>
+        <location filename="../host/ui/config_dialog.cc" line="143"/>
         <source>Settings</source>
         <translation>Ayarlar</translation>
     </message>
@@ -1340,190 +1379,190 @@
         <translation>Güncelleme sunucusu:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="147"/>
+        <location filename="../host/ui/config_dialog.ui" line="145"/>
         <source>Public key:</source>
         <translation>Ortak anahtar:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="166"/>
+        <location filename="../host/ui/config_dialog.ui" line="159"/>
         <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
         <translation>Güncelleme sunucusu belirtilmezse varsayılan sunucu kullanılır. Ortak anahtar belirtilmezse yerleşik anahtar kullanılır.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="260"/>
+        <location filename="../host/ui/config_dialog.ui" line="253"/>
         <source>Network</source>
         <translation>Ağ</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="308"/>
+        <location filename="../host/ui/config_dialog.ui" line="301"/>
         <source>Proxy</source>
         <translation>Ara Sunucu</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="314"/>
+        <location filename="../host/ui/config_dialog.ui" line="307"/>
         <source>Type:</source>
         <translation>Tür:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="338"/>
+        <location filename="../host/ui/config_dialog.ui" line="331"/>
         <source>Port:</source>
         <translation>Bağlantı Noktası:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="358"/>
+        <location filename="../host/ui/config_dialog.ui" line="351"/>
         <source>User Name:</source>
         <translation>Kullanıcı Adı:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="368"/>
+        <location filename="../host/ui/config_dialog.ui" line="361"/>
         <source>Password:</source>
         <translation>Parola:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="648"/>
-        <location filename="../host/ui/config_dialog.ui" line="759"/>
+        <location filename="../host/ui/config_dialog.ui" line="641"/>
+        <location filename="../host/ui/config_dialog.ui" line="752"/>
         <source>Users</source>
         <translation>Kullanıcılar</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="662"/>
+        <location filename="../host/ui/config_dialog.ui" line="655"/>
         <source>Add new user</source>
         <translation>Yeni kullanıcı ekle</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="688"/>
+        <location filename="../host/ui/config_dialog.ui" line="681"/>
         <source>Edit user</source>
         <translation>Kullanıcıyı düzenle</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="714"/>
+        <location filename="../host/ui/config_dialog.ui" line="707"/>
         <source>Delete user</source>
         <translation>Kullanıcıyı sil</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="198"/>
+        <location filename="../host/ui/config_dialog.ui" line="191"/>
         <source>Check for updates</source>
         <translation>Güncellemeleri denetle</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="782"/>
+        <location filename="../host/ui/config_dialog.ui" line="775"/>
         <source>Add</source>
         <translation>Ekle</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="791"/>
+        <location filename="../host/ui/config_dialog.ui" line="784"/>
         <source>Modify</source>
         <translation>Değiştir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="800"/>
+        <location filename="../host/ui/config_dialog.ui" line="793"/>
         <source>Delete</source>
         <translation>Sil</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="580"/>
+        <location filename="../host/ui/config_dialog.ui" line="573"/>
         <source>Router</source>
         <translation>Yönlendirici</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="586"/>
+        <location filename="../host/ui/config_dialog.ui" line="579"/>
         <source>Enable the use of a router</source>
         <translation>Yönlendirici kullanımını etkinleştir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="328"/>
-        <location filename="../host/ui/config_dialog.ui" line="598"/>
+        <location filename="../host/ui/config_dialog.ui" line="321"/>
+        <location filename="../host/ui/config_dialog.ui" line="591"/>
         <source>Address:</source>
         <translation>Adres:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="617"/>
+        <location filename="../host/ui/config_dialog.ui" line="610"/>
         <source>Public Key:</source>
         <translation>Ortak Anahtar:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="420"/>
+        <location filename="../host/ui/config_dialog.ui" line="413"/>
         <source>Change password</source>
         <translation>Parolayı değiştir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="395"/>
+        <location filename="../host/ui/config_dialog.ui" line="388"/>
         <source>Security</source>
         <translation>Güvenlik</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="401"/>
+        <location filename="../host/ui/config_dialog.ui" line="394"/>
         <source>Password Protection of Settings</source>
         <translation>Ayarların Parola Koruması</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="437"/>
+        <location filename="../host/ui/config_dialog.ui" line="430"/>
         <source>One-time Password</source>
         <translation>Tek Kullanımlık Parola</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="443"/>
+        <location filename="../host/ui/config_dialog.ui" line="436"/>
         <source>Enable one-time password</source>
         <translation>Tek kullanımlık parolayı etkinleştir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="480"/>
+        <location filename="../host/ui/config_dialog.ui" line="473"/>
         <source>Characters count:</source>
         <translation>Karakter sayısı:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="466"/>
+        <location filename="../host/ui/config_dialog.ui" line="459"/>
         <source>Characters:</source>
         <translation>Karakterler:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="502"/>
+        <location filename="../host/ui/config_dialog.ui" line="495"/>
         <source>Connection Confirmation</source>
         <translation>Bağlantı Onayı</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="508"/>
+        <location filename="../host/ui/config_dialog.ui" line="501"/>
         <source>Require confirmation when connected to a computer</source>
         <translation>Bilgisayara bağlanıldığında onay iste</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="517"/>
+        <location filename="../host/ui/config_dialog.ui" line="510"/>
         <source>Automatic confirmation of connection via:</source>
         <translation>Bağlantının otomatik onaylanma süresi:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="452"/>
+        <location filename="../host/ui/config_dialog.ui" line="445"/>
         <source>Change password:</source>
         <translation>Parolayı yenileme sıklığı:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="531"/>
+        <location filename="../host/ui/config_dialog.ui" line="524"/>
         <source>If there is no active user:</source>
         <translation>Etkin kullanıcı yoksa:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="631"/>
+        <location filename="../host/ui/config_dialog.ui" line="624"/>
         <source>A router is required to connect to a computer if there is no direct connection (bypass NAT). Aspia does not provide a public router, but you can install your own. You can download the router on the &lt;a href=&quot;https://aspia.org&quot;&gt;official website&lt;/a&gt;.</source>
         <translation>Doğrudan bağlantı olmadığında (NAT arkasında) bir bilgisayara bağlanmak için yönlendirici gereklidir. Aspia genel bir yönlendirici sağlamaz, ancak kendi yönlendiricinizi kurabilirsiniz. Yönlendiriciyi &lt;a href=&quot;https://aspia.org&quot;&gt;resmi web sitesinden&lt;/a&gt; indirebilirsiniz.</translation>
     </message>
     <message>
         <location filename="../host/ui/config_dialog.ui" line="30"/>
-        <location filename="../host/ui/config_dialog.ui" line="266"/>
+        <location filename="../host/ui/config_dialog.ui" line="259"/>
         <source>Common</source>
         <translation>Ortak</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="272"/>
+        <location filename="../host/ui/config_dialog.ui" line="265"/>
         <source>Incoming port:</source>
         <translation>Gelen bağlantı noktası:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="556"/>
+        <location filename="../host/ui/config_dialog.ui" line="549"/>
         <source>Disable Aspia shutdown</source>
         <translation>Aspia&apos;nın kapatılmasını devre dışı bırak</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="550"/>
+        <location filename="../host/ui/config_dialog.ui" line="543"/>
         <source>Other</source>
         <translation>Diğer</translation>
     </message>
@@ -1538,303 +1577,303 @@
         <translation>Güncellemeleri denetleme sıklığı:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="144"/>
+        <location filename="../host/ui/config_dialog.cc" line="145"/>
         <source>Installer</source>
         <translation>Yükleyici</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="146"/>
+        <location filename="../host/ui/config_dialog.cc" line="147"/>
         <source>Quick Support</source>
         <translation>Quick Support</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="153"/>
+        <location filename="../host/ui/config_dialog.cc" line="154"/>
         <source>Once a day</source>
         <translation>Günde bir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="154"/>
+        <location filename="../host/ui/config_dialog.cc" line="155"/>
         <source>Once a week</source>
         <translation>Haftada bir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="155"/>
+        <location filename="../host/ui/config_dialog.cc" line="156"/>
         <source>Once a month</source>
         <translation>Ayda bir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="157"/>
+        <location filename="../host/ui/config_dialog.cc" line="158"/>
         <source>Stable</source>
         <translation>Kararlı</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="158"/>
+        <location filename="../host/ui/config_dialog.cc" line="159"/>
         <source>Beta</source>
         <translation>Beta</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="159"/>
+        <location filename="../host/ui/config_dialog.cc" line="160"/>
         <source>Alpha</source>
         <translation>Alfa</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="244"/>
+        <location filename="../host/ui/config_dialog.cc" line="251"/>
         <source>Default</source>
         <translation>Varsayılan</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="278"/>
+        <location filename="../host/ui/config_dialog.cc" line="285"/>
         <source>No proxy</source>
         <translation>Ara sunucu yok</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="315"/>
+        <location filename="../host/ui/config_dialog.cc" line="322"/>
         <source>On reboot</source>
         <translation>Yeniden başlatıldığında</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="316"/>
+        <location filename="../host/ui/config_dialog.cc" line="323"/>
         <source>Every 5 minutes</source>
         <translation>5 dakikada bir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="317"/>
+        <location filename="../host/ui/config_dialog.cc" line="324"/>
         <source>Every 30 minutes</source>
         <translation>30 dakikada bir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="318"/>
+        <location filename="../host/ui/config_dialog.cc" line="325"/>
         <source>Every 1 hour</source>
         <translation>Saatte bir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="319"/>
+        <location filename="../host/ui/config_dialog.cc" line="326"/>
         <source>Every 6 hours</source>
         <translation>6 saatte bir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="320"/>
+        <location filename="../host/ui/config_dialog.cc" line="327"/>
         <source>Every 12 hours</source>
         <translation>12 saatte bir</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="328"/>
+        <location filename="../host/ui/config_dialog.cc" line="335"/>
         <source>Letters and digits</source>
         <translation>Harfler ve rakamlar</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="331"/>
+        <location filename="../host/ui/config_dialog.cc" line="338"/>
         <source>Letters</source>
         <translation>Harfler</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="333"/>
+        <location filename="../host/ui/config_dialog.cc" line="340"/>
         <source>Digits</source>
         <translation>Rakamlar</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="350"/>
+        <location filename="../host/ui/config_dialog.cc" line="357"/>
         <source>Never</source>
         <translation>Hiçbir zaman</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="351"/>
+        <location filename="../host/ui/config_dialog.cc" line="358"/>
         <source>15 seconds</source>
         <translation>15 saniye</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="352"/>
+        <location filename="../host/ui/config_dialog.cc" line="359"/>
         <source>30 seconds</source>
         <translation>30 saniye</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="353"/>
+        <location filename="../host/ui/config_dialog.cc" line="360"/>
         <source>45 seconds</source>
         <translation>45 saniye</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="354"/>
+        <location filename="../host/ui/config_dialog.cc" line="361"/>
         <source>60 seconds</source>
         <translation>60 saniye</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="362"/>
+        <location filename="../host/ui/config_dialog.cc" line="369"/>
         <source>Accept connection</source>
         <translation>Bağlantıyı kabul et</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="363"/>
+        <location filename="../host/ui/config_dialog.cc" line="370"/>
         <source>Reject connection</source>
         <translation>Bağlantıyı reddet</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="563"/>
+        <location filename="../host/ui/config_dialog.cc" line="570"/>
         <source>Are you sure you want to delete user &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; kullanıcısını silmek istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="591"/>
-        <location filename="../host/ui/config_dialog.cc" line="625"/>
+        <location filename="../host/ui/config_dialog.cc" line="598"/>
+        <location filename="../host/ui/config_dialog.cc" line="632"/>
         <source>An error occurred while processing the password.</source>
         <translation>Parola işlenirken bir hata oluştu.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="608"/>
+        <location filename="../host/ui/config_dialog.cc" line="615"/>
         <source>Settings storage is unavailable.</source>
         <translation>Ayar depolama alanı kullanılamıyor.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="229"/>
-        <location filename="../host/ui/config_dialog.cc" line="639"/>
+        <location filename="../host/ui/config_dialog.ui" line="222"/>
+        <location filename="../host/ui/config_dialog.cc" line="646"/>
         <source>Import</source>
         <translation>İçe Aktar</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="639"/>
-        <location filename="../host/ui/config_dialog.cc" line="656"/>
+        <location filename="../host/ui/config_dialog.cc" line="646"/>
+        <location filename="../host/ui/config_dialog.cc" line="663"/>
         <source>JSON-files (*.json)</source>
         <translation>JSON dosyaları (*.json)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="236"/>
-        <location filename="../host/ui/config_dialog.cc" line="656"/>
-        <location filename="../host/ui/config_dialog.cc" line="704"/>
-        <location filename="../host/ui/config_dialog.cc" line="760"/>
+        <location filename="../host/ui/config_dialog.ui" line="229"/>
+        <location filename="../host/ui/config_dialog.cc" line="663"/>
+        <location filename="../host/ui/config_dialog.cc" line="711"/>
+        <location filename="../host/ui/config_dialog.cc" line="767"/>
         <source>Export</source>
         <translation>Dışa Aktar</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="704"/>
+        <location filename="../host/ui/config_dialog.cc" line="711"/>
         <source>MSI-files (*.msi)</source>
         <translation>MSI dosyaları (*.msi)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="714"/>
+        <location filename="../host/ui/config_dialog.cc" line="721"/>
         <source>The installer was successfully exported.</source>
         <translation>Yükleyici başarıyla dışa aktarıldı.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="718"/>
+        <location filename="../host/ui/config_dialog.cc" line="725"/>
         <source>The installed host package was not found.</source>
         <translation>Yüklü ana bilgisayar paketi bulunamadı.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="722"/>
+        <location filename="../host/ui/config_dialog.cc" line="729"/>
         <source>The installed version of the host does not support exporting the installer.</source>
         <translation>Ana bilgisayarın yüklü sürümü yükleyicinin dışa aktarılmasını desteklemiyor.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="726"/>
+        <location filename="../host/ui/config_dialog.cc" line="733"/>
         <source>Unable to export the installer.</source>
         <translation>Yükleyici dışa aktarılamıyor.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="760"/>
+        <location filename="../host/ui/config_dialog.cc" line="767"/>
         <source>Executable files (*.exe)</source>
         <translation>Yürütülebilir dosyalar (*.exe)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="770"/>
+        <location filename="../host/ui/config_dialog.cc" line="777"/>
         <source>The portable version was successfully exported.</source>
         <translation>Taşınabilir sürüm başarıyla dışa aktarıldı.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="774"/>
+        <location filename="../host/ui/config_dialog.cc" line="781"/>
         <source>The portable version works only through a router. Set up the connection to the router and save the settings.</source>
         <translation>Taşınabilir sürüm yalnızca yönlendirici üzerinden çalışır. Yönlendirici bağlantısını yapılandırın ve ayarları kaydedin.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="778"/>
+        <location filename="../host/ui/config_dialog.cc" line="785"/>
         <source>Unable to export the portable version.</source>
         <translation>Taşınabilir sürüm dışa aktarılamıyor.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="799"/>
+        <location filename="../host/ui/config_dialog.cc" line="806"/>
         <source>The configuration can not be written. Make sure that you have sufficient rights to write.</source>
         <translation>Yapılandırma yazılamıyor. Yazma için yeterli haklara sahip olduğunuzdan emin olun.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="815"/>
+        <location filename="../host/ui/config_dialog.cc" line="822"/>
         <source>An invalid update server address was entered.</source>
         <translation>Geçersiz bir güncelleme sunucusu adresi girildi.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="823"/>
+        <location filename="../host/ui/config_dialog.cc" line="830"/>
         <source>Enter the update server address.</source>
         <translation>Güncelleme sunucusu adresini girin.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="833"/>
+        <location filename="../host/ui/config_dialog.cc" line="842"/>
         <source>An invalid public key was entered.</source>
         <translation>Geçersiz bir ortak anahtar girildi.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="852"/>
+        <location filename="../host/ui/config_dialog.cc" line="861"/>
         <source>Incorrect proxy address entered.</source>
         <translation>Hatalı ara sunucu adresi girildi.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="864"/>
+        <location filename="../host/ui/config_dialog.cc" line="873"/>
         <source>Incorrect router address entered.</source>
         <translation>Hatalı yönlendirici adresi girildi.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="874"/>
+        <location filename="../host/ui/config_dialog.cc" line="883"/>
         <source>Incorrect router public key entered.</source>
         <translation>Hatalı yönlendirici ortak anahtarı girildi.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="1048"/>
+        <location filename="../host/ui/config_dialog.cc" line="1058"/>
         <source>Install</source>
         <translation>Yükle</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="1053"/>
+        <location filename="../host/ui/config_dialog.cc" line="1063"/>
         <source>Remove</source>
         <translation>Kaldır</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="685"/>
+        <location filename="../host/ui/config_dialog.cc" line="692"/>
         <source>Export Installer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="686"/>
+        <location filename="../host/ui/config_dialog.cc" line="693"/>
         <source>The exported installer carries the settings of this host: the connection to the router and the users. By default they are imported on the first installation only, and the data of a host that is already installed is left alone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="692"/>
+        <location filename="../host/ui/config_dialog.cc" line="699"/>
         <source>Overwrite the old data on install</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="742"/>
+        <location filename="../host/ui/config_dialog.cc" line="749"/>
         <source>Export Quick Support</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="743"/>
+        <location filename="../host/ui/config_dialog.cc" line="750"/>
         <source>The exported package connects to the same router as this host and accepts the one-time password. The users of this host can be exported with it: they will be able to connect to the exported host with their own login and password.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="748"/>
+        <location filename="../host/ui/config_dialog.cc" line="755"/>
         <source>Export the users of this host</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="191"/>
+        <location filename="../host/ui/config_dialog.ui" line="184"/>
         <source>Original Aspia server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="177"/>
+        <location filename="../host/ui/config_dialog.cc" line="185"/>
         <source>Switch to the original update server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="178"/>
+        <location filename="../host/ui/config_dialog.cc" line="186"/>
         <source>The host will check for updates at https://aspia.org/updates using the public key of the original Aspia.
 
 Updates from our server will no longer be offered.
@@ -2791,7 +2830,7 @@ Değiştirilen kimlik bilgileri: %2</translation>
     </message>
     <message>
         <location filename="../client/desktop/desktop/desktop_toolbar.ui" line="245"/>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1166"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1169"/>
         <source>Scale</source>
         <translation>Ölçek</translation>
     </message>
@@ -2881,7 +2920,7 @@ Değiştirilen kimlik bilgileri: %2</translation>
     <message>
         <location filename="../client/desktop/desktop/desktop_toolbar.ui" line="447"/>
         <location filename="../client/desktop/desktop/desktop_toolbar.ui" line="450"/>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="734"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="729"/>
         <source>Start recording</source>
         <translation>Kaydı başlat</translation>
     </message>
@@ -2913,22 +2952,22 @@ Değiştirilen kimlik bilgileri: %2</translation>
         <translation>Oturum Değiştir</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="505"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="500"/>
         <source>Resolution selection</source>
         <translation>Çözünürlük seçimi</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1466"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1461"/>
         <source>Session %1</source>
         <translation>Oturum %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1466"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1461"/>
         <source>Session %1 (%2)</source>
         <translation>Oturum %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="729"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="724"/>
         <source>Stop recording</source>
         <translation>Kaydı durdur</translation>
     </message>
@@ -2939,124 +2978,124 @@ Değiştirilen kimlik bilgileri: %2</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="618"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="613"/>
         <source>Scripts</source>
         <translation>Betikler</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="681"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="676"/>
         <source>Are you sure you want to run &quot;%1&quot; on the remote computer?</source>
         <translation>Uzak bilgisayarda &quot;%1&quot; betiğini çalıştırmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="974"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="977"/>
         <source>Are you sure you want to shutdown the remote computer?</source>
         <translation>Uzak bilgisayarı kapatmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="989"/>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1022"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="992"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1025"/>
         <source>Confirmation</source>
         <translation>Onay</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="990"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="993"/>
         <source>Are you sure you want to reboot the remote computer?</source>
         <translation>Uzak bilgisayarı yeniden başlatmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="998"/>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1031"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1001"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1034"/>
         <source>Wait for host</source>
         <translation>Ana bilgisayarı bekle</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1023"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1026"/>
         <source>Are you sure you want to reboot the remote computer in Safe Mode?</source>
         <translation>Uzak bilgisayarı Güvenli Modda yeniden başlatmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1055"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1058"/>
         <source>Are you sure you want to end the user session on the remote computer?</source>
         <translation>Uzak bilgisayardaki kullanıcı oturumunu sonlandırmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1070"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1073"/>
         <source>Are you sure you want to lock the user session on the remote computer?</source>
         <translation>Uzak bilgisayardaki kullanıcı oturumunu kilitlemek istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1179"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1182"/>
         <source>Session settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1181"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1184"/>
         <source>Clipboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1183"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1186"/>
         <source>Audio</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1185"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1188"/>
         <source>Cursor shape</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1187"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1190"/>
         <source>Cursor position</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1189"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1192"/>
         <source>Effects</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1191"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1194"/>
         <source>Wallpaper</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1193"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1196"/>
         <source>Block input</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1196"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1199"/>
         <source>Lock at disconnect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1199"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1202"/>
         <source>Enable keyboard shortcuts</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1202"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1205"/>
         <source>Quality</source>
         <translation type="unfinished">Kalite</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1205"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1208"/>
         <source>Auto</source>
         <translation type="unfinished">Otomatik</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1207"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1210"/>
         <source>Low</source>
         <translation type="unfinished">Düşük</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1209"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1212"/>
         <source>Medium</source>
         <translation type="unfinished">Orta</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1211"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1214"/>
         <source>High</source>
         <translation type="unfinished">Yüksek</translation>
     </message>
@@ -3097,203 +3136,208 @@ Değiştirilen kimlik bilgileri: %2</translation>
 <context>
     <name>DesktopWindow</name>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1298"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1329"/>
         <source>Save File</source>
         <translation>Dosyayı Kaydet</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1299"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1330"/>
         <source>PNG Image (*.png);;BMP Image (*.bmp)</source>
         <translation>PNG Görüntüsü (*.png);;BMP Görüntüsü (*.bmp)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1330"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1361"/>
         <source>Could not save image</source>
         <translation>Görüntü kaydedilemedi</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1619"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1673"/>
         <source>Invalid user name or password.</source>
         <translation>Yanlış kullanıcı adı veya parola.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1622"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1676"/>
         <source>The password has expired.</source>
         <translation>Parolanın süresi doldu.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1625"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1679"/>
         <source>The account is locked out.</source>
         <translation>Hesap kilitlendi.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1628"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1682"/>
         <source>The account is disabled.</source>
         <translation>Hesap devre dışı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1679"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1733"/>
         <source>Unable to run the script on the remote computer.</source>
         <translation>Betik uzak bilgisayarda çalıştırılamadı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1682"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1736"/>
         <source>Another script is running on the remote computer. Wait for it to finish and try again.</source>
         <translation>Uzak bilgisayarda başka bir betik zaten çalışıyor. Bitmesini bekleyip yeniden deneyin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1708"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1762"/>
         <source>Script</source>
         <translation>Betik</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="522"/>
+        <location filename="../client/android/desktop_window.cc" line="558"/>
         <source>Connecting...</source>
         <translation>Bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="546"/>
+        <location filename="../client/android/desktop_window.cc" line="582"/>
         <source>The specified router is unavailable.</source>
         <translation>Belirtilen yönlendirici kullanılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="573"/>
+        <location filename="../client/android/desktop_window.cc" line="609"/>
         <source>Requesting connection to the host...</source>
         <translation>Ana bilgisayara bağlantı isteniyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="83"/>
+        <location filename="../client/android/desktop_window.cc" line="88"/>
         <source>Session %1</source>
         <translation>Oturum %1</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="84"/>
+        <location filename="../client/android/desktop_window.cc" line="89"/>
         <source>Session %1 (%2)</source>
         <translation>Oturum %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="545"/>
+        <location filename="../client/android/desktop_window.cc" line="581"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Yönlendiricinin verileri hasarlı. Yönlendiriciyi düzenleyin ve verileri yeniden girin.</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="552"/>
+        <location filename="../client/android/desktop_window.cc" line="588"/>
         <source>Connecting to router...</source>
         <translation>Yönlendiriciye bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="782"/>
+        <location filename="../client/android/desktop_window.cc" line="818"/>
         <source>Connecting to host %1...</source>
         <translation>%1 ana bilgisayarına bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="788"/>
+        <location filename="../client/android/desktop_window.cc" line="824"/>
         <source>Connection established.</source>
         <translation>Bağlantı kuruldu.</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="801"/>
+        <location filename="../client/android/desktop_window.cc" line="847"/>
         <source>The connection to the host has been lost.</source>
         <translation>Ana bilgisayarla bağlantı kesildi.</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="814"/>
+        <location filename="../client/android/desktop_window.cc" line="861"/>
         <source>The host version is newer than the client. Please update the application.</source>
         <translation>Ana bilgisayar sürümü istemciden daha yeni. Lütfen uygulamayı güncelleyin.</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="167"/>
+        <location filename="../client/android/desktop_window.cc" line="182"/>
         <source>Monitor %1</source>
         <translation>Monitör %1</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="175"/>
+        <location filename="../client/android/desktop_window.cc" line="113"/>
+        <source>Reconnect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/desktop_window.cc" line="190"/>
         <source>Power</source>
         <translation>Güç</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="179"/>
+        <location filename="../client/android/desktop_window.cc" line="194"/>
         <source>Keyboard</source>
         <translation>Klavye</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="185"/>
+        <location filename="../client/android/desktop_window.cc" line="200"/>
         <source>Ctrl+Alt+Del</source>
         <translation>Ctrl+Alt+Del</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="192"/>
+        <location filename="../client/android/desktop_window.cc" line="207"/>
         <source>Users</source>
         <translation>Kullanıcılar</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="197"/>
+        <location filename="../client/android/desktop_window.cc" line="212"/>
         <source>Disconnect</source>
         <translation>Bağlantıyı Kes</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="669"/>
-        <location filename="../client/android/desktop_window.cc" line="726"/>
+        <location filename="../client/android/desktop_window.cc" line="697"/>
+        <location filename="../client/android/desktop_window.cc" line="754"/>
         <source>Back</source>
         <translation>Geri</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="670"/>
+        <location filename="../client/android/desktop_window.cc" line="698"/>
         <source>Shutdown</source>
         <translation>Kapat</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="671"/>
+        <location filename="../client/android/desktop_window.cc" line="699"/>
         <source>Reboot</source>
         <translation>Yeniden Başlat</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="676"/>
+        <location filename="../client/android/desktop_window.cc" line="704"/>
         <source>Safe Mode</source>
         <translation>Güvenli Mod</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="677"/>
+        <location filename="../client/android/desktop_window.cc" line="705"/>
         <source>Logoff</source>
         <translation>Oturumu Kapat</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="678"/>
+        <location filename="../client/android/desktop_window.cc" line="706"/>
         <source>Lock</source>
         <translation>Kilitle</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="694"/>
+        <location filename="../client/android/desktop_window.cc" line="722"/>
         <source>Are you sure you want to shutdown the remote computer?</source>
         <translation>Uzak bilgisayarı kapatmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="698"/>
+        <location filename="../client/android/desktop_window.cc" line="726"/>
         <source>Are you sure you want to reboot the remote computer?</source>
         <translation>Uzak bilgisayarı yeniden başlatmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="702"/>
+        <location filename="../client/android/desktop_window.cc" line="730"/>
         <source>Are you sure you want to reboot the remote computer in Safe Mode?</source>
         <translation>Uzak bilgisayarı Güvenli Modda yeniden başlatmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="706"/>
+        <location filename="../client/android/desktop_window.cc" line="734"/>
         <source>Are you sure you want to end the user session on the remote computer?</source>
         <translation>Uzak bilgisayardaki kullanıcı oturumunu sonlandırmak istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="710"/>
+        <location filename="../client/android/desktop_window.cc" line="738"/>
         <source>Are you sure you want to lock the user session on the remote computer?</source>
         <translation>Uzak bilgisayardaki kullanıcı oturumunu kilitlemek istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="765"/>
+        <location filename="../client/android/desktop_window.cc" line="793"/>
         <source>Confirmation</source>
         <translation>Onay</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="765"/>
+        <location filename="../client/android/desktop_window.cc" line="793"/>
         <source>Yes</source>
         <translation>Evet</translation>
     </message>
@@ -3558,59 +3602,59 @@ Değiştirilen kimlik bilgileri: %2</translation>
         <translation>Seçilen nesneleri gönder (F11)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="245"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="255"/>
         <source>Failed to get list of drives: %1</source>
         <translation>Sürücü listesi alınamadı: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="262"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="275"/>
         <source>Failed to get list of files: %1</source>
         <translation>Dosya listesi alınamadı: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="287"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="303"/>
         <source>Failed to create directory: %1</source>
         <translation>Dizin oluşturulamadı: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="299"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="315"/>
         <source>Failed to rename item: %1</source>
         <translation>Öğe yeniden adlandırılamadı: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="445"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="461"/>
         <source>%1 object(s) selected</source>
         <translation>%1 nesne seçildi</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="506"/>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="525"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="522"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="541"/>
         <source>Folder name can not be empty.</source>
         <translation>Klasör adı boş olamaz.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="512"/>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="531"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="528"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="547"/>
         <source>Name contains invalid characters.</source>
         <translation>Ad geçersiz karakterler içeriyor.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="473"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="489"/>
         <source>&amp;Send	F11</source>
         <translation>&amp;Gönder	F11</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="474"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="490"/>
         <source>&amp;Delete	Delete</source>
         <translation>&amp;Sil	Delete</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="484"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="500"/>
         <source>&amp;Create Folder</source>
         <translation>&amp;Klasör Oluştur</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="209"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="219"/>
         <source>Are you sure you want to delete the selected items?</source>
         <translation>Seçilen öğeleri silmek istediğinizden emin misiniz?</translation>
     </message>
@@ -3948,91 +3992,91 @@ Değiştirilen kimlik bilgileri: %2</translation>
 <context>
     <name>FileTransferWindow</name>
     <message>
-        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="52"/>
+        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="53"/>
         <source>Local Computer</source>
         <translation>Yerel Bilgisayar</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="53"/>
+        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="54"/>
         <source>Remote Computer</source>
         <translation>Uzak Bilgisayar</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="337"/>
+        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="358"/>
         <source>Session error: %1</source>
         <translation>Oturum hatası: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="60"/>
-        <location filename="../client/android/file_transfer_window.cc" line="182"/>
-        <location filename="../client/android/file_transfer_window.cc" line="435"/>
-        <location filename="../client/android/file_transfer_window.cc" line="446"/>
+        <location filename="../client/android/file_transfer_window.cc" line="63"/>
+        <location filename="../client/android/file_transfer_window.cc" line="208"/>
+        <location filename="../client/android/file_transfer_window.cc" line="469"/>
+        <location filename="../client/android/file_transfer_window.cc" line="480"/>
         <source>File Transfer</source>
         <translation>Dosya Aktarımı</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="65"/>
-        <location filename="../client/android/file_transfer_window.cc" line="78"/>
+        <location filename="../client/android/file_transfer_window.cc" line="68"/>
+        <location filename="../client/android/file_transfer_window.cc" line="84"/>
         <source>This Device</source>
         <translation>Bu Cihaz</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="141"/>
+        <location filename="../client/android/file_transfer_window.cc" line="156"/>
         <source>Connecting to host %1...</source>
         <translation>%1 ana bilgisayarına bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="161"/>
+        <location filename="../client/android/file_transfer_window.cc" line="186"/>
         <source>The connection to the host has been lost.</source>
         <translation>Ana bilgisayarla bağlantı kesildi.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="302"/>
+        <location filename="../client/android/file_transfer_window.cc" line="336"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Yönlendiricinin verileri hasarlı. Yönlendiriciyi düzenleyin ve verileri yeniden girin.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="303"/>
+        <location filename="../client/android/file_transfer_window.cc" line="337"/>
         <source>The specified router is unavailable.</source>
         <translation>Belirtilen yönlendirici kullanılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="342"/>
+        <location filename="../client/android/file_transfer_window.cc" line="376"/>
         <source>Error requesting connection via router.</source>
         <translation>Yönlendirici üzerinden bağlantı isteğinde hata oluştu.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="171"/>
+        <location filename="../client/android/file_transfer_window.cc" line="197"/>
         <source>The host version is newer than the client. Please update the application.</source>
         <translation>Ana bilgisayar sürümü istemciden daha yeni. Lütfen uygulamayı güncelleyin.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="183"/>
+        <location filename="../client/android/file_transfer_window.cc" line="209"/>
         <source>There is no logged in user on the host. The session is unavailable.</source>
         <translation>Ana bilgisayarda oturum açmış kullanıcı yok. Oturum kullanılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="279"/>
+        <location filename="../client/android/file_transfer_window.cc" line="313"/>
         <source>Connecting...</source>
         <translation>Bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="309"/>
+        <location filename="../client/android/file_transfer_window.cc" line="343"/>
         <source>Connecting to router...</source>
         <translation>Yönlendiriciye bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="330"/>
+        <location filename="../client/android/file_transfer_window.cc" line="364"/>
         <source>Requesting connection to the host...</source>
         <translation>Ana bilgisayara bağlantı isteniyor...</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="436"/>
+        <location filename="../client/android/file_transfer_window.cc" line="470"/>
         <source>Open a destination folder on the other side first.</source>
         <translation>Önce karşı tarafta bir hedef klasör açın.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="489"/>
+        <location filename="../client/android/file_transfer_window.cc" line="523"/>
         <source>Deleting</source>
         <translation>Siliniyor</translation>
     </message>
@@ -4163,6 +4207,34 @@ Değiştirilen kimlik bilgileri: %2</translation>
         <location filename="../host/main.cc" line="593"/>
         <source>Settings storage is unavailable.</source>
         <translation>Ayar depolama alanı kullanılamıyor.</translation>
+    </message>
+</context>
+<context>
+    <name>HostKeyDialog</name>
+    <message>
+        <location filename="../client/android/host_key_dialog.cc" line="31"/>
+        <source>Host %1 presented a different key. If it was not reinstalled, someone may be intercepting the connection.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/host_key_dialog.cc" line="34"/>
+        <source>Host key changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/host_key_dialog.cc" line="34"/>
+        <source>Replace</source>
+        <translation type="unfinished">Değiştir</translation>
+    </message>
+    <message>
+        <location filename="../client/android/host_key_dialog.cc" line="44"/>
+        <source>Error</source>
+        <translation type="unfinished">Hata</translation>
+    </message>
+    <message>
+        <location filename="../client/android/host_key_dialog.cc" line="44"/>
+        <source>Failed to replace the key of the host.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4606,52 +4678,52 @@ Değiştirilen kimlik bilgileri: %2</translation>
         <translation>Yorum</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="60"/>
+        <location filename="../client/android/local_group_editor.cc" line="59"/>
         <source>Save</source>
         <translation>Kaydet</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="63"/>
-        <location filename="../client/android/local_group_editor.cc" line="182"/>
+        <location filename="../client/android/local_group_editor.cc" line="62"/>
+        <location filename="../client/android/local_group_editor.cc" line="181"/>
         <source>Delete</source>
         <translation>Sil</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="138"/>
+        <location filename="../client/android/local_group_editor.cc" line="137"/>
         <source>Name cannot be empty.</source>
         <translation>Ad boş olamaz.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/local_group_editor.cc" line="145"/>
+        <location filename="../client/android/local_group_editor.cc" line="144"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
         <translation>
             <numerusform>Ad çok uzun. Maksimum ad uzunluğu %n karakterdir.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/local_group_editor.cc" line="154"/>
+        <location filename="../client/android/local_group_editor.cc" line="153"/>
         <source>Too long comment. The maximum length of the comment is %n characters.</source>
         <translation>
             <numerusform>Yorum çok uzun. Maksimum yorum uzunluğu %n karakterdir.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="170"/>
+        <location filename="../client/android/local_group_editor.cc" line="169"/>
         <source>Failed to save the group.</source>
         <translation>Grup kaydedilemedi.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="181"/>
+        <location filename="../client/android/local_group_editor.cc" line="180"/>
         <source>Delete Group</source>
         <translation>Grubu Sil</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="182"/>
+        <location filename="../client/android/local_group_editor.cc" line="181"/>
         <source>Delete the group &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; grubu silinsin mi?</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="189"/>
+        <location filename="../client/android/local_group_editor.cc" line="188"/>
         <source>Failed to delete the group.</source>
         <translation>Grup silinemedi.</translation>
     </message>
@@ -4859,25 +4931,25 @@ Değiştirilen kimlik bilgileri: %2</translation>
         <translation>Yorum</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="81"/>
+        <location filename="../client/android/local_host_editor.cc" line="80"/>
         <source>Save</source>
         <translation>Kaydet</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="84"/>
-        <location filename="../client/android/local_host_editor.cc" line="283"/>
+        <location filename="../client/android/local_host_editor.cc" line="83"/>
+        <location filename="../client/android/local_host_editor.cc" line="282"/>
         <source>Delete</source>
         <translation>Sil</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="329"/>
+        <location filename="../client/android/local_host_editor.cc" line="328"/>
         <source>The data of the host is damaged. Enter it again.</source>
         <translation>Ana bilgisayarın verileri hasarlı. Verileri yeniden girin.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="199"/>
-        <location filename="../client/android/local_host_editor.cc" line="340"/>
-        <location filename="../client/android/local_host_editor.cc" line="362"/>
+        <location filename="../client/android/local_host_editor.cc" line="198"/>
+        <location filename="../client/android/local_host_editor.cc" line="339"/>
+        <location filename="../client/android/local_host_editor.cc" line="361"/>
         <source>Failed to read data from the local database.</source>
         <translation>Yerel veritabanından veriler okunamadı.</translation>
     </message>
@@ -4887,56 +4959,56 @@ Değiştirilen kimlik bilgileri: %2</translation>
         <translation>Profil</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="206"/>
+        <location filename="../client/android/local_host_editor.cc" line="205"/>
         <source>Name cannot be empty.</source>
         <translation>Ad boş olamaz.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/local_host_editor.cc" line="213"/>
+        <location filename="../client/android/local_host_editor.cc" line="212"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
         <translation>
             <numerusform>Ad çok uzun. Maksimum ad uzunluğu %n karakterdir.</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/local_host_editor.cc" line="222"/>
+        <location filename="../client/android/local_host_editor.cc" line="221"/>
         <source>Too long comment. The maximum length of the comment is %n characters.</source>
         <translation>
             <numerusform>Yorum çok uzun. Maksimum yorum uzunluğu %n karakterdir.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="232"/>
+        <location filename="../client/android/local_host_editor.cc" line="231"/>
         <source>An invalid host address was entered.</source>
         <translation>Geçersiz bir ana bilgisayar adresi girildi.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="243"/>
+        <location filename="../client/android/local_host_editor.cc" line="242"/>
         <source>The user name can not be empty and can contain only alphabet characters, numbers and &quot;_&quot;, &quot;-&quot;, &quot;.&quot; characters.</source>
         <translation>Kullanıcı adı boş olamaz ve yalnızca alfabe karakterleri, rakamlar ile &quot;_&quot;, &quot;-&quot;, &quot;.&quot; karakterlerini içerebilir.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="252"/>
+        <location filename="../client/android/local_host_editor.cc" line="251"/>
         <source>Enter both the user name and the password, or leave both empty.</source>
         <translation>Kullanıcı adı ile parolanın her ikisini de girin veya her ikisini de boş bırakın.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="271"/>
+        <location filename="../client/android/local_host_editor.cc" line="270"/>
         <source>Failed to save the host.</source>
         <translation>Ana bilgisayar kaydedilemedi.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="282"/>
+        <location filename="../client/android/local_host_editor.cc" line="281"/>
         <source>Delete Host</source>
         <translation>Ana Bilgisayarı Sil</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="283"/>
+        <location filename="../client/android/local_host_editor.cc" line="282"/>
         <source>Delete the host &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; ana bilgisayarı silinsin mi?</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="290"/>
+        <location filename="../client/android/local_host_editor.cc" line="289"/>
         <source>Failed to delete the host.</source>
         <translation>Ana bilgisayar silinemedi.</translation>
     </message>
@@ -4997,147 +5069,152 @@ Değiştirilen kimlik bilgileri: %2</translation>
 <context>
     <name>LocalWidget</name>
     <message>
-        <location filename="../client/android/local_widget.cc" line="318"/>
-        <location filename="../client/android/local_widget.cc" line="473"/>
+        <location filename="../client/android/local_widget.cc" line="311"/>
+        <location filename="../client/android/local_widget.cc" line="468"/>
         <source>Add Group</source>
         <translation>Grup Ekle</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="319"/>
-        <location filename="../client/android/local_widget.cc" line="483"/>
+        <location filename="../client/android/local_widget.cc" line="312"/>
+        <location filename="../client/android/local_widget.cc" line="478"/>
         <source>Add Host</source>
         <translation>Ana Bilgisayar Ekle</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="384"/>
+        <location filename="../client/android/local_widget.cc" line="379"/>
         <source>Invalid password.</source>
         <translation>Geçersiz parola.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="343"/>
-        <location filename="../client/android/local_widget.cc" line="431"/>
+        <location filename="../client/android/local_widget.cc" line="338"/>
+        <location filename="../client/android/local_widget.cc" line="426"/>
         <source>Aspia Backup (*.aspia-backup)</source>
         <translation>Aspia Yedeği (*.aspia-backup)</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="411"/>
+        <location filename="../client/android/local_widget.cc" line="406"/>
         <source>Router hosts imported: %1</source>
         <translation>İçe aktarılan yönlendirici ana bilgisayarları: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="412"/>
+        <location filename="../client/android/local_widget.cc" line="407"/>
         <source>Local groups imported: %1</source>
         <translation>İçe aktarılan yerel gruplar: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="413"/>
+        <location filename="../client/android/local_widget.cc" line="408"/>
         <source>Local hosts imported: %1</source>
         <translation>İçe aktarılan yerel ana bilgisayarlar: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="414"/>
+        <location filename="../client/android/local_widget.cc" line="409"/>
         <source>Credentials imported: %1</source>
         <translation>İçe aktarılan kimlik bilgileri: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="415"/>
+        <location filename="../client/android/local_widget.cc" line="410"/>
         <source>Profiles imported: %1</source>
         <translation>İçe aktarılan profiller: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="444"/>
+        <location filename="../client/android/local_widget.cc" line="439"/>
         <source>Unable to write the file.</source>
         <translation>Dosya yazılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="320"/>
-        <location filename="../client/android/local_widget.cc" line="343"/>
-        <location filename="../client/android/local_widget.cc" line="357"/>
-        <location filename="../client/android/local_widget.cc" line="402"/>
-        <location filename="../client/android/local_widget.cc" line="421"/>
+        <location filename="../client/android/local_widget.cc" line="313"/>
+        <location filename="../client/android/local_widget.cc" line="338"/>
+        <location filename="../client/android/local_widget.cc" line="352"/>
+        <location filename="../client/android/local_widget.cc" line="397"/>
+        <location filename="../client/android/local_widget.cc" line="416"/>
         <source>Restore from Backup</source>
         <translation>Yedekten Geri Yükle</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="321"/>
-        <location filename="../client/android/local_widget.cc" line="430"/>
-        <location filename="../client/android/local_widget.cc" line="458"/>
-        <location filename="../client/android/local_widget.cc" line="462"/>
+        <location filename="../client/android/local_widget.cc" line="314"/>
+        <location filename="../client/android/local_widget.cc" line="425"/>
+        <location filename="../client/android/local_widget.cc" line="453"/>
+        <location filename="../client/android/local_widget.cc" line="457"/>
         <source>Create Backup</source>
         <translation>Yedek Oluştur</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="352"/>
+        <location filename="../client/android/local_widget.cc" line="315"/>
+        <source>Change Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/local_widget.cc" line="347"/>
         <source>Everything stored now is deleted and replaced with what the backup holds. The synchronized data on the router and on the other devices of the account saved in the backup will be replaced as well.</source>
         <translation>Şu anda kayıtlı olan her şey silinecek ve yedekteki verilerle değiştirilecek. Yönlendiricideki ve yedekte kayıtlı hesabın diğer cihazlarındaki senkronize edilmiş veriler de değiştirilecek.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="355"/>
+        <location filename="../client/android/local_widget.cc" line="350"/>
         <source>Everything stored now is deleted and replaced with what the backup holds.</source>
         <translation>Şu anda kayıtlı olan her şey silinecek ve yedekteki verilerle değiştirilecek.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="357"/>
+        <location filename="../client/android/local_widget.cc" line="352"/>
         <source>Restore</source>
         <translation>Geri Yükle</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="388"/>
+        <location filename="../client/android/local_widget.cc" line="383"/>
         <source>Unsupported file format version.</source>
         <translation>Desteklenmeyen dosya biçimi sürümü.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="392"/>
+        <location filename="../client/android/local_widget.cc" line="387"/>
         <source>The backup carries no data, so nothing was changed.</source>
         <translation>Yedek veri içermiyor, bu nedenle hiçbir şey değiştirilmedi.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="396"/>
+        <location filename="../client/android/local_widget.cc" line="391"/>
         <source>Failed to restore from the backup.</source>
         <translation>Yedekten geri yüklenemedi.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="409"/>
+        <location filename="../client/android/local_widget.cc" line="404"/>
         <source>Router imported</source>
         <translation>Yönlendirici içe aktarıldı</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="448"/>
+        <location filename="../client/android/local_widget.cc" line="443"/>
         <source>Some records of the database are damaged. Fix or delete them and try again.</source>
         <translation>Veritabanındaki bazı kayıtlar hasarlı. Bunları düzeltin veya silin, ardından yeniden deneyin.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="452"/>
+        <location filename="../client/android/local_widget.cc" line="447"/>
         <source>Failed to create the backup.</source>
         <translation>Yedek oluşturulamadı.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="463"/>
+        <location filename="../client/android/local_widget.cc" line="458"/>
         <source>The file is written to %1. To open it elsewhere the master password of this installation is needed.</source>
         <translation>Dosya %1 konumuna yazıldı. Başka bir yerde açmak için bu kurulumun ana parolası gereklidir.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="604"/>
+        <location filename="../client/android/local_widget.cc" line="712"/>
         <source>Edit Group</source>
         <translation>Grubu Düzenle</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="615"/>
+        <location filename="../client/android/local_widget.cc" line="723"/>
         <source>Edit Host</source>
         <translation>Ana Bilgisayarı Düzenle</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="742"/>
+        <location filename="../client/android/local_widget.cc" line="685"/>
         <source>Desktop</source>
         <translation>Masaüstü</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="744"/>
+        <location filename="../client/android/local_widget.cc" line="687"/>
         <source>File Transfer</source>
         <translation>Dosya Aktarımı</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="746"/>
+        <location filename="../client/android/local_widget.cc" line="689"/>
         <source>Chat</source>
         <translation>Sohbet</translation>
     </message>
@@ -5376,7 +5453,7 @@ Değiştirilen kimlik bilgileri: %2</translation>
     </message>
     <message>
         <location filename="../client/desktop/management_tab.ui" line="110"/>
-        <location filename="../client/desktop/management_tab.cc" line="2060"/>
+        <location filename="../client/desktop/management_tab.cc" line="2088"/>
         <source>Delete Host</source>
         <translation>Ana Bilgisayarı Sil</translation>
     </message>
@@ -5513,318 +5590,332 @@ Değiştirilen kimlik bilgileri: %2</translation>
         <translation>Durumu Otomatik Yenile</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1075"/>
+        <location filename="../client/desktop/management_tab.cc" line="1077"/>
         <source>(copy)</source>
         <translation>(kopya)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1045"/>
-        <location filename="../client/desktop/management_tab.cc" line="1124"/>
-        <location filename="../client/desktop/management_tab.cc" line="2276"/>
+        <location filename="../client/desktop/management_tab.cc" line="1047"/>
+        <location filename="../client/desktop/management_tab.cc" line="1126"/>
+        <location filename="../client/desktop/management_tab.cc" line="2306"/>
         <source>Failed to retrieve host information from the local database.</source>
         <translation>Yerel veritabanından ana bilgisayar bilgileri alınamadı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="877"/>
+        <location filename="../client/desktop/management_tab.cc" line="879"/>
         <source>The &quot;%1&quot; session type is not available for Quick Support.</source>
         <translation>&quot;%1&quot; oturum türü Quick Support için kullanılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1080"/>
+        <location filename="../client/desktop/management_tab.cc" line="1082"/>
         <source>Failed to add the host to the local database.</source>
         <translation>Ana bilgisayar yerel veritabanına eklenemedi.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1142"/>
+        <location filename="../client/desktop/management_tab.cc" line="1144"/>
         <source>Are you sure you want to delete host &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; ana bilgisayarını silmek istediğinizden emin misiniz?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1144"/>
+        <location filename="../client/desktop/management_tab.cc" line="1146"/>
         <source>Are you sure you want to delete %n hosts?</source>
         <translation>
             <numerusform>%n ana bilgisayarı silmek istediğinizden emin misiniz?</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1173"/>
+        <location filename="../client/desktop/management_tab.cc" line="1175"/>
         <source>Unable to remove host</source>
         <translation>Ana bilgisayar kaldırılamıyor</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1175"/>
+        <location filename="../client/desktop/management_tab.cc" line="1177"/>
         <source>Failed to delete %n of the selected hosts.</source>
         <translation>
             <numerusform>Seçilen ana bilgisayarlardan %n tanesi silinemedi.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1226"/>
+        <location filename="../client/desktop/management_tab.cc" line="1228"/>
         <source>Host update configuration...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1232"/>
+        <location filename="../client/desktop/management_tab.cc" line="1234"/>
         <source>Host users...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1239"/>
+        <location filename="../client/desktop/management_tab.cc" line="1241"/>
         <source>Host full configuration (from file)...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1250"/>
+        <location filename="../client/desktop/management_tab.cc" line="1252"/>
         <source>Bulk add user...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1256"/>
+        <location filename="../client/desktop/management_tab.cc" line="1258"/>
         <source>Bulk remove user...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1263"/>
+        <location filename="../client/desktop/management_tab.cc" line="1265"/>
         <source>Bulk update configuration...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1270"/>
+        <location filename="../client/desktop/management_tab.cc" line="1272"/>
         <source>Bulk full configuration (from file)...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1295"/>
-        <location filename="../client/desktop/management_tab.cc" line="1480"/>
+        <location filename="../client/desktop/management_tab.cc" line="1297"/>
+        <location filename="../client/desktop/management_tab.cc" line="1485"/>
         <source>Connect for viewing...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1307"/>
-        <location filename="../client/desktop/management_tab.cc" line="1384"/>
-        <location filename="../client/desktop/management_tab.cc" line="1417"/>
-        <location filename="../client/desktop/management_tab.cc" line="1440"/>
+        <location filename="../client/desktop/management_tab.cc" line="1309"/>
+        <location filename="../client/desktop/management_tab.cc" line="1389"/>
+        <location filename="../client/desktop/management_tab.cc" line="1422"/>
+        <location filename="../client/desktop/management_tab.cc" line="1445"/>
         <source>Copy Row</source>
         <translation>Satırı Kopyala</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1308"/>
-        <location filename="../client/desktop/management_tab.cc" line="1385"/>
-        <location filename="../client/desktop/management_tab.cc" line="1418"/>
-        <location filename="../client/desktop/management_tab.cc" line="1441"/>
+        <location filename="../client/desktop/management_tab.cc" line="1310"/>
+        <location filename="../client/desktop/management_tab.cc" line="1390"/>
+        <location filename="../client/desktop/management_tab.cc" line="1423"/>
+        <location filename="../client/desktop/management_tab.cc" line="1446"/>
         <source>Copy Value</source>
         <translation>Değeri Kopyala</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1690"/>
+        <location filename="../client/desktop/management_tab.cc" line="1695"/>
         <source>Failed to delete the group.</source>
         <translation>Grup silinemedi.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1728"/>
-        <location filename="../client/desktop/management_tab.cc" line="1784"/>
+        <location filename="../client/desktop/management_tab.cc" line="1733"/>
+        <location filename="../client/desktop/management_tab.cc" line="1789"/>
         <source>The database is not available.</source>
         <translation>Veritabanı kullanılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1734"/>
+        <location filename="../client/desktop/management_tab.cc" line="1739"/>
         <source>Create Backup</source>
         <translation>Yedek Oluştur</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1766"/>
+        <location filename="../client/desktop/management_tab.cc" line="1771"/>
         <source>Router exported</source>
         <translation>Yönlendirici dışa aktarıldı</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1804"/>
+        <location filename="../client/desktop/management_tab.cc" line="1809"/>
         <source>Everything stored now is deleted and replaced with what the backup holds. The synchronized data on the router and on the other devices of the account saved in the backup will be replaced as well. Continue?</source>
         <translation>Şu anda kayıtlı olan her şey silinecek ve yedekteki verilerle değiştirilecek. Yönlendiricideki ve yedekte kayıtlı hesabın diğer cihazlarındaki senkronize edilmiş veriler de değiştirilecek. Devam edilsin mi?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1871"/>
+        <location filename="../client/desktop/management_tab.cc" line="1876"/>
         <source>Router imported</source>
         <translation>Yönlendirici içe aktarıldı</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2119"/>
+        <location filename="../client/desktop/management_tab.cc" line="1968"/>
+        <source>The key of router %1 does not match the key saved at the first connection.
+
+This happens when the router is reinstalled or its keys are recreated. Otherwise someone may be impersonating the router to intercept the connection and your password.
+
+Replace the saved key and connect?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="1982"/>
+        <source>Failed to save the router.</source>
+        <translation type="unfinished">Yönlendirici kaydedilemedi.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2147"/>
         <source>Delete Hosts</source>
         <translation>Ana Bilgisayarları Sil</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2271"/>
+        <location filename="../client/desktop/management_tab.cc" line="2301"/>
         <source>The data of the host is damaged. Edit the host and enter it again.</source>
         <translation>Ana bilgisayarın verileri hasarlı. Ana bilgisayarı düzenleyin ve verileri yeniden girin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2291"/>
+        <location filename="../client/desktop/management_tab.cc" line="2321"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Yönlendiricinin verileri hasarlı. Yönlendiriciyi düzenleyin ve verileri yeniden girin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2297"/>
+        <location filename="../client/desktop/management_tab.cc" line="2327"/>
         <source>The host is reached through a router, but no router is set. Add a router or enter the address of the host instead of its ID.</source>
         <translation>Ana bilgisayara bağlantı bir yönlendirici üzerinden yapılıyor, ancak yönlendirici ayarlanmamış. Bir yönlendirici ekleyin veya ana bilgisayarın ID&apos;si yerine adresini girin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2304"/>
+        <location filename="../client/desktop/management_tab.cc" line="2334"/>
         <source>Failed to read the router.</source>
         <translation>Yönlendirici okunamadı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2310"/>
+        <location filename="../client/desktop/management_tab.cc" line="2340"/>
         <source>The router is turned off. Turn it on in the router settings to connect to this host.</source>
         <translation>Yönlendirici devre dışı. Bu ana bilgisayara bağlanmak için yönlendiriciyi yönlendirici ayarlarında etkinleştirin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1759"/>
+        <location filename="../client/desktop/management_tab.cc" line="1764"/>
         <source>Failed to create the backup.</source>
         <translation>Yedek oluşturulamadı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1763"/>
+        <location filename="../client/desktop/management_tab.cc" line="1768"/>
         <source>Export completed successfully.</source>
         <translation>Dışa aktarma başarıyla tamamlandı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1768"/>
+        <location filename="../client/desktop/management_tab.cc" line="1773"/>
         <source>Router hosts exported: %1</source>
         <translation>Dışa aktarılan yönlendirici ana bilgisayarları: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1769"/>
+        <location filename="../client/desktop/management_tab.cc" line="1774"/>
         <source>Local groups exported: %1</source>
         <translation>Dışa aktarılan yerel gruplar: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1770"/>
+        <location filename="../client/desktop/management_tab.cc" line="1775"/>
         <source>Local hosts exported: %1</source>
         <translation>Dışa aktarılan yerel ana bilgisayarlar: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1771"/>
+        <location filename="../client/desktop/management_tab.cc" line="1776"/>
         <source>Credentials exported: %1</source>
         <translation>Dışa aktarılan kimlik bilgileri: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1772"/>
+        <location filename="../client/desktop/management_tab.cc" line="1777"/>
         <source>Profiles exported: %1</source>
         <translation>Dışa aktarılan profiller: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1790"/>
-        <location filename="../client/desktop/management_tab.cc" line="1825"/>
+        <location filename="../client/desktop/management_tab.cc" line="1795"/>
+        <location filename="../client/desktop/management_tab.cc" line="1830"/>
         <source>Restore from Backup</source>
         <translation>Yedekten Geri Yükle</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1807"/>
+        <location filename="../client/desktop/management_tab.cc" line="1812"/>
         <source>Everything stored now is deleted and replaced with what the backup holds. Continue?</source>
         <translation>Şu anda kayıtlı olan her şey silinecek ve yedekteki verilerle değiştirilecek. Devam edilsin mi?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1827"/>
+        <location filename="../client/desktop/management_tab.cc" line="1832"/>
         <source>The backup was made on another installation. Enter the master password used there.</source>
         <translation>Yedek başka bir kurulumda oluşturulmuş. Orada kullanılan ana parolayı girin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1852"/>
+        <location filename="../client/desktop/management_tab.cc" line="1857"/>
         <source>The backup carries no data, so nothing was changed.</source>
         <translation>Yedek veri içermiyor, bu nedenle hiçbir şey değiştirilmedi.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1860"/>
+        <location filename="../client/desktop/management_tab.cc" line="1865"/>
         <source>The file is not a valid backup.</source>
         <translation>Dosya geçerli bir yedek değil.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1864"/>
+        <location filename="../client/desktop/management_tab.cc" line="1869"/>
         <source>Failed to restore from the backup.</source>
         <translation>Yedekten geri yüklenemedi.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1868"/>
+        <location filename="../client/desktop/management_tab.cc" line="1873"/>
         <source>Import completed successfully.</source>
         <translation>İçe aktarma başarıyla tamamlandı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1873"/>
+        <location filename="../client/desktop/management_tab.cc" line="1878"/>
         <source>Router hosts imported: %1</source>
         <translation>İçe aktarılan yönlendirici ana bilgisayarları: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1874"/>
+        <location filename="../client/desktop/management_tab.cc" line="1879"/>
         <source>Local groups imported: %1</source>
         <translation>İçe aktarılan yerel gruplar: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1875"/>
+        <location filename="../client/desktop/management_tab.cc" line="1880"/>
         <source>Local hosts imported: %1</source>
         <translation>İçe aktarılan yerel ana bilgisayarlar: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1876"/>
+        <location filename="../client/desktop/management_tab.cc" line="1881"/>
         <source>Credentials imported: %1</source>
         <translation>İçe aktarılan kimlik bilgileri: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1877"/>
+        <location filename="../client/desktop/management_tab.cc" line="1882"/>
         <source>Profiles imported: %1</source>
         <translation>İçe aktarılan profiller: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1735"/>
-        <location filename="../client/desktop/management_tab.cc" line="1791"/>
+        <location filename="../client/desktop/management_tab.cc" line="1740"/>
+        <location filename="../client/desktop/management_tab.cc" line="1796"/>
         <source>Aspia Backup (*.aspia-backup);;All files (*)</source>
         <translation>Aspia Yedeği (*.aspia-backup);;Tüm dosyalar (*)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1751"/>
+        <location filename="../client/desktop/management_tab.cc" line="1756"/>
         <source>Unable to write the file.</source>
         <translation>Dosya yazılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1856"/>
+        <location filename="../client/desktop/management_tab.cc" line="1861"/>
         <source>Unable to read the file.</source>
         <translation>Dosya okunamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1555"/>
+        <location filename="../client/desktop/management_tab.cc" line="1560"/>
         <source>Are you sure you want to delete space &quot;%1&quot;?</source>
         <translation>&quot;%1&quot; bölümünü silmek istediğinizden emin misiniz?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1575"/>
+        <location filename="../client/desktop/management_tab.cc" line="1580"/>
         <source>Failed to delete the space.</source>
         <translation>Bölüm silinemedi.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1672"/>
+        <location filename="../client/desktop/management_tab.cc" line="1677"/>
         <source>Are you sure you want to delete the group &quot;%1&quot;? Hosts assigned to this group or its subgroups will be moved to the space root.</source>
         <translation>&quot;%1&quot; grubunu silmek istediğinizden emin misiniz? Bu gruba veya alt gruplarına atanmış ana bilgisayarlar bölüm köküne taşınacak.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1755"/>
+        <location filename="../client/desktop/management_tab.cc" line="1760"/>
         <source>Some records of the database are damaged. Fix or delete them and try again.</source>
         <translation>Veritabanındaki bazı kayıtlar hasarlı. Bunları düzeltin veya silin, ardından yeniden deneyin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1844"/>
+        <location filename="../client/desktop/management_tab.cc" line="1849"/>
         <source>Unable to decrypt the file with the specified password.</source>
         <translation>Dosyanın şifresi belirtilen parolayla çözülemiyor.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1848"/>
+        <location filename="../client/desktop/management_tab.cc" line="1853"/>
         <source>Unsupported file format version.</source>
         <translation>Desteklenmeyen dosya biçimi sürümü.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2317"/>
+        <location filename="../client/desktop/management_tab.cc" line="2347"/>
         <source>The host has an invalid host ID.</source>
         <translation>Ana bilgisayarın ID&apos;si geçersiz.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2326"/>
+        <location filename="../client/desktop/management_tab.cc" line="2356"/>
         <source>The host has an incorrect address.</source>
         <translation>Ana bilgisayarın adresi hatalı.</translation>
     </message>
@@ -5832,141 +5923,92 @@ Değiştirilen kimlik bilgileri: %2</translation>
 <context>
     <name>MasterPasswordDialog</name>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="49"/>
-        <source>Set Master Password</source>
-        <translation>Ana Parola Belirle</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="50"/>
-        <source>Set a master password required to unlock the application.</source>
-        <translation>Uygulamanın kilidini açmak için gerekli bir ana parola belirleyin.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="54"/>
-        <location filename="../client/android/master_password_dialog.cc" line="169"/>
+        <location filename="../client/android/master_password_dialog.cc" line="37"/>
         <source>Unlock</source>
         <translation>Kilidi Aç</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="55"/>
+        <location filename="../client/android/master_password_dialog.cc" line="38"/>
         <source>Enter the master password.</source>
         <translation>Ana parolayı girin.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="59"/>
+        <location filename="../client/android/master_password_dialog.cc" line="40"/>
         <source>Password</source>
         <translation>Parola</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="75"/>
-        <source>Confirm Password</source>
-        <translation>Parolayı Onayla</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="80"/>
+        <location filename="../client/android/master_password_dialog.cc" line="53"/>
         <source>Cancel</source>
         <translation>İptal</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="81"/>
+        <location filename="../client/android/master_password_dialog.cc" line="54"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="117"/>
+        <location filename="../client/android/master_password_dialog.cc" line="74"/>
         <source>Invalid master password.</source>
         <translation>Geçersiz ana parola.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="123"/>
+        <location filename="../client/android/master_password_dialog.cc" line="80"/>
         <source>Unable to unlock the database.</source>
         <translation>Veritabanının kilidi açılamıyor.</translation>
-    </message>
-    <message numerus="yes">
-        <location filename="../client/android/master_password_dialog.cc" line="134"/>
-        <source>The password can not be shorter than %n characters.</source>
-        <translation>
-            <numerusform>Parola %n karakterden kısa olmamalıdır.</numerusform>
-        </translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="142"/>
-        <source>The entered passwords do not match.</source>
-        <translation>Girilen parolalar eşleşmiyor.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="150"/>
-        <source>Unable to set master password.</source>
-        <translation>Ana parola ayarlanamıyor.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="170"/>
-        <source>Use password</source>
-        <translation>Parola kullan</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="187"/>
-        <location filename="../client/android/master_password_dialog.cc" line="195"/>
-        <source>Biometric unlock failed. Enter the master password.</source>
-        <translation>Biyometrik kilit açma başarısız oldu. Ana parolayı girin.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="191"/>
-        <source>Biometrics changed. Enter the master password to continue.</source>
-        <translation>Biyometrik veriler değişti. Devam etmek için ana parolayı girin.</translation>
     </message>
 </context>
 <context>
     <name>MasterPasswordWidget</name>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="48"/>
+        <location filename="../client/android/master_password_widget.cc" line="47"/>
         <source>Enter your current password and choose a new one.</source>
         <translation>Geçerli parolanızı girin ve yeni bir parola seçin.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="51"/>
+        <location filename="../client/android/master_password_widget.cc" line="50"/>
         <source>Current Password</source>
         <translation>Geçerli Parola</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="53"/>
+        <location filename="../client/android/master_password_widget.cc" line="52"/>
         <source>New Password</source>
         <translation>Yeni Parola</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="55"/>
+        <location filename="../client/android/master_password_widget.cc" line="54"/>
         <source>Confirm Password</source>
         <translation>Parolayı Onayla</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="62"/>
+        <location filename="../client/android/master_password_widget.cc" line="61"/>
         <source>Change</source>
         <translation>Değiştir</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/master_password_widget.cc" line="114"/>
+        <location filename="../client/android/master_password_widget.cc" line="113"/>
         <source>The password can not be shorter than %n characters.</source>
         <translation>
             <numerusform>Parola %n karakterden kısa olmamalıdır.</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="122"/>
+        <location filename="../client/android/master_password_widget.cc" line="121"/>
         <source>The entered passwords do not match.</source>
         <translation>Girilen parolalar eşleşmiyor.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="133"/>
+        <location filename="../client/android/master_password_widget.cc" line="132"/>
         <source>Invalid current password.</source>
         <translation>Geçerli parola yanlış.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="138"/>
+        <location filename="../client/android/master_password_widget.cc" line="137"/>
         <source>Some records of the database are damaged. Fix or delete them and try again.</source>
         <translation>Veritabanındaki bazı kayıtlar hasarlı. Bunları düzeltin veya silin, ardından yeniden deneyin.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="141"/>
+        <location filename="../client/android/master_password_widget.cc" line="140"/>
         <source>Unable to change the password.</source>
         <translation>Parola değiştirilemiyor.</translation>
     </message>
@@ -6083,7 +6125,7 @@ Değiştirilen kimlik bilgileri: %2</translation>
 <context>
     <name>NetworkWorker</name>
     <message>
-        <location filename="../client/workers/network_worker.cc" line="390"/>
+        <location filename="../client/workers/network_worker.cc" line="407"/>
         <source>Failed to connect to the relay server</source>
         <translation>Aktarıcı sunucusuna bağlanılamadı</translation>
     </message>
@@ -7266,39 +7308,44 @@ Değiştirilen kimlik bilgileri: %2</translation>
 <context>
     <name>RemoteWidget</name>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="335"/>
+        <location filename="../client/android/remote_widget.cc" line="339"/>
         <source>Router</source>
         <translation>Yönlendirici</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="553"/>
+        <location filename="../client/android/remote_widget.cc" line="455"/>
+        <source>Change Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/remote_widget.cc" line="491"/>
         <source>Quick Support</source>
         <translation>Quick Support</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="685"/>
-        <location filename="../client/android/remote_widget.cc" line="706"/>
+        <location filename="../client/android/remote_widget.cc" line="623"/>
+        <location filename="../client/android/remote_widget.cc" line="644"/>
         <source>Show more</source>
         <translation>Daha fazla göster</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="685"/>
-        <location filename="../client/android/remote_widget.cc" line="706"/>
+        <location filename="../client/android/remote_widget.cc" line="623"/>
+        <location filename="../client/android/remote_widget.cc" line="644"/>
         <source>%1 of %2</source>
         <translation>%1 / %2</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="770"/>
+        <location filename="../client/android/remote_widget.cc" line="708"/>
         <source>Desktop</source>
         <translation>Masaüstü</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="772"/>
+        <location filename="../client/android/remote_widget.cc" line="710"/>
         <source>File Transfer</source>
         <translation>Dosya Aktarımı</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="774"/>
+        <location filename="../client/android/remote_widget.cc" line="712"/>
         <source>Chat</source>
         <translation>Sohbet</translation>
     </message>
@@ -7306,12 +7353,12 @@ Değiştirilen kimlik bilgileri: %2</translation>
 <context>
     <name>Router2FA</name>
     <message>
-        <location filename="../client/router/router_2fa.cc" line="280"/>
+        <location filename="../client/router/router_2fa.cc" line="291"/>
         <source>Router %1 did not perform two-factor authentication. Signing in is not possible.</source>
         <translation>%1 yönlendiricisi iki faktörlü kimlik doğrulamayı gerçekleştirmedi. Oturum açılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_2fa.cc" line="300"/>
+        <location filename="../client/router/router_2fa.cc" line="311"/>
         <source>Signed in as another user. Data synchronization has been turned off.</source>
         <translation>Başka bir kullanıcı olarak oturum açıldı. Veri senkronizasyonu devre dışı bırakıldı.</translation>
     </message>
@@ -7517,79 +7564,80 @@ Değiştirilen kimlik bilgileri: %2</translation>
         <translation>Veri senkronizasyonu, %1 yönlendiricisine bağlandıktan sonra sıfırlanacak.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="257"/>
-        <location filename="../client/router/router_controller.cc" line="282"/>
-        <location filename="../client/router/router_controller.cc" line="483"/>
+        <location filename="../client/router/router_controller.cc" line="209"/>
+        <location filename="../client/router/router_controller.cc" line="290"/>
+        <location filename="../client/router/router_controller.cc" line="315"/>
+        <location filename="../client/router/router_controller.cc" line="544"/>
         <source>Connecting to router %1...</source>
         <translation>%1 yönlendiricisine bağlanılıyor...</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="301"/>
+        <location filename="../client/router/router_controller.cc" line="334"/>
         <source>Event history cleared.</source>
         <translation>Olay geçmişi temizlendi.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="344"/>
+        <location filename="../client/router/router_controller.cc" line="377"/>
         <source>Too many failed attempts. Router %1 accepts codes again in about %2 min.</source>
         <translation>Çok fazla başarısız deneme. %1 yönlendiricisi yaklaşık %2 dk sonra kodları yeniden kabul edecek.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="350"/>
+        <location filename="../client/router/router_controller.cc" line="383"/>
         <source>The code was not accepted by router %1.</source>
         <translation>Kod, %1 yönlendiricisi tarafından kabul edilmedi.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="352"/>
+        <location filename="../client/router/router_controller.cc" line="385"/>
         <source>Router %1 is waiting for a two-factor code.</source>
         <translation>%1 yönlendiricisi iki faktörlü kod bekliyor.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="382"/>
+        <location filename="../client/router/router_controller.cc" line="415"/>
         <source>Connection to router %1 established.</source>
         <translation>%1 yönlendiricisiyle bağlantı kuruldu.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="409"/>
+        <location filename="../client/router/router_controller.cc" line="443"/>
         <source>The version of router %1 is newer than the client version (%2 &gt; %3). Update the client.</source>
         <translation>%1 yönlendiricisinin sürümü istemci sürümünden daha yeni (%2 &gt; %3). İstemciyi güncelleyin.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="443"/>
+        <location filename="../client/router/router_controller.cc" line="489"/>
         <source>Network error: %1</source>
         <translation>Ağ hatası: %1</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="457"/>
+        <location filename="../client/router/router_controller.cc" line="518"/>
         <source>Disconnected from router %1.</source>
         <translation>%1 yönlendiricisiyle bağlantı kesildi.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="571"/>
+        <location filename="../client/router/router_controller.cc" line="632"/>
         <source>Data synchronization is on.</source>
         <translation>Veri senkronizasyonu etkin.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="576"/>
+        <location filename="../client/router/router_controller.cc" line="637"/>
         <source>The synchronization key cannot be opened with the password of the account. Sign in with the current password on a device that is already synchronized.</source>
         <translation>Senkronizasyon anahtarı hesabın parolasıyla açılamıyor. Zaten senkronize edilmiş bir cihazda geçerli parolayla oturum açın.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="582"/>
+        <location filename="../client/router/router_controller.cc" line="643"/>
         <source>Synchronization error: %1</source>
         <translation>Senkronizasyon hatası: %1</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="587"/>
+        <location filename="../client/router/router_controller.cc" line="648"/>
         <source>The router returned an invalid answer to the synchronization.</source>
         <translation>Yönlendirici senkronizasyon için geçersiz bir yanıt döndürdü.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="592"/>
+        <location filename="../client/router/router_controller.cc" line="653"/>
         <source>Synchronization stopped because of an error on this device.</source>
         <translation>Bu cihazdaki bir hata nedeniyle senkronizasyon durduruldu.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="652"/>
+        <location filename="../client/router/router_controller.cc" line="713"/>
         <source>Unable to save the user of router %1. Data synchronization does not work in this connection.</source>
         <translation>%1 yönlendiricisinin kullanıcısı kaydedilemedi. Bu bağlantıda veri senkronizasyonu çalışmıyor.</translation>
     </message>
@@ -7608,7 +7656,7 @@ Değiştirilen kimlik bilgileri: %2</translation>
     </message>
     <message>
         <location filename="../client/android/router_editor.cc" line="56"/>
-        <location filename="../client/android/router_editor.cc" line="236"/>
+        <location filename="../client/android/router_editor.cc" line="242"/>
         <source>Reset Synchronization</source>
         <translation>Senkronizasyonu sıfırla</translation>
     </message>
@@ -7654,37 +7702,37 @@ Değiştirilen kimlik bilgileri: %2</translation>
     </message>
     <message>
         <location filename="../client/android/router_editor.cc" line="201"/>
-        <location filename="../client/android/router_editor.cc" line="223"/>
+        <location filename="../client/android/router_editor.cc" line="229"/>
         <source>Failed to save the router.</source>
         <translation>Yönlendirici kaydedilemedi.</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="214"/>
+        <location filename="../client/android/router_editor.cc" line="220"/>
         <source>The synchronized data of this device will be sent to the storage of the account &quot;%1&quot;. Continue?</source>
         <translation>Bu cihazın senkronize edilmiş verileri &quot;%1&quot; hesabının depolama alanına gönderilecek. Devam edilsin mi?</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="217"/>
+        <location filename="../client/android/router_editor.cc" line="223"/>
         <source>Confirmation</source>
         <translation>Onay</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="217"/>
+        <location filename="../client/android/router_editor.cc" line="223"/>
         <source>Continue</source>
         <translation>Devam Et</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="234"/>
+        <location filename="../client/android/router_editor.cc" line="240"/>
         <source>The data on the router and on the other devices will be replaced with the data of this device.</source>
         <translation>Yönlendiricideki ve diğer cihazlardaki veriler bu cihazın verileriyle değiştirilecek.</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="236"/>
+        <location filename="../client/android/router_editor.cc" line="242"/>
         <source>Reset</source>
         <translation>Sıfırla</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="240"/>
+        <location filename="../client/android/router_editor.cc" line="246"/>
         <source>Failed to reset the synchronization.</source>
         <translation>Senkronizasyon sıfırlanamadı.</translation>
     </message>
@@ -7888,57 +7936,57 @@ Değiştirilen kimlik bilgileri: %2</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="102"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="110"/>
         <source>Channel:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="109"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="117"/>
         <source>Auto-update:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="110"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="118"/>
         <source>Enabled</source>
         <translation type="unfinished">Etkin</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="113"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="121"/>
         <source>Check frequency:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="115"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="123"/>
         <source>Once a day</source>
         <translation type="unfinished">Günde bir</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="116"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="124"/>
         <source>Once a week</source>
         <translation type="unfinished">Haftada bir</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="117"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="125"/>
         <source>Once a month</source>
         <translation type="unfinished">Ayda bir</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="122"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="130"/>
         <source>Unchecked fields are left unchanged on every host. A checked field with an empty value resets it to the default.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="127"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="135"/>
         <source>Use the original aspia.org server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="133"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="141"/>
         <source>Switch to the original update server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="134"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="142"/>
         <source>Hosts will check for updates at https://aspia.org/updates using the public key of the original Aspia.
 
 Updates from our server will no longer be offered.
@@ -7949,17 +7997,17 @@ Hosts to be changed: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="148"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="156"/>
         <source>Clear server and key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="154"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="162"/>
         <source>Clear update server and key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="155"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="163"/>
         <source>Hosts will use the built-in update server and public key of this build.
 
 The channel, auto-update setting and check frequency are not changed.
@@ -7968,17 +8016,17 @@ Hosts to be changed: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="262"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="270"/>
         <source>Invalid server URL.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="268"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="276"/>
         <source>Invalid public key (must be 32 bytes hex).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="276"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="284"/>
         <source>A public key without a server is not allowed.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8220,52 +8268,52 @@ Detail: %1</source>
         <translation type="unfinished">Ortak anahtar:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="102"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="109"/>
         <source>Channel:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="104"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="111"/>
         <source>Auto-update enabled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="108"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="115"/>
         <source>Once a day</source>
         <translation type="unfinished">Günde bir</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="109"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="116"/>
         <source>Once a week</source>
         <translation type="unfinished">Haftada bir</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="110"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="117"/>
         <source>Once a month</source>
         <translation type="unfinished">Ayda bir</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="112"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="119"/>
         <source>Check frequency:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="114"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="121"/>
         <source>Loading current settings...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="117"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="124"/>
         <source>Use the original aspia.org server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="123"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="130"/>
         <source>Switch to the original update server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="124"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="131"/>
         <source>The host will check for updates at https://aspia.org/updates using the public key of the original Aspia.
 
 Updates from our server will no longer be offered.
@@ -8274,17 +8322,17 @@ This is a one-way switch: to return to the mod, the server and key must be enter
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="137"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="144"/>
         <source>Clear server and key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="143"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="150"/>
         <source>Clear update server and key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="144"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="151"/>
         <source>The host will use the built-in update server and public key of this build.
 
 The channel, auto-update setting and check frequency are not changed.
@@ -8293,43 +8341,43 @@ Clear the server and key?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="173"/>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="241"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="180"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="248"/>
         <source>No session to router.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="185"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="192"/>
         <source>Failed to read telemetry: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="193"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="200"/>
         <source>Telemetry is not JSON.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="213"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="220"/>
         <source>Current settings loaded.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="221"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="228"/>
         <source>Invalid server URL.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="226"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="233"/>
         <source>Invalid public key (must be 32 bytes hex).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="265"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="272"/>
         <source>Configuration applied successfully.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="270"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="277"/>
         <source>Failed to apply: %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9158,6 +9206,45 @@ Sections: %2. Users in file: %3.</source>
     </message>
 </context>
 <context>
+    <name>RouterSettingsWidget</name>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="42"/>
+        <source>Enable the use of a router</source>
+        <translation type="unfinished">Yönlendirici kullanımını etkinleştir</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="52"/>
+        <source>Address</source>
+        <translation type="unfinished">Adres</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="54"/>
+        <source>Public Key</source>
+        <translation type="unfinished">Ortak Anahtar</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="57"/>
+        <source>A router is required to connect to a computer if there is no direct connection (bypass NAT). Aspia does not provide a public router, but you can install your own. You can download the router on the &lt;a href=&quot;https://aspia.org&quot;&gt;official website&lt;/a&gt;.</source>
+        <translation type="unfinished">Doğrudan bağlantı olmadığında (NAT arkasında) bir bilgisayara bağlanmak için yönlendirici gereklidir. Aspia genel bir yönlendirici sağlamaz, ancak kendi yönlendiricinizi kurabilirsiniz. Yönlendiriciyi &lt;a href=&quot;https://aspia.org&quot;&gt;resmi web sitesinden&lt;/a&gt; indirebilirsiniz.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="113"/>
+        <location filename="../host/android/router_settings_widget.cc" line="121"/>
+        <source>Error</source>
+        <translation type="unfinished">Hata</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="113"/>
+        <source>Incorrect router address entered.</source>
+        <translation type="unfinished">Hatalı yönlendirici adresi girildi.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="121"/>
+        <source>Incorrect router public key entered.</source>
+        <translation type="unfinished">Hatalı yönlendirici ortak anahtarı girildi.</translation>
+    </message>
+</context>
+<context>
     <name>RouterStatusWidget</name>
     <message>
         <location filename="../client/desktop/management/router_status_widget.ui" line="42"/>
@@ -9200,52 +9287,71 @@ Sections: %2. Users in file: %3.</source>
 <context>
     <name>RouterTempHostsWidget</name>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="70"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="72"/>
         <source>Previous</source>
         <translation>Önceki</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="71"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="73"/>
         <source>Previous page</source>
         <translation>Önceki sayfa</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="75"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="77"/>
         <source>Next</source>
         <translation>Sonraki</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="76"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="78"/>
         <source>Next page</source>
         <translation>Sonraki sayfa</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="98"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="100"/>
         <source>Items per page:</source>
         <translation>Sayfa başına öğe:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="227"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="229"/>
         <source>Approving a host will give it permanent access to the router. Are you sure you want to approve host &quot;%1&quot;?</source>
         <translation>Onaylanan bir ana bilgisayar, yönlendiriciye kalıcı erişime sahip olur. &quot;%1&quot; ana bilgisayarını onaylamak istediğinizden emin misiniz?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="234"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="236"/>
         <source>Approving hosts will give them permanent access to the router. Are you sure you want to approve %n hosts?</source>
         <translation>
             <numerusform>Onaylanan ana bilgisayarlar, yönlendiriciye kalıcı erişime sahip olur. %n ana bilgisayarı onaylamak istediğinizden emin misiniz?</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="274"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="276"/>
         <source>Failed to approve the host.</source>
         <translation>Ana bilgisayar onaylanamadı.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="276"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="278"/>
         <source>Failed to approve %n of the selected hosts.</source>
         <translation>
             <numerusform>Seçilen ana bilgisayarlardan %n tanesi onaylanamadı.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="298"/>
+        <source>Deleting a host will result in all its configuration for connecting to the router being deleted, and the application will be uninstalled on the host. This operation is irreversible. Are you sure you want to do this?</source>
+        <translation type="unfinished">Bir ana bilgisayarın silinmesi, yönlendiriciye bağlanmak için yapılmış tüm yapılandırmasının silinmesine ve uygulamanın ana bilgisayardan kaldırılmasına neden olur. Bu işlem geri alınamaz. Bunu yapmak istediğinizden emin misiniz?</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="303"/>
+        <source>%n hosts will be deleted.</source>
+        <translation type="unfinished">
+            <numerusform>%n ana bilgisayar silinecek.</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="348"/>
+        <source>Failed to remove %n of the selected hosts.</source>
+        <translation type="unfinished">
+            <numerusform>Seçilen ana bilgisayarlardan %n tanesi silinemedi.</numerusform>
         </translation>
     </message>
 </context>
@@ -9511,29 +9617,39 @@ Sections: %2. Users in file: %3.</source>
 <context>
     <name>RouterWidget</name>
     <message>
-        <location filename="../client/android/router_widget.cc" line="133"/>
+        <location filename="../client/android/router_widget.cc" line="134"/>
         <source>No router is set</source>
         <translation>Ayarlanmış yönlendirici yok</translation>
     </message>
     <message>
-        <location filename="../client/android/router_widget.cc" line="177"/>
+        <location filename="../client/android/router_widget.cc" line="178"/>
         <source>Router</source>
         <translation>Yönlendirici</translation>
     </message>
     <message>
-        <location filename="../client/android/router_widget.cc" line="179"/>
+        <location filename="../client/android/router_widget.cc" line="180"/>
         <source>%1 (disabled)</source>
         <translation>%1 (devre dışı)</translation>
     </message>
     <message>
-        <location filename="../client/android/router_widget.cc" line="212"/>
+        <location filename="../client/android/router_widget.cc" line="219"/>
         <source>Add Router</source>
         <translation>Yönlendirici Ekle</translation>
     </message>
     <message>
-        <location filename="../client/android/router_widget.cc" line="234"/>
+        <location filename="../client/android/router_widget.cc" line="241"/>
         <source>Edit Router</source>
         <translation>Yönlendiriciyi Düzenle</translation>
+    </message>
+    <message>
+        <location filename="../client/android/router_widget.cc" line="254"/>
+        <source>Clear Events</source>
+        <translation type="unfinished">Olayları Temizle</translation>
+    </message>
+    <message>
+        <location filename="../client/android/router_widget.cc" line="255"/>
+        <source>Change Database</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9912,6 +10028,19 @@ Sections: %2. Users in file: %3.</source>
     </message>
 </context>
 <context>
+    <name>SessionStatusWidget</name>
+    <message>
+        <location filename="../client/android/session_status_widget.cc" line="101"/>
+        <source>Reconnect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/session_status_widget.cc" line="102"/>
+        <source>Cancel</source>
+        <translation type="unfinished">İptal</translation>
+    </message>
+</context>
+<context>
     <name>SessionType</name>
     <message>
         <location filename="../common/desktop/session_type.cc" line="33"/>
@@ -10146,17 +10275,12 @@ Sections: %2. Users in file: %3.</source>
         <translation>Güncelleme sunucusu:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="814"/>
-        <source>Public key:</source>
-        <translation>Ortak anahtar:</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.ui" line="832"/>
+        <location filename="../client/desktop/settings_tab.ui" line="818"/>
         <source>Change Update Server...</source>
         <translation>Güncelleme Sunucusunu Değiştir...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="852"/>
+        <location filename="../client/desktop/settings_tab.ui" line="838"/>
         <source>Check for updates</source>
         <translation>Güncellemeleri denetle</translation>
     </message>
@@ -10331,64 +10455,64 @@ Sections: %2. Users in file: %3.</source>
         <translation>Ara sunucu ayarları okunamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="874"/>
+        <location filename="../client/desktop/settings_tab.cc" line="870"/>
         <source>The key of the database will be stored on this computer. Any program running under your account will be able to read it, even when the application is not running.</source>
         <translation>Veritabanının anahtarı bu bilgisayarda saklanacak. Hesabınız altında çalışan her program, uygulama çalışmıyorken bile bu anahtarı okuyabilecek.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="877"/>
+        <location filename="../client/desktop/settings_tab.cc" line="873"/>
         <source>Do you want to continue?</source>
         <translation>Devam etmek istiyor musunuz?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="888"/>
+        <location filename="../client/desktop/settings_tab.cc" line="884"/>
         <source>Unlock Automatically</source>
         <translation>Otomatik Kilit Açma</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="890"/>
+        <location filename="../client/desktop/settings_tab.cc" line="886"/>
         <source>Enter the master password to unlock the application automatically on startup.</source>
         <translation>Uygulamanın kilidini başlangıçta otomatik olarak açmak için ana parolayı girin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="900"/>
+        <location filename="../client/desktop/settings_tab.cc" line="896"/>
         <source>Invalid master password.</source>
         <translation>Geçersiz ana parola.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="904"/>
+        <location filename="../client/desktop/settings_tab.cc" line="900"/>
         <source>Unable to unlock the database.</source>
         <translation>Veritabanının kilidi açılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="918"/>
+        <location filename="../client/desktop/settings_tab.cc" line="914"/>
         <source>Unable to turn on the automatic unlock.</source>
         <translation>Otomatik kilit açma etkinleştirilemiyor.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="934"/>
-        <location filename="../client/desktop/settings_tab.cc" line="977"/>
+        <location filename="../client/desktop/settings_tab.cc" line="930"/>
+        <location filename="../client/desktop/settings_tab.cc" line="973"/>
         <source>Failed to read the router.</source>
         <translation>Yönlendirici okunamadı.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="986"/>
+        <location filename="../client/desktop/settings_tab.cc" line="982"/>
         <source>An invalid router address was entered.</source>
         <translation>Geçersiz bir yönlendirici adresi girildi.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="994"/>
+        <location filename="../client/desktop/settings_tab.cc" line="990"/>
         <source>The user name can not be empty and can contain only alphabet characters, numbers and _, -, . characters.</source>
         <translation>Kullanıcı adı boş olamaz ve yalnızca alfabe karakterleri, rakamlar ile _, -, . karakterlerini içerebilir.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1002"/>
+        <location filename="../client/desktop/settings_tab.cc" line="998"/>
         <source>Password cannot be empty.</source>
         <translation>Parola boş olamaz.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1029"/>
-        <location filename="../client/desktop/settings_tab.cc" line="1053"/>
+        <location filename="../client/desktop/settings_tab.cc" line="1025"/>
+        <location filename="../client/desktop/settings_tab.cc" line="1055"/>
         <source>Failed to save the router.</source>
         <translation>Yönlendirici kaydedilemedi.</translation>
     </message>
@@ -10408,7 +10532,7 @@ Sections: %2. Users in file: %3.</source>
         <translation>Operatör</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1042"/>
+        <location filename="../client/desktop/settings_tab.cc" line="1044"/>
         <source>The synchronized data of this device will be sent to the storage of the account &quot;%1&quot;. Continue?</source>
         <translation>Bu cihazın senkronize edilmiş verileri &quot;%1&quot; hesabının depolama alanına gönderilecek. Devam edilsin mi?</translation>
     </message>
@@ -10421,73 +10545,78 @@ Sections: %2. Users in file: %3.</source>
 <context>
     <name>SettingsUtil</name>
     <message>
-        <location filename="../host/settings_util.cc" line="371"/>
+        <location filename="../host/settings_util.cc" line="386"/>
         <source>The configuration was successfully imported.</source>
         <translation>Yapılandırma başarıyla içe aktarıldı.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="420"/>
+        <location filename="../host/settings_util.cc" line="435"/>
         <source>The configuration was successfully exported.</source>
         <translation>Yapılandırma başarıyla dışa aktarıldı.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="430"/>
+        <location filename="../host/settings_util.cc" line="445"/>
         <source>Warning</source>
         <translation>Uyarı</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="337"/>
+        <location filename="../host/settings_util.cc" line="340"/>
         <source>Unable to open the source file.</source>
         <translation>Kaynak dosya açılamıyor.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="349"/>
+        <location filename="../host/settings_util.cc" line="352"/>
         <source>Unable to read the source file: the file is damaged or has an unknown format.</source>
         <translation>Kaynak dosya okunamıyor: dosya hasarlı veya bilinmeyen bir biçimde.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="366"/>
+        <location filename="../host/settings_util.cc" line="364"/>
+        <source>The source file contains an invalid update server address or public key. Public keys of versions earlier than 3.7.0 are no longer supported.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../host/settings_util.cc" line="381"/>
         <source>Unable to write the secure database.</source>
         <translation>Güvenli veritabanına yazılamıyor.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="386"/>
+        <location filename="../host/settings_util.cc" line="401"/>
         <source>Unable to read the secure database.</source>
         <translation>Güvenli veritabanı okunamıyor.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="407"/>
+        <location filename="../host/settings_util.cc" line="422"/>
         <source>Unable to open the target file.</source>
         <translation>Hedef dosya açılamıyor.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="415"/>
+        <location filename="../host/settings_util.cc" line="430"/>
         <source>Unable to write the target file.</source>
         <translation>Hedef dosyaya yazılamıyor.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="431"/>
+        <location filename="../host/settings_util.cc" line="446"/>
         <source>Continue</source>
         <translation>Devam Et</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="443"/>
+        <location filename="../host/settings_util.cc" line="458"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="454"/>
+        <location filename="../host/settings_util.cc" line="469"/>
         <source>Aspia</source>
         <translation>Aspia</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="328"/>
+        <location filename="../host/settings_util.cc" line="331"/>
         <source>Source settings file does not exist.</source>
         <translation>Kaynak ayar dosyası yok.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="431"/>
-        <location filename="../host/settings_util.cc" line="433"/>
+        <location filename="../host/settings_util.cc" line="446"/>
+        <location filename="../host/settings_util.cc" line="448"/>
         <source>The existing settings will be overwritten. Continue?</source>
         <translation>Mevcut ayarların üzerine yazılacak. Devam edilsin mi?</translation>
     </message>
@@ -10495,267 +10624,195 @@ Sections: %2. Users in file: %3.</source>
 <context>
     <name>SettingsWidget</name>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="194"/>
-        <location filename="../host/android/settings_widget.cc" line="216"/>
+        <location filename="../client/android/settings_widget.cc" line="205"/>
+        <location filename="../host/android/settings_widget.cc" line="217"/>
         <source>Update</source>
         <translation>Güncelle</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="237"/>
+        <location filename="../client/android/settings_widget.cc" line="248"/>
         <source>Credentials</source>
         <translation>Kimlik Bilgileri</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="246"/>
-        <location filename="../client/android/settings_widget.cc" line="435"/>
+        <location filename="../client/android/settings_widget.cc" line="257"/>
         <source>Profiles</source>
         <translation>Profiller</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="254"/>
-        <location filename="../host/android/settings_widget.cc" line="174"/>
+        <location filename="../client/android/settings_widget.cc" line="265"/>
+        <location filename="../client/android/settings_widget.cc" line="284"/>
+        <location filename="../host/android/settings_widget.cc" line="179"/>
+        <location filename="../host/android/settings_widget.cc" line="245"/>
         <source>About</source>
         <translation>Hakkında</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="358"/>
-        <location filename="../host/android/settings_widget.cc" line="360"/>
+        <location filename="../client/android/settings_widget.cc" line="285"/>
+        <source>Change Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/settings_widget.cc" line="406"/>
+        <location filename="../host/android/settings_widget.cc" line="419"/>
         <source>Interface</source>
         <translation>Arabirim</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="361"/>
-        <location filename="../host/android/settings_widget.cc" line="365"/>
+        <location filename="../client/android/settings_widget.cc" line="409"/>
+        <location filename="../host/android/settings_widget.cc" line="424"/>
         <source>Theme</source>
         <translation>Tema</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="374"/>
+        <location filename="../client/android/settings_widget.cc" line="422"/>
         <source>Display name when connected</source>
         <translation>Bağlanıldığında görünen ad</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="387"/>
-        <location filename="../host/android/settings_widget.cc" line="381"/>
+        <location filename="../client/android/settings_widget.cc" line="435"/>
+        <location filename="../host/android/settings_widget.cc" line="446"/>
         <source>Security</source>
         <translation>Güvenlik</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="280"/>
-        <location filename="../client/android/settings_widget.cc" line="389"/>
+        <location filename="../client/android/settings_widget.cc" line="326"/>
+        <location filename="../client/android/settings_widget.cc" line="437"/>
         <source>Change Master Password</source>
         <translation>Ana Parolayı Değiştir</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="261"/>
-        <location filename="../client/android/settings_widget.cc" line="465"/>
-        <location filename="../host/android/settings_widget.cc" line="288"/>
-        <location filename="../host/android/settings_widget.cc" line="523"/>
+        <location filename="../client/android/settings_widget.cc" line="307"/>
+        <location filename="../client/android/settings_widget.cc" line="503"/>
+        <location filename="../host/android/settings_widget.cc" line="339"/>
+        <location filename="../host/android/settings_widget.cc" line="499"/>
         <source>Add folder</source>
         <translation>Klasör ekle</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="267"/>
-        <location filename="../client/android/settings_widget.cc" line="445"/>
-        <location filename="../client/android/settings_widget.cc" line="604"/>
-        <location filename="../host/android/settings_widget.cc" line="294"/>
-        <location filename="../host/android/settings_widget.cc" line="503"/>
-        <location filename="../host/android/settings_widget.cc" line="629"/>
+        <location filename="../client/android/settings_widget.cc" line="313"/>
+        <location filename="../client/android/settings_widget.cc" line="483"/>
+        <location filename="../client/android/settings_widget.cc" line="545"/>
+        <location filename="../host/android/settings_widget.cc" line="345"/>
+        <location filename="../host/android/settings_widget.cc" line="479"/>
+        <location filename="../host/android/settings_widget.cc" line="512"/>
         <source>File Transfer</source>
         <translation>Dosya Aktarımı</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="268"/>
-        <location filename="../host/android/settings_widget.cc" line="295"/>
+        <location filename="../client/android/settings_widget.cc" line="314"/>
+        <location filename="../host/android/settings_widget.cc" line="346"/>
         <source>This folder cannot be added. Choose a folder in the internal storage or on the SD card.</source>
         <translation>Bu klasör eklenemiyor. Dahili depolama alanında veya SD kartta bir klasör seçin.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="397"/>
+        <location filename="../client/android/settings_widget.cc" line="445"/>
         <source>Unlock with biometrics</source>
         <translation>Biyometri ile kilidi aç</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="422"/>
+        <location filename="../client/android/settings_widget.cc" line="470"/>
         <source>Set up a fingerprint in the system settings to use this.</source>
         <translation>Bunu kullanmak için sistem ayarlarında bir parmak izi ayarlayın.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="424"/>
+        <location filename="../client/android/settings_widget.cc" line="472"/>
         <source>Biometrics are not available on this device.</source>
         <translation>Bu cihazda biyometri kullanılamıyor.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="437"/>
-        <source>Manage Profiles</source>
-        <translation>Profilleri Yönet</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="469"/>
-        <location filename="../host/android/settings_widget.cc" line="527"/>
+        <location filename="../client/android/settings_widget.cc" line="507"/>
+        <location filename="../host/android/settings_widget.cc" line="503"/>
         <source>Files can be transferred only in the folders added here.</source>
         <translation>Dosyalar yalnızca burada eklenen klasörlerde aktarılabilir.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="478"/>
-        <location filename="../host/android/settings_widget.cc" line="536"/>
+        <location filename="../client/android/settings_widget.cc" line="274"/>
+        <location filename="../client/android/settings_widget.cc" line="287"/>
+        <location filename="../host/android/settings_widget.cc" line="226"/>
+        <location filename="../host/android/settings_widget.cc" line="255"/>
         <source>Updates</source>
         <translation>Güncellemeler</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="480"/>
-        <source>Check for updates on startup</source>
-        <translation>Başlangıçta güncellemeleri denetle</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="487"/>
-        <location filename="../host/android/settings_widget.cc" line="539"/>
-        <source>Update channel</source>
-        <translation>Güncelleme kanalı</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="488"/>
-        <location filename="../host/android/settings_widget.cc" line="540"/>
-        <source>Stable</source>
-        <translation>Kararlı</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="489"/>
-        <location filename="../host/android/settings_widget.cc" line="541"/>
-        <source>Beta</source>
-        <translation>Beta</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="490"/>
-        <location filename="../host/android/settings_widget.cc" line="542"/>
-        <source>Alpha</source>
-        <translation>Alfa</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="501"/>
-        <location filename="../host/android/settings_widget.cc" line="556"/>
-        <source>Update server</source>
-        <translation>Güncelleme sunucusu</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="506"/>
-        <location filename="../host/android/settings_widget.cc" line="561"/>
-        <source>Public key</source>
-        <translation>Ortak anahtar</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="512"/>
-        <location filename="../host/android/settings_widget.cc" line="567"/>
-        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
-        <translation>Güncelleme sunucusu belirtilmezse varsayılan sunucu kullanılır. Ortak anahtar belirtilmezse yerleşik anahtar kullanılır.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="566"/>
-        <location filename="../host/android/settings_widget.cc" line="621"/>
-        <source>Check for updates</source>
-        <translation>Güncellemeleri denetle</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="590"/>
+        <location filename="../client/android/settings_widget.cc" line="531"/>
         <source>Enable biometric unlock</source>
         <translation>Biyometrik kilit açmayı etkinleştir</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="591"/>
+        <location filename="../client/android/settings_widget.cc" line="532"/>
         <source>Cancel</source>
         <translation>İptal</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="605"/>
-        <location filename="../host/android/settings_widget.cc" line="630"/>
+        <location filename="../client/android/settings_widget.cc" line="546"/>
+        <location filename="../host/android/settings_widget.cc" line="513"/>
         <source>Remove the folder %1 from file transfer?</source>
         <translation>%1 klasörü dosya aktarımından kaldırılsın mı?</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="605"/>
-        <location filename="../host/android/settings_widget.cc" line="630"/>
+        <location filename="../client/android/settings_widget.cc" line="546"/>
+        <location filename="../host/android/settings_widget.cc" line="513"/>
         <source>Remove</source>
         <translation>Kaldır</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="183"/>
+        <location filename="../host/android/settings_widget.cc" line="188"/>
+        <location filename="../host/android/settings_widget.cc" line="251"/>
         <source>Users</source>
         <translation>Kullanıcılar</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="192"/>
+        <location filename="../host/android/settings_widget.cc" line="197"/>
         <source>Edit User</source>
         <translation>Kullanıcıyı Düzenle</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="192"/>
+        <location filename="../host/android/settings_widget.cc" line="197"/>
         <source>Add User</source>
         <translation>Kullanıcı Ekle</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="383"/>
-        <source>Manage users</source>
-        <translation>Kullanıcıları yönet</translation>
-    </message>
-    <message>
-        <location filename="../host/android/settings_widget.cc" line="391"/>
+        <location filename="../host/android/settings_widget.cc" line="452"/>
         <source>Change password</source>
         <translation>Parolayı değiştir</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="395"/>
+        <location filename="../host/android/settings_widget.cc" line="456"/>
         <source>Disable password protection</source>
         <translation>Parola korumasını devre dışı bırak</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="404"/>
+        <location filename="../host/android/settings_widget.cc" line="465"/>
         <source>Enable password protection</source>
         <translation>Parola korumasını etkinleştir</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="419"/>
+        <location filename="../host/android/settings_widget.cc" line="235"/>
+        <location filename="../host/android/settings_widget.cc" line="248"/>
         <source>Router</source>
         <translation>Yönlendirici</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="424"/>
-        <source>Enable the use of a router</source>
-        <translation>Yönlendirici kullanımını etkinleştir</translation>
-    </message>
-    <message>
-        <location filename="../host/android/settings_widget.cc" line="429"/>
-        <source>Address</source>
-        <translation>Adres</translation>
-    </message>
-    <message>
-        <location filename="../host/android/settings_widget.cc" line="435"/>
-        <source>Public Key</source>
-        <translation>Ortak Anahtar</translation>
-    </message>
-    <message>
-        <location filename="../host/android/settings_widget.cc" line="440"/>
-        <source>A router is required to connect to a computer if there is no direct connection (bypass NAT). Aspia does not provide a public router, but you can install your own. You can download the router on the &lt;a href=&quot;https://aspia.org&quot;&gt;official website&lt;/a&gt;.</source>
-        <translation>Doğrudan bağlantı olmadığında (NAT arkasında) bir bilgisayara bağlanmak için yönlendirici gereklidir. Aspia genel bir yönlendirici sağlamaz, ancak kendi yönlendiricinizi kurabilirsiniz. Yönlendiriciyi &lt;a href=&quot;https://aspia.org&quot;&gt;resmi web sitesinden&lt;/a&gt; indirebilirsiniz.</translation>
-    </message>
-    <message>
-        <location filename="../host/android/settings_widget.cc" line="229"/>
-        <location filename="../host/android/settings_widget.cc" line="250"/>
+        <location filename="../host/android/settings_widget.cc" line="280"/>
+        <location filename="../host/android/settings_widget.cc" line="301"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="229"/>
-        <location filename="../host/android/settings_widget.cc" line="250"/>
+        <location filename="../host/android/settings_widget.cc" line="280"/>
+        <location filename="../host/android/settings_widget.cc" line="301"/>
         <source>An error occurred while processing the password.</source>
         <translation>Parola işlenirken bir hata oluştu.</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="272"/>
+        <location filename="../host/android/settings_widget.cc" line="259"/>
+        <location filename="../host/android/settings_widget.cc" line="323"/>
         <source>Import</source>
         <translation>İçe Aktar</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="272"/>
+        <location filename="../host/android/settings_widget.cc" line="323"/>
         <source>JSON files (*.json)</source>
         <translation>JSON dosyaları (*.json)</translation>
     </message>
@@ -10974,22 +11031,22 @@ Sections: %2. Users in file: %3.</source>
 <context>
     <name>StatusOverlay</name>
     <message>
-        <location filename="../client/desktop/status_overlay.cc" line="51"/>
+        <location filename="../client/desktop/status_overlay.cc" line="55"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
     <message>
-        <location filename="../client/desktop/status_overlay.cc" line="54"/>
+        <location filename="../client/desktop/status_overlay.cc" line="52"/>
         <source>Reconnect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/status_overlay.cc" line="140"/>
+        <location filename="../client/desktop/status_overlay.cc" line="143"/>
         <source>Retry in: %1 s</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/status_overlay.cc" line="141"/>
+        <location filename="../client/desktop/status_overlay.cc" line="144"/>
         <source>Time left: %1 s</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14926,7 +14983,12 @@ Sections: %2. Users in file: %3.</source>
         <translation>Ara sunucu hedef ana bilgisayara bağlanamadı.</translation>
     </message>
     <message>
-        <location filename="../base/net/tcp_channel.cc" line="171"/>
+        <location filename="../base/net/tcp_channel.cc" line="165"/>
+        <source>The key of the server has changed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/net/tcp_channel.cc" line="175"/>
         <source>An unknown error occurred.</source>
         <translation>Bilinmeyen bir hata oluştu.</translation>
     </message>
@@ -15513,6 +15575,179 @@ Veritabanı silinsin mi?</translation>
     </message>
 </context>
 <context>
+    <name>UnlockWidget</name>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="173"/>
+        <source>Unlock with biometrics</source>
+        <translation type="unfinished">Biyometri ile kilidi aç</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="188"/>
+        <source>Name</source>
+        <translation type="unfinished">Ad</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="190"/>
+        <source>Password</source>
+        <translation type="unfinished">Parola</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="192"/>
+        <source>Confirm Password</source>
+        <translation type="unfinished">Parolayı Onayla</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="195"/>
+        <source>OK</source>
+        <translation type="unfinished">OK</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="332"/>
+        <location filename="../client/android/unlock_widget.cc" line="391"/>
+        <source>Unlock</source>
+        <translation type="unfinished">Kilidi Aç</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="333"/>
+        <source>Use password</source>
+        <translation type="unfinished">Parola kullan</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="350"/>
+        <location filename="../client/android/unlock_widget.cc" line="358"/>
+        <source>Biometric unlock failed. Enter the master password.</source>
+        <translation type="unfinished">Biyometrik kilit açma başarısız oldu. Ana parolayı girin.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="354"/>
+        <source>Biometrics changed. Enter the master password to continue.</source>
+        <translation type="unfinished">Biyometrik veriler değişti. Devam etmek için ana parolayı girin.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="398"/>
+        <source>Set Master Password</source>
+        <translation type="unfinished">Ana Parola Belirle</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="399"/>
+        <source>Set a master password required to unlock the application.</source>
+        <translation type="unfinished">Uygulamanın kilidini açmak için gerekli bir ana parola belirleyin.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="400"/>
+        <source>Database #1</source>
+        <translation type="unfinished">Veritabanı #1</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="405"/>
+        <source>Create Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="406"/>
+        <source>Enter the name and the master password of the new database.</source>
+        <translation type="unfinished">Yeni veritabanının adını ve ana parolasını girin.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="411"/>
+        <source>Rename Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="412"/>
+        <source>Enter the new name of the database.</source>
+        <translation type="unfinished">Veritabanının yeni adını girin.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="463"/>
+        <location filename="../client/android/unlock_widget.cc" line="528"/>
+        <source>Unnamed database</source>
+        <translation type="unfinished">Adsız veritabanı</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="482"/>
+        <source>Rename</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="483"/>
+        <location filename="../client/android/unlock_widget.cc" line="530"/>
+        <source>Delete</source>
+        <translation type="unfinished">Sil</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="527"/>
+        <source>The database &quot;%1&quot; with all its records and settings will be deleted.
+Delete the database?</source>
+        <translation type="unfinished">&quot;%1&quot; veritabanı tüm kayıtları ve ayarlarıyla birlikte silinecek.
+Veritabanı silinsin mi?</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="530"/>
+        <source>Delete Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="542"/>
+        <source>Unable to delete the database.</source>
+        <translation type="unfinished">Veritabanı silinemiyor.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="564"/>
+        <source>Name cannot be empty.</source>
+        <translation type="unfinished">Ad boş olamaz.</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../client/android/unlock_widget.cc" line="571"/>
+        <source>Too long name. The maximum length of the name is %n characters.</source>
+        <translation type="unfinished">
+            <numerusform>Ad çok uzun. Maksimum ad uzunluğu %n karakterdir.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="580"/>
+        <source>A database with this name already exists.</source>
+        <translation type="unfinished">Bu ada sahip bir veritabanı zaten var.</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../client/android/unlock_widget.cc" line="594"/>
+        <source>The password can not be shorter than %n characters.</source>
+        <translation type="unfinished">
+            <numerusform>Parola %n karakterden kısa olmamalıdır.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="602"/>
+        <source>The entered passwords do not match.</source>
+        <translation type="unfinished">Girilen parolalar eşleşmiyor.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="620"/>
+        <source>Invalid master password.</source>
+        <translation type="unfinished">Geçersiz ana parola.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="626"/>
+        <source>Unable to unlock the database.</source>
+        <translation type="unfinished">Veritabanının kilidi açılamıyor.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="642"/>
+        <source>Unable to set master password.</source>
+        <translation type="unfinished">Ana parola ayarlanamıyor.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="673"/>
+        <source>Unable to create the database.</source>
+        <translation type="unfinished">Veritabanı oluşturulamıyor.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="705"/>
+        <source>Unable to rename the database.</source>
+        <translation type="unfinished">Veritabanı yeniden adlandırılamıyor.</translation>
+    </message>
+</context>
+<context>
     <name>UpdateDialog</name>
     <message>
         <location filename="../common/desktop/update_dialog.ui" line="14"/>
@@ -15661,22 +15896,22 @@ Veritabanı silinsin mi?</translation>
         <translation>Güncelleme sunucusu belirtilmezse varsayılan sunucu kullanılır. Ortak anahtar belirtilmezse yerleşik anahtar kullanılır.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="139"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="140"/>
         <source>An invalid update server address was entered.</source>
         <translation>Geçersiz bir güncelleme sunucusu adresi girildi.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="147"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="148"/>
         <source>Enter the update server address.</source>
         <translation>Güncelleme sunucusu adresini girin.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="156"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="158"/>
         <source>An invalid public key was entered.</source>
         <translation>Geçersiz bir ortak anahtar girildi.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="170"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="172"/>
         <source>Failed to save the update server.</source>
         <translation>Güncelleme sunucusu kaydedilemedi.</translation>
     </message>
@@ -15691,12 +15926,12 @@ Veritabanı silinsin mi?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="89"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="90"/>
         <source>Switch to the original update server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="90"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="91"/>
         <source>The client will check for updates at https://aspia.org/updates using the public key of the original Aspia.
 
 Updates from our server will no longer be offered.
@@ -15721,6 +15956,88 @@ This is a one-way switch: to return to the mod, the server and key must be enter
         <location filename="../common/desktop/update_server_presets.cc" line="151"/>
         <source>Custom server...</source>
         <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>UpdateSettingsWidget</name>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="65"/>
+        <source>Check for updates on startup</source>
+        <translation type="unfinished">Başlangıçta güncellemeleri denetle</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="76"/>
+        <location filename="../host/android/update_settings_widget.cc" line="73"/>
+        <source>Update channel</source>
+        <translation type="unfinished">Güncelleme kanalı</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="77"/>
+        <location filename="../host/android/update_settings_widget.cc" line="74"/>
+        <source>Stable</source>
+        <translation type="unfinished">Kararlı</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="78"/>
+        <location filename="../host/android/update_settings_widget.cc" line="75"/>
+        <source>Beta</source>
+        <translation type="unfinished">Beta</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="79"/>
+        <location filename="../host/android/update_settings_widget.cc" line="76"/>
+        <source>Alpha</source>
+        <translation type="unfinished">Alfa</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="81"/>
+        <location filename="../host/android/update_settings_widget.cc" line="78"/>
+        <source>Update server</source>
+        <translation type="unfinished">Güncelleme sunucusu</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="83"/>
+        <location filename="../host/android/update_settings_widget.cc" line="80"/>
+        <source>Public key</source>
+        <translation type="unfinished">Ortak anahtar</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="86"/>
+        <location filename="../host/android/update_settings_widget.cc" line="83"/>
+        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
+        <translation type="unfinished">Güncelleme sunucusu belirtilmezse varsayılan sunucu kullanılır. Ortak anahtar belirtilmezse yerleşik anahtar kullanılır.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="91"/>
+        <location filename="../host/android/update_settings_widget.cc" line="88"/>
+        <source>Check for updates</source>
+        <translation type="unfinished">Güncellemeleri denetle</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="146"/>
+        <location filename="../client/android/update_settings_widget.cc" line="155"/>
+        <location filename="../client/android/update_settings_widget.cc" line="166"/>
+        <location filename="../host/android/update_settings_widget.cc" line="138"/>
+        <location filename="../host/android/update_settings_widget.cc" line="147"/>
+        <source>Error</source>
+        <translation type="unfinished">Hata</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="146"/>
+        <location filename="../host/android/update_settings_widget.cc" line="138"/>
+        <source>An invalid update server address was entered.</source>
+        <translation type="unfinished">Geçersiz bir güncelleme sunucusu adresi girildi.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="155"/>
+        <location filename="../host/android/update_settings_widget.cc" line="147"/>
+        <source>An invalid public key was entered.</source>
+        <translation type="unfinished">Geçersiz bir ortak anahtar girildi.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="166"/>
+        <source>Failed to save the update server.</source>
+        <translation type="unfinished">Güncelleme sunucusu kaydedilemedi.</translation>
     </message>
 </context>
 <context>

@@ -414,30 +414,30 @@
 <context>
     <name>AndroidMainWindow</name>
     <message>
-        <location filename="../client/android/main_window.cc" line="151"/>
-        <location filename="../client/android/main_window.cc" line="326"/>
-        <location filename="../client/android/main_window.cc" line="374"/>
+        <location filename="../client/android/main_window.cc" line="149"/>
+        <location filename="../client/android/main_window.cc" line="340"/>
+        <location filename="../client/android/main_window.cc" line="388"/>
         <source>Local</source>
         <translation>Локальні</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="152"/>
-        <location filename="../client/android/main_window.cc" line="330"/>
-        <location filename="../client/android/main_window.cc" line="394"/>
+        <location filename="../client/android/main_window.cc" line="150"/>
+        <location filename="../client/android/main_window.cc" line="344"/>
+        <location filename="../client/android/main_window.cc" line="408"/>
         <source>Remote</source>
         <translation>Віддалені</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="153"/>
-        <location filename="../client/android/main_window.cc" line="334"/>
-        <location filename="../client/android/main_window.cc" line="384"/>
+        <location filename="../client/android/main_window.cc" line="151"/>
+        <location filename="../client/android/main_window.cc" line="348"/>
+        <location filename="../client/android/main_window.cc" line="398"/>
         <source>Router</source>
         <translation>Маршрутизатор</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="154"/>
-        <location filename="../client/android/main_window.cc" line="338"/>
-        <location filename="../client/android/main_window.cc" line="404"/>
+        <location filename="../client/android/main_window.cc" line="152"/>
+        <location filename="../client/android/main_window.cc" line="352"/>
+        <location filename="../client/android/main_window.cc" line="418"/>
         <location filename="../host/android/main_window.cc" line="84"/>
         <location filename="../host/android/main_window.cc" line="100"/>
         <location filename="../host/android/main_window.cc" line="390"/>
@@ -445,50 +445,75 @@
         <translation>Налаштування</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="501"/>
+        <location filename="../client/android/main_window.cc" line="515"/>
         <source>Failed to retrieve host information from the local database.</source>
         <translation>Не вдалося отримати інформацію про хост із локальної бази даних.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="726"/>
+        <location filename="../client/android/main_window.cc" line="751"/>
+        <source>Router %1 presented a different key. If it was not reinstalled, someone may be intercepting the connection.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="754"/>
+        <source>Router key changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="754"/>
+        <source>Replace</source>
+        <translation type="unfinished">Замінити</translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="763"/>
+        <source>Error</source>
+        <translation type="unfinished">Помилка</translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="763"/>
+        <source>Failed to save the router.</source>
+        <translation type="unfinished">Не вдалося зберегти налаштування маршрутизатора.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/main_window.cc" line="769"/>
         <source>Update</source>
         <translation>Оновлення</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="727"/>
+        <location filename="../client/android/main_window.cc" line="770"/>
         <source>Version %1 is available.</source>
         <translation>Доступна версія %1.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="778"/>
+        <location filename="../client/android/main_window.cc" line="828"/>
         <source>The host is reached through a router, but no router is set. Add a router or enter the address of the host instead of its ID.</source>
         <translation>Підключення до хоста виконується через маршрутизатор, але маршрутизатор не задано. Додайте маршрутизатор або введіть адресу хоста замість його ID.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="781"/>
+        <location filename="../client/android/main_window.cc" line="831"/>
         <source>Failed to read the router.</source>
         <translation>Не вдалося прочитати маршрутизатор.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="790"/>
+        <location filename="../client/android/main_window.cc" line="840"/>
         <source>The router is turned off. Turn it on in the router settings to connect to this host.</source>
         <translation>Маршрутизатор відключено. Увімкніть його в налаштуваннях маршрутизатора, щоб підключитися до цього хоста.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="496"/>
+        <location filename="../client/android/main_window.cc" line="510"/>
         <source>The data of the host is damaged. Edit the host and enter it again.</source>
         <translation>Дані хоста пошкоджено. Відредагуйте хост і введіть їх знову.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="776"/>
+        <location filename="../client/android/main_window.cc" line="826"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Дані маршрутизатора пошкоджено. Відредагуйте маршрутизатор і введіть їх знову.</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="495"/>
-        <location filename="../client/android/main_window.cc" line="500"/>
-        <location filename="../client/android/main_window.cc" line="783"/>
-        <location filename="../client/android/main_window.cc" line="789"/>
+        <location filename="../client/android/main_window.cc" line="509"/>
+        <location filename="../client/android/main_window.cc" line="514"/>
+        <location filename="../client/android/main_window.cc" line="833"/>
+        <location filename="../client/android/main_window.cc" line="839"/>
         <location filename="../host/android/main_window.cc" line="83"/>
         <location filename="../host/android/main_window.cc" line="99"/>
         <location filename="../host/android/main_window.cc" line="388"/>
@@ -501,7 +526,7 @@
         <translation>Дозволи</translation>
     </message>
     <message>
-        <location filename="../client/android/main_window.cc" line="727"/>
+        <location filename="../client/android/main_window.cc" line="770"/>
         <source>Open</source>
         <translation>Відкрити</translation>
     </message>
@@ -859,113 +884,113 @@
         <translation>F5</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="140"/>
+        <location filename="../client/android/chat_window.cc" line="143"/>
         <source>User %1 has joined the chat</source>
         <translation>Користувач %1 приєднався до чату</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="143"/>
+        <location filename="../client/android/chat_window.cc" line="146"/>
         <source>User %1 has left the chat</source>
         <translation>Користувач %1 покинув чат</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="146"/>
+        <location filename="../client/android/chat_window.cc" line="149"/>
         <source>User %1 is logged in</source>
         <translation>Користувач %1 увійшов у систему</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="149"/>
+        <location filename="../client/android/chat_window.cc" line="152"/>
         <source>User %1 is not logged in</source>
         <translation>Користувач %1 не увійшов у систему</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="152"/>
+        <location filename="../client/android/chat_window.cc" line="155"/>
         <source>There are no connected users</source>
         <translation>Немає підключених користувачів</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="180"/>
-        <location filename="../client/android/chat_window.cc" line="364"/>
+        <location filename="../client/android/chat_window.cc" line="185"/>
+        <location filename="../client/android/chat_window.cc" line="404"/>
         <source>Chat</source>
         <translation>Чат</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="257"/>
+        <location filename="../client/android/chat_window.cc" line="276"/>
         <source>Connecting to host %1...</source>
         <translation>Підключення до хоста %1...</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="275"/>
+        <location filename="../client/android/chat_window.cc" line="306"/>
         <source>The connection to the host has been lost.</source>
         <translation>З&apos;єднання з хостом втрачено.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="505"/>
+        <location filename="../client/android/chat_window.cc" line="542"/>
         <source>The specified router is unavailable.</source>
         <translation>Вказаний маршрутизатор недоступний.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="544"/>
+        <location filename="../client/android/chat_window.cc" line="581"/>
         <source>Error requesting connection via router.</source>
         <translation>Помилка при запиті з&apos;єднання через маршрутизатор.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="287"/>
+        <location filename="../client/android/chat_window.cc" line="319"/>
         <source>The host version is newer than the client. Please update the application.</source>
         <translation>Версія хоста новіша за клієнта. Оновіть застосунок.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="315"/>
+        <location filename="../client/android/chat_window.cc" line="347"/>
         <source>%1 is typing...</source>
         <translation>%1 друкує...</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="481"/>
+        <location filename="../client/android/chat_window.cc" line="518"/>
         <source>Connecting...</source>
         <translation>Підключення...</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="504"/>
+        <location filename="../client/android/chat_window.cc" line="541"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Дані маршрутизатора пошкоджено. Відредагуйте маршрутизатор і введіть їх знову.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="511"/>
+        <location filename="../client/android/chat_window.cc" line="548"/>
         <source>Connecting to router...</source>
         <translation>Підключення до маршрутизатора...</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="532"/>
+        <location filename="../client/android/chat_window.cc" line="569"/>
         <source>Requesting connection to the host...</source>
         <translation>Запит на підключення до хоста...</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="357"/>
+        <location filename="../client/android/chat_window.cc" line="397"/>
         <source>Save Chat</source>
         <translation>Зберегти чат</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="357"/>
+        <location filename="../client/android/chat_window.cc" line="397"/>
         <source>Text files (*.txt)</source>
         <translation>Текстові файли (*.txt)</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="364"/>
+        <location filename="../client/android/chat_window.cc" line="404"/>
         <source>Could not open the file for writing.</source>
         <translation>Не вдалося відкрити файл для запису.</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="387"/>
+        <location filename="../client/android/chat_window.cc" line="427"/>
         <source>Clear Chat</source>
         <translation>Очистити чат</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="387"/>
+        <location filename="../client/android/chat_window.cc" line="427"/>
         <source>Clear the chat history?</source>
         <translation>Очистити історію чату?</translation>
     </message>
     <message>
-        <location filename="../client/android/chat_window.cc" line="387"/>
+        <location filename="../client/android/chat_window.cc" line="427"/>
         <source>Clear</source>
         <translation>Очистити</translation>
     </message>
@@ -1060,85 +1085,85 @@
         <translation>Не вдалося створити резервну копію.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="380"/>
+        <location filename="../client/main.cc" line="382"/>
         <source>Unable to move the address book into the new format. The old address book is not changed, and the next start tries again. The details are in the log.</source>
         <translation>Не вдалося перенести адресну книгу в новий формат. Стару адресну книгу не змінено, під час наступного запуску спробу буде повторено. Подробиці в журналі.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="387"/>
-        <location filename="../client/main.cc" line="437"/>
+        <location filename="../client/main.cc" line="389"/>
+        <location filename="../client/main.cc" line="439"/>
         <source>Aspia Client</source>
         <translation>Клієнт Aspia</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="406"/>
+        <location filename="../client/main.cc" line="408"/>
         <source>Show the database selection dialog.</source>
         <translation>Показати діалог вибору бази даних.</translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="409"/>
+        <location filename="../client/main.cc" line="411"/>
         <source>Connect to the host of the address book with this record ID or host ID, or connect directly to a host by its IP address (optionally with a port), which needs --username and --password. Display names and DNS host names are not accepted.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="413"/>
+        <location filename="../client/main.cc" line="415"/>
         <source>id</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="415"/>
+        <location filename="../client/main.cc" line="417"/>
         <source>Kind of the session to open: desktop, file, info, chat or terminal.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="417"/>
+        <location filename="../client/main.cc" line="419"/>
         <source>type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="420"/>
+        <location filename="../client/main.cc" line="422"/>
         <source>Log in with this user name. Requires --password.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="421"/>
-        <location filename="../client/main.cc" line="428"/>
+        <location filename="../client/main.cc" line="423"/>
+        <location filename="../client/main.cc" line="430"/>
         <source>name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="423"/>
+        <location filename="../client/main.cc" line="425"/>
         <source>Log in with this password. Requires --username.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="424"/>
-        <location filename="../client/main.cc" line="432"/>
+        <location filename="../client/main.cc" line="426"/>
+        <location filename="../client/main.cc" line="434"/>
         <source>password</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="426"/>
+        <location filename="../client/main.cc" line="428"/>
         <source>Open the database with this name or ID instead of the selection dialog.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="430"/>
+        <location filename="../client/main.cc" line="432"/>
         <source>Unlock the database with this master password instead of asking for it.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="434"/>
+        <location filename="../client/main.cc" line="436"/>
         <source>Print the ID and the name of every database and exit.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="515"/>
+        <location filename="../client/main.cc" line="517"/>
         <source>--master-password cannot be used with --select-database: the database is not chosen yet.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/main.cc" line="591"/>
+        <location filename="../client/main.cc" line="593"/>
         <source>Unable to open the database &quot;%1&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1244,69 +1269,83 @@
 <context>
     <name>ClientWindow</name>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="418"/>
+        <location filename="../client/desktop/client_window.cc" line="412"/>
         <source>Session started.</source>
         <translation>Сесію розпочато.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="786"/>
+        <location filename="../client/desktop/client_window.cc" line="823"/>
         <source>The specified router is unavailable.</source>
         <translation>Вказаний маршрутизатор недоступний.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="788"/>
+        <location filename="../client/desktop/client_window.cc" line="825"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Дані маршрутизатора пошкоджено. Відредагуйте маршрутизатор і введіть їх знову.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="790"/>
+        <location filename="../client/desktop/client_window.cc" line="827"/>
         <source>The specified router is offline.</source>
         <translation>Вказаний маршрутизатор не в мережі.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="430"/>
+        <location filename="../client/desktop/client_window.cc" line="424"/>
         <source>Connecting to host %1...</source>
         <translation>Підключення до хоста %1...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="434"/>
+        <location filename="../client/desktop/client_window.cc" line="428"/>
         <source>Connecting to host %1:%2...</source>
         <translation>Підключення до хоста %1:%2...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="470"/>
+        <location filename="../client/desktop/client_window.cc" line="469"/>
         <source>Host is unavailable yet. Waiting to reconnect...</source>
         <translation>Хост недоступний. Очікування повторного підключення...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="114"/>
-        <location filename="../client/desktop/client_window.cc" line="239"/>
+        <location filename="../client/desktop/client_window.cc" line="108"/>
+        <location filename="../client/desktop/client_window.cc" line="233"/>
         <source>Timeout waiting for reconnection to host.</source>
         <translation>Перевищено час очікування при спробі повторного підключення до хоста.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="220"/>
-        <location filename="../client/desktop/client_window.cc" line="252"/>
+        <location filename="../client/desktop/client_window.cc" line="214"/>
+        <location filename="../client/desktop/client_window.cc" line="246"/>
         <source>Connecting to host...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="479"/>
+        <location filename="../client/desktop/client_window.cc" line="478"/>
         <source>The Host version is newer than the Client version (%1 &gt; %2). Please update the application.</source>
         <translation>Версія хоста новіша за версію клієнта (%1 &gt; %2). Будь ласка, оновіть застосунок.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="800"/>
+        <location filename="../client/desktop/client_window.cc" line="759"/>
+        <source>The key of host %1 does not match the key saved at the first connection.
+
+This happens when the host is reinstalled or its keys are recreated. Otherwise someone may be impersonating the host to intercept the connection and your password.
+
+Replace the saved key and connect?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/client_window.cc" line="774"/>
+        <source>Failed to replace the key of the host.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/client_window.cc" line="837"/>
         <source>Requesting connection to the host...</source>
         <translation>Запит на підключення до хоста...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="808"/>
+        <location filename="../client/desktop/client_window.cc" line="845"/>
         <source>Connection offer received.</source>
         <translation>Отримано пропозицію підключення.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/client_window.cc" line="824"/>
+        <location filename="../client/desktop/client_window.cc" line="861"/>
         <source>Error requesting connection via router.</source>
         <translation>Помилка при запиті з&apos;єднання через маршрутизатор.</translation>
     </message>
@@ -1315,8 +1354,8 @@
     <name>ConfigDialog</name>
     <message>
         <location filename="../host/ui/config_dialog.ui" line="14"/>
-        <location filename="../host/ui/config_dialog.ui" line="210"/>
-        <location filename="../host/ui/config_dialog.cc" line="142"/>
+        <location filename="../host/ui/config_dialog.ui" line="203"/>
+        <location filename="../host/ui/config_dialog.cc" line="143"/>
         <source>Settings</source>
         <translation>Налаштування</translation>
     </message>
@@ -1326,319 +1365,319 @@
         <translation>Основні</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="420"/>
+        <location filename="../host/ui/config_dialog.ui" line="413"/>
         <source>Change password</source>
         <translation>Змінити пароль</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="144"/>
+        <location filename="../host/ui/config_dialog.cc" line="145"/>
         <source>Installer</source>
         <translation>Інсталятор</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="146"/>
+        <location filename="../host/ui/config_dialog.cc" line="147"/>
         <source>Quick Support</source>
         <translation>Швидка підтримка</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="153"/>
+        <location filename="../host/ui/config_dialog.cc" line="154"/>
         <source>Once a day</source>
         <translation>Раз на день</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="154"/>
+        <location filename="../host/ui/config_dialog.cc" line="155"/>
         <source>Once a week</source>
         <translation>Раз на тиждень</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="155"/>
+        <location filename="../host/ui/config_dialog.cc" line="156"/>
         <source>Once a month</source>
         <translation>Раз на місяць</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="157"/>
+        <location filename="../host/ui/config_dialog.cc" line="158"/>
         <source>Stable</source>
         <translation>Стабільний</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="158"/>
+        <location filename="../host/ui/config_dialog.cc" line="159"/>
         <source>Beta</source>
         <translation>Бета</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="159"/>
+        <location filename="../host/ui/config_dialog.cc" line="160"/>
         <source>Alpha</source>
         <translation>Альфа</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="244"/>
+        <location filename="../host/ui/config_dialog.cc" line="251"/>
         <source>Default</source>
         <translation>За замовчуванням</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="278"/>
+        <location filename="../host/ui/config_dialog.cc" line="285"/>
         <source>No proxy</source>
         <translation>Без проксі-сервера</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="315"/>
+        <location filename="../host/ui/config_dialog.cc" line="322"/>
         <source>On reboot</source>
         <translation>При перезавантаженні</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="316"/>
+        <location filename="../host/ui/config_dialog.cc" line="323"/>
         <source>Every 5 minutes</source>
         <translation>Кожні 5 хвилин</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="317"/>
+        <location filename="../host/ui/config_dialog.cc" line="324"/>
         <source>Every 30 minutes</source>
         <translation>Кожні 30 хвилин</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="318"/>
+        <location filename="../host/ui/config_dialog.cc" line="325"/>
         <source>Every 1 hour</source>
         <translation>Кожну годину</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="319"/>
+        <location filename="../host/ui/config_dialog.cc" line="326"/>
         <source>Every 6 hours</source>
         <translation>Кожні 6 годин</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="320"/>
+        <location filename="../host/ui/config_dialog.cc" line="327"/>
         <source>Every 12 hours</source>
         <translation>Кожні 12 годин</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="328"/>
+        <location filename="../host/ui/config_dialog.cc" line="335"/>
         <source>Letters and digits</source>
         <translation>Літери і цифри</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="331"/>
+        <location filename="../host/ui/config_dialog.cc" line="338"/>
         <source>Letters</source>
         <translation>Літери</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="333"/>
+        <location filename="../host/ui/config_dialog.cc" line="340"/>
         <source>Digits</source>
         <translation>Цифри</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="350"/>
+        <location filename="../host/ui/config_dialog.cc" line="357"/>
         <source>Never</source>
         <translation>Ніколи</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="351"/>
+        <location filename="../host/ui/config_dialog.cc" line="358"/>
         <source>15 seconds</source>
         <translation>15 секунд</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="352"/>
+        <location filename="../host/ui/config_dialog.cc" line="359"/>
         <source>30 seconds</source>
         <translation>30 секунд</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="353"/>
+        <location filename="../host/ui/config_dialog.cc" line="360"/>
         <source>45 seconds</source>
         <translation>45 секунд</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="354"/>
+        <location filename="../host/ui/config_dialog.cc" line="361"/>
         <source>60 seconds</source>
         <translation>60 секунд</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="362"/>
+        <location filename="../host/ui/config_dialog.cc" line="369"/>
         <source>Accept connection</source>
         <translation>Приймати підключення</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="363"/>
+        <location filename="../host/ui/config_dialog.cc" line="370"/>
         <source>Reject connection</source>
         <translation>Відхиляти підключення</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="563"/>
+        <location filename="../host/ui/config_dialog.cc" line="570"/>
         <source>Are you sure you want to delete user &quot;%1&quot;?</source>
         <translation>Ви дійсно хочете видалити користувача &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="591"/>
-        <location filename="../host/ui/config_dialog.cc" line="625"/>
+        <location filename="../host/ui/config_dialog.cc" line="598"/>
+        <location filename="../host/ui/config_dialog.cc" line="632"/>
         <source>An error occurred while processing the password.</source>
         <translation>Сталася помилка при обробці пароля.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="608"/>
+        <location filename="../host/ui/config_dialog.cc" line="615"/>
         <source>Settings storage is unavailable.</source>
         <translation>Сховище налаштувань недоступне.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="229"/>
-        <location filename="../host/ui/config_dialog.cc" line="639"/>
+        <location filename="../host/ui/config_dialog.ui" line="222"/>
+        <location filename="../host/ui/config_dialog.cc" line="646"/>
         <source>Import</source>
         <translation>Імпорт</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="639"/>
-        <location filename="../host/ui/config_dialog.cc" line="656"/>
+        <location filename="../host/ui/config_dialog.cc" line="646"/>
+        <location filename="../host/ui/config_dialog.cc" line="663"/>
         <source>JSON-files (*.json)</source>
         <translation>JSON-файли (*.json)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="236"/>
-        <location filename="../host/ui/config_dialog.cc" line="656"/>
-        <location filename="../host/ui/config_dialog.cc" line="704"/>
-        <location filename="../host/ui/config_dialog.cc" line="760"/>
+        <location filename="../host/ui/config_dialog.ui" line="229"/>
+        <location filename="../host/ui/config_dialog.cc" line="663"/>
+        <location filename="../host/ui/config_dialog.cc" line="711"/>
+        <location filename="../host/ui/config_dialog.cc" line="767"/>
         <source>Export</source>
         <translation>Експорт</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="704"/>
+        <location filename="../host/ui/config_dialog.cc" line="711"/>
         <source>MSI-files (*.msi)</source>
         <translation>MSI-файли (*.msi)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="714"/>
+        <location filename="../host/ui/config_dialog.cc" line="721"/>
         <source>The installer was successfully exported.</source>
         <translation>Інсталятор експортовано успішно.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="718"/>
+        <location filename="../host/ui/config_dialog.cc" line="725"/>
         <source>The installed host package was not found.</source>
         <translation>Встановлений пакет хоста не знайдено.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="722"/>
+        <location filename="../host/ui/config_dialog.cc" line="729"/>
         <source>The installed version of the host does not support exporting the installer.</source>
         <translation>Встановлена версія хоста не підтримує експорт інсталятора.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="726"/>
+        <location filename="../host/ui/config_dialog.cc" line="733"/>
         <source>Unable to export the installer.</source>
         <translation>Не вдалося експортувати інсталятор.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="760"/>
+        <location filename="../host/ui/config_dialog.cc" line="767"/>
         <source>Executable files (*.exe)</source>
         <translation>Виконувані файли (*.exe)</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="770"/>
+        <location filename="../host/ui/config_dialog.cc" line="777"/>
         <source>The portable version was successfully exported.</source>
         <translation>Портативну версію експортовано успішно.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="774"/>
+        <location filename="../host/ui/config_dialog.cc" line="781"/>
         <source>The portable version works only through a router. Set up the connection to the router and save the settings.</source>
         <translation>Портативна версія працює тільки через маршрутизатор. Налаштуйте підключення до маршрутизатора та збережіть налаштування.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="778"/>
+        <location filename="../host/ui/config_dialog.cc" line="785"/>
         <source>Unable to export the portable version.</source>
         <translation>Не вдалося експортувати портативну версію.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="799"/>
+        <location filename="../host/ui/config_dialog.cc" line="806"/>
         <source>The configuration can not be written. Make sure that you have sufficient rights to write.</source>
         <translation>Конфігурація не може бути записана. Переконайтеся, що у вас достатньо прав для запису.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="815"/>
+        <location filename="../host/ui/config_dialog.cc" line="822"/>
         <source>An invalid update server address was entered.</source>
         <translation>Введено недопустиму адресу сервера оновлень.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="823"/>
+        <location filename="../host/ui/config_dialog.cc" line="830"/>
         <source>Enter the update server address.</source>
         <translation>Введіть адресу сервера оновлень.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="833"/>
+        <location filename="../host/ui/config_dialog.cc" line="842"/>
         <source>An invalid public key was entered.</source>
         <translation>Введено некоректний публічний ключ.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="852"/>
+        <location filename="../host/ui/config_dialog.cc" line="861"/>
         <source>Incorrect proxy address entered.</source>
         <translation>Введено некоректну адресу проксі-сервера.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="864"/>
+        <location filename="../host/ui/config_dialog.cc" line="873"/>
         <source>Incorrect router address entered.</source>
         <translation>Введено некоректну адресу маршрутизатора.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="874"/>
+        <location filename="../host/ui/config_dialog.cc" line="883"/>
         <source>Incorrect router public key entered.</source>
         <translation>Введено некоректний публічний ключ маршрутизатора.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="1048"/>
+        <location filename="../host/ui/config_dialog.cc" line="1058"/>
         <source>Install</source>
         <translation>Встановити</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="1053"/>
+        <location filename="../host/ui/config_dialog.cc" line="1063"/>
         <source>Remove</source>
         <translation>Видалити</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="395"/>
+        <location filename="../host/ui/config_dialog.ui" line="388"/>
         <source>Security</source>
         <translation>Безпека</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="401"/>
+        <location filename="../host/ui/config_dialog.ui" line="394"/>
         <source>Password Protection of Settings</source>
         <translation>Захист налаштувань за допомогою пароля</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="437"/>
+        <location filename="../host/ui/config_dialog.ui" line="430"/>
         <source>One-time Password</source>
         <translation>Одноразовий пароль</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="443"/>
+        <location filename="../host/ui/config_dialog.ui" line="436"/>
         <source>Enable one-time password</source>
         <translation>Увімкнути одноразовий пароль</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="452"/>
+        <location filename="../host/ui/config_dialog.ui" line="445"/>
         <source>Change password:</source>
         <translation>Змінювати пароль:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="480"/>
+        <location filename="../host/ui/config_dialog.ui" line="473"/>
         <source>Characters count:</source>
         <translation>Кількість символів:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="466"/>
+        <location filename="../host/ui/config_dialog.ui" line="459"/>
         <source>Characters:</source>
         <translation>Символи:</translation>
     </message>
     <message>
         <location filename="../host/ui/config_dialog.ui" line="30"/>
-        <location filename="../host/ui/config_dialog.ui" line="266"/>
+        <location filename="../host/ui/config_dialog.ui" line="259"/>
         <source>Common</source>
         <translation>Загальне</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="272"/>
+        <location filename="../host/ui/config_dialog.ui" line="265"/>
         <source>Incoming port:</source>
         <translation>Вхідний порт:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="550"/>
+        <location filename="../host/ui/config_dialog.ui" line="543"/>
         <source>Other</source>
         <translation>Інше</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="556"/>
+        <location filename="../host/ui/config_dialog.ui" line="549"/>
         <source>Disable Aspia shutdown</source>
         <translation>Не закривати Aspia</translation>
     </message>
@@ -1673,174 +1712,174 @@
         <translation>Сервер оновлень:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="147"/>
+        <location filename="../host/ui/config_dialog.ui" line="145"/>
         <source>Public key:</source>
         <translation>Публічний ключ:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="166"/>
+        <location filename="../host/ui/config_dialog.ui" line="159"/>
         <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
         <translation>Якщо сервер оновлень не вказано, використовується сервер за замовчуванням. Якщо публічний ключ не вказано, використовується вбудований ключ.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="260"/>
+        <location filename="../host/ui/config_dialog.ui" line="253"/>
         <source>Network</source>
         <translation>Мережа</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="308"/>
+        <location filename="../host/ui/config_dialog.ui" line="301"/>
         <source>Proxy</source>
         <translation>Проксі-сервер</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="314"/>
+        <location filename="../host/ui/config_dialog.ui" line="307"/>
         <source>Type:</source>
         <translation>Тип:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="338"/>
+        <location filename="../host/ui/config_dialog.ui" line="331"/>
         <source>Port:</source>
         <translation>Порт:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="358"/>
+        <location filename="../host/ui/config_dialog.ui" line="351"/>
         <source>User Name:</source>
         <translation>Ім&apos;я користувача:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="368"/>
+        <location filename="../host/ui/config_dialog.ui" line="361"/>
         <source>Password:</source>
         <translation>Пароль:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="502"/>
+        <location filename="../host/ui/config_dialog.ui" line="495"/>
         <source>Connection Confirmation</source>
         <translation>Підтвердження підключення</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="508"/>
+        <location filename="../host/ui/config_dialog.ui" line="501"/>
         <source>Require confirmation when connected to a computer</source>
         <translation>Вимагати підтвердження при підключенні до комп&apos;ютера</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="517"/>
+        <location filename="../host/ui/config_dialog.ui" line="510"/>
         <source>Automatic confirmation of connection via:</source>
         <translation>Автоматичне підтвердження підключення через:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="531"/>
+        <location filename="../host/ui/config_dialog.ui" line="524"/>
         <source>If there is no active user:</source>
         <translation>Якщо немає активного користувача:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="580"/>
+        <location filename="../host/ui/config_dialog.ui" line="573"/>
         <source>Router</source>
         <translation>Маршрутизатор</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="586"/>
+        <location filename="../host/ui/config_dialog.ui" line="579"/>
         <source>Enable the use of a router</source>
         <translation>Використовувати маршрутизатор</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="328"/>
-        <location filename="../host/ui/config_dialog.ui" line="598"/>
+        <location filename="../host/ui/config_dialog.ui" line="321"/>
+        <location filename="../host/ui/config_dialog.ui" line="591"/>
         <source>Address:</source>
         <translation>Адреса:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="617"/>
+        <location filename="../host/ui/config_dialog.ui" line="610"/>
         <source>Public Key:</source>
         <translation>Публічний ключ:</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="631"/>
+        <location filename="../host/ui/config_dialog.ui" line="624"/>
         <source>A router is required to connect to a computer if there is no direct connection (bypass NAT). Aspia does not provide a public router, but you can install your own. You can download the router on the &lt;a href=&quot;https://aspia.org&quot;&gt;official website&lt;/a&gt;.</source>
         <translation>Потрібен маршрутизатор для підключення до комп&apos;ютера при відсутності прямого підключення (обхід NAT). Aspia не надає публічних маршрутизаторів, але ви можете налаштувати власний. Завантажити маршрутизатор можна на &lt;a href=&quot;https://aspia.org&quot;&gt;офіційному веб-сайті&lt;/a&gt;.</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="648"/>
-        <location filename="../host/ui/config_dialog.ui" line="759"/>
+        <location filename="../host/ui/config_dialog.ui" line="641"/>
+        <location filename="../host/ui/config_dialog.ui" line="752"/>
         <source>Users</source>
         <translation>Користувачі</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="662"/>
+        <location filename="../host/ui/config_dialog.ui" line="655"/>
         <source>Add new user</source>
         <translation>Додати нового користувача</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="688"/>
+        <location filename="../host/ui/config_dialog.ui" line="681"/>
         <source>Edit user</source>
         <translation>Редагувати користувача</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="714"/>
+        <location filename="../host/ui/config_dialog.ui" line="707"/>
         <source>Delete user</source>
         <translation>Видалити користувача</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="198"/>
+        <location filename="../host/ui/config_dialog.ui" line="191"/>
         <source>Check for updates</source>
         <translation>Перевірити наявність оновлень</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="782"/>
+        <location filename="../host/ui/config_dialog.ui" line="775"/>
         <source>Add</source>
         <translation>Додати</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="791"/>
+        <location filename="../host/ui/config_dialog.ui" line="784"/>
         <source>Modify</source>
         <translation>Змінити</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="800"/>
+        <location filename="../host/ui/config_dialog.ui" line="793"/>
         <source>Delete</source>
         <translation>Видалити</translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="685"/>
+        <location filename="../host/ui/config_dialog.cc" line="692"/>
         <source>Export Installer</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="686"/>
+        <location filename="../host/ui/config_dialog.cc" line="693"/>
         <source>The exported installer carries the settings of this host: the connection to the router and the users. By default they are imported on the first installation only, and the data of a host that is already installed is left alone.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="692"/>
+        <location filename="../host/ui/config_dialog.cc" line="699"/>
         <source>Overwrite the old data on install</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="742"/>
+        <location filename="../host/ui/config_dialog.cc" line="749"/>
         <source>Export Quick Support</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="743"/>
+        <location filename="../host/ui/config_dialog.cc" line="750"/>
         <source>The exported package connects to the same router as this host and accepts the one-time password. The users of this host can be exported with it: they will be able to connect to the exported host with their own login and password.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="748"/>
+        <location filename="../host/ui/config_dialog.cc" line="755"/>
         <source>Export the users of this host</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.ui" line="191"/>
+        <location filename="../host/ui/config_dialog.ui" line="184"/>
         <source>Original Aspia server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="177"/>
+        <location filename="../host/ui/config_dialog.cc" line="185"/>
         <source>Switch to the original update server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../host/ui/config_dialog.cc" line="178"/>
+        <location filename="../host/ui/config_dialog.cc" line="186"/>
         <source>The host will check for updates at https://aspia.org/updates using the public key of the original Aspia.
 
 Updates from our server will no longer be offered.
@@ -2813,7 +2852,7 @@ Credentials replaced: %2</source>
     </message>
     <message>
         <location filename="../client/desktop/desktop/desktop_toolbar.ui" line="245"/>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1166"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1169"/>
         <source>Scale</source>
         <translation>Масштаб</translation>
     </message>
@@ -2903,7 +2942,7 @@ Credentials replaced: %2</source>
     <message>
         <location filename="../client/desktop/desktop/desktop_toolbar.ui" line="447"/>
         <location filename="../client/desktop/desktop/desktop_toolbar.ui" line="450"/>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="734"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="729"/>
         <source>Start recording</source>
         <translation>Почати запис</translation>
     </message>
@@ -2935,22 +2974,22 @@ Credentials replaced: %2</source>
         <translation>Перемикання сесії</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="505"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="500"/>
         <source>Resolution selection</source>
         <translation>Вибір роздільної здатності</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1466"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1461"/>
         <source>Session %1</source>
         <translation>Сесія %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1466"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1461"/>
         <source>Session %1 (%2)</source>
         <translation>Сесія %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="729"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="724"/>
         <source>Stop recording</source>
         <translation>Зупинити запис</translation>
     </message>
@@ -2961,124 +3000,124 @@ Credentials replaced: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="618"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="613"/>
         <source>Scripts</source>
         <translation>Скрипти</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="681"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="676"/>
         <source>Are you sure you want to run &quot;%1&quot; on the remote computer?</source>
         <translation>Ви дійсно хочете запустити скрипт &quot;%1&quot; на віддаленому комп&apos;ютері?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="974"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="977"/>
         <source>Are you sure you want to shutdown the remote computer?</source>
         <translation>Ви дійсно хочете вимкнути віддалений комп&apos;ютер?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="989"/>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1022"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="992"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1025"/>
         <source>Confirmation</source>
         <translation>Підтвердження</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="990"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="993"/>
         <source>Are you sure you want to reboot the remote computer?</source>
         <translation>Ви дійсно хочете перезавантажити віддалений комп&apos;ютер?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="998"/>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1031"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1001"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1034"/>
         <source>Wait for host</source>
         <translation>Очікування хоста</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1023"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1026"/>
         <source>Are you sure you want to reboot the remote computer in Safe Mode?</source>
         <translation>Ви дійсно хочете перезавантажити віддалений комп&apos;ютер у безпечному режимі?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1055"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1058"/>
         <source>Are you sure you want to end the user session on the remote computer?</source>
         <translation>Ви дійсно хочете завершити сеанс користувача на віддаленому комп&apos;ютері?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1070"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1073"/>
         <source>Are you sure you want to lock the user session on the remote computer?</source>
         <translation>Ви дійсно хочете заблокувати сеанс користувача на віддаленому комп&apos;ютері?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1179"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1182"/>
         <source>Session settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1181"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1184"/>
         <source>Clipboard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1183"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1186"/>
         <source>Audio</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1185"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1188"/>
         <source>Cursor shape</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1187"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1190"/>
         <source>Cursor position</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1189"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1192"/>
         <source>Effects</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1191"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1194"/>
         <source>Wallpaper</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1193"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1196"/>
         <source>Block input</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1196"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1199"/>
         <source>Lock at disconnect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1199"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1202"/>
         <source>Enable keyboard shortcuts</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1202"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1205"/>
         <source>Quality</source>
         <translation type="unfinished">Якість</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1205"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1208"/>
         <source>Auto</source>
         <translation type="unfinished">Автоматично</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1207"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1210"/>
         <source>Low</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1209"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1212"/>
         <source>Medium</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1211"/>
+        <location filename="../client/desktop/desktop/desktop_toolbar.cc" line="1214"/>
         <source>High</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3119,203 +3158,208 @@ Credentials replaced: %2</source>
 <context>
     <name>DesktopWindow</name>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1298"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1329"/>
         <source>Save File</source>
         <translation>Зберегти файл</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1299"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1330"/>
         <source>PNG Image (*.png);;BMP Image (*.bmp)</source>
         <translation>PNG зображення (*.png);;BMP зображення (*.bmp)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1330"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1361"/>
         <source>Could not save image</source>
         <translation>Не вдалося зберегти зображення</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1619"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1673"/>
         <source>Invalid user name or password.</source>
         <translation>Неправильне ім&apos;я користувача або пароль.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1622"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1676"/>
         <source>The password has expired.</source>
         <translation>Термін дії пароля закінчився.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1625"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1679"/>
         <source>The account is locked out.</source>
         <translation>Обліковий запис заблоковано.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1628"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1682"/>
         <source>The account is disabled.</source>
         <translation>Обліковий запис відключено.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1679"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1733"/>
         <source>Unable to run the script on the remote computer.</source>
         <translation>Не вдалося запустити скрипт на віддаленому комп&apos;ютері.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1682"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1736"/>
         <source>Another script is running on the remote computer. Wait for it to finish and try again.</source>
         <translation>На віддаленому комп&apos;ютері вже виконується інший скрипт. Дочекайтеся його завершення і повторіть спробу.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/desktop/desktop_window.cc" line="1708"/>
+        <location filename="../client/desktop/desktop/desktop_window.cc" line="1762"/>
         <source>Script</source>
         <translation>Скрипт</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="522"/>
+        <location filename="../client/android/desktop_window.cc" line="558"/>
         <source>Connecting...</source>
         <translation>Підключення...</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="546"/>
+        <location filename="../client/android/desktop_window.cc" line="582"/>
         <source>The specified router is unavailable.</source>
         <translation>Вказаний маршрутизатор недоступний.</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="573"/>
+        <location filename="../client/android/desktop_window.cc" line="609"/>
         <source>Requesting connection to the host...</source>
         <translation>Запит на підключення до хоста...</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="83"/>
+        <location filename="../client/android/desktop_window.cc" line="88"/>
         <source>Session %1</source>
         <translation>Сесія %1</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="84"/>
+        <location filename="../client/android/desktop_window.cc" line="89"/>
         <source>Session %1 (%2)</source>
         <translation>Сесія %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="545"/>
+        <location filename="../client/android/desktop_window.cc" line="581"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Дані маршрутизатора пошкоджено. Відредагуйте маршрутизатор і введіть їх знову.</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="552"/>
+        <location filename="../client/android/desktop_window.cc" line="588"/>
         <source>Connecting to router...</source>
         <translation>Підключення до маршрутизатора...</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="782"/>
+        <location filename="../client/android/desktop_window.cc" line="818"/>
         <source>Connecting to host %1...</source>
         <translation>Підключення до хоста %1...</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="788"/>
+        <location filename="../client/android/desktop_window.cc" line="824"/>
         <source>Connection established.</source>
         <translation>З&apos;єднання встановлено.</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="801"/>
+        <location filename="../client/android/desktop_window.cc" line="847"/>
         <source>The connection to the host has been lost.</source>
         <translation>З&apos;єднання з хостом втрачено.</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="814"/>
+        <location filename="../client/android/desktop_window.cc" line="861"/>
         <source>The host version is newer than the client. Please update the application.</source>
         <translation>Версія хоста новіша за клієнта. Оновіть застосунок.</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="167"/>
+        <location filename="../client/android/desktop_window.cc" line="182"/>
         <source>Monitor %1</source>
         <translation>Монітор %1</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="175"/>
+        <location filename="../client/android/desktop_window.cc" line="113"/>
+        <source>Reconnect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/desktop_window.cc" line="190"/>
         <source>Power</source>
         <translation>Живлення</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="179"/>
+        <location filename="../client/android/desktop_window.cc" line="194"/>
         <source>Keyboard</source>
         <translation>Клавіатура</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="185"/>
+        <location filename="../client/android/desktop_window.cc" line="200"/>
         <source>Ctrl+Alt+Del</source>
         <translation>Ctrl+Alt+Del</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="192"/>
+        <location filename="../client/android/desktop_window.cc" line="207"/>
         <source>Users</source>
         <translation>Користувачі</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="197"/>
+        <location filename="../client/android/desktop_window.cc" line="212"/>
         <source>Disconnect</source>
         <translation>Відключити</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="669"/>
-        <location filename="../client/android/desktop_window.cc" line="726"/>
+        <location filename="../client/android/desktop_window.cc" line="697"/>
+        <location filename="../client/android/desktop_window.cc" line="754"/>
         <source>Back</source>
         <translation>Назад</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="670"/>
+        <location filename="../client/android/desktop_window.cc" line="698"/>
         <source>Shutdown</source>
         <translation>Вимкнення</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="671"/>
+        <location filename="../client/android/desktop_window.cc" line="699"/>
         <source>Reboot</source>
         <translation>Перезавантаження</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="676"/>
+        <location filename="../client/android/desktop_window.cc" line="704"/>
         <source>Safe Mode</source>
         <translation>Безпечний режим</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="677"/>
+        <location filename="../client/android/desktop_window.cc" line="705"/>
         <source>Logoff</source>
         <translation>Завершити сеанс</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="678"/>
+        <location filename="../client/android/desktop_window.cc" line="706"/>
         <source>Lock</source>
         <translation>Блокування</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="694"/>
+        <location filename="../client/android/desktop_window.cc" line="722"/>
         <source>Are you sure you want to shutdown the remote computer?</source>
         <translation>Ви дійсно хочете вимкнути віддалений комп&apos;ютер?</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="698"/>
+        <location filename="../client/android/desktop_window.cc" line="726"/>
         <source>Are you sure you want to reboot the remote computer?</source>
         <translation>Ви дійсно хочете перезавантажити віддалений комп&apos;ютер?</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="702"/>
+        <location filename="../client/android/desktop_window.cc" line="730"/>
         <source>Are you sure you want to reboot the remote computer in Safe Mode?</source>
         <translation>Ви дійсно хочете перезавантажити віддалений комп&apos;ютер у безпечному режимі?</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="706"/>
+        <location filename="../client/android/desktop_window.cc" line="734"/>
         <source>Are you sure you want to end the user session on the remote computer?</source>
         <translation>Ви дійсно хочете завершити сеанс користувача на віддаленому комп&apos;ютері?</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="710"/>
+        <location filename="../client/android/desktop_window.cc" line="738"/>
         <source>Are you sure you want to lock the user session on the remote computer?</source>
         <translation>Ви дійсно хочете заблокувати сеанс користувача на віддаленому комп&apos;ютері?</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="765"/>
+        <location filename="../client/android/desktop_window.cc" line="793"/>
         <source>Confirmation</source>
         <translation>Підтвердження</translation>
     </message>
     <message>
-        <location filename="../client/android/desktop_window.cc" line="765"/>
+        <location filename="../client/android/desktop_window.cc" line="793"/>
         <source>Yes</source>
         <translation>Так</translation>
     </message>
@@ -3580,59 +3624,59 @@ Credentials replaced: %2</source>
         <translation>Надіслати</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="245"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="255"/>
         <source>Failed to get list of drives: %1</source>
         <translation>Не вдалося отримати список дисків: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="262"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="275"/>
         <source>Failed to get list of files: %1</source>
         <translation>Не вдалося отримати список файлів: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="287"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="303"/>
         <source>Failed to create directory: %1</source>
         <translation>Не вдалося створити каталог: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="299"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="315"/>
         <source>Failed to rename item: %1</source>
         <translation>Не вдалося перейменувати елемент: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="445"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="461"/>
         <source>%1 object(s) selected</source>
         <translation>Вибрано об&apos;єктів: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="506"/>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="525"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="522"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="541"/>
         <source>Folder name can not be empty.</source>
         <translation>Ім&apos;я каталогу не може бути порожнім.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="512"/>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="531"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="528"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="547"/>
         <source>Name contains invalid characters.</source>
         <translation>Ім&apos;я містить некоректні символи.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="473"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="489"/>
         <source>&amp;Send	F11</source>
         <translation>&amp;Надіслати	F11</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="474"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="490"/>
         <source>&amp;Delete	Delete</source>
         <translation>&amp;Видалити	Delete</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="484"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="500"/>
         <source>&amp;Create Folder</source>
         <translation>&amp;Створити каталог</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_panel.cc" line="209"/>
+        <location filename="../client/desktop/file_transfer/file_panel.cc" line="219"/>
         <source>Are you sure you want to delete the selected items?</source>
         <translation>Ви дійсно хочете видалити вибрані елементи?</translation>
     </message>
@@ -3970,91 +4014,91 @@ Credentials replaced: %2</source>
 <context>
     <name>FileTransferWindow</name>
     <message>
-        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="52"/>
+        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="53"/>
         <source>Local Computer</source>
         <translation>Локальний комп&apos;ютер</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="53"/>
+        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="54"/>
         <source>Remote Computer</source>
         <translation>Віддалений комп&apos;ютер</translation>
     </message>
     <message>
-        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="337"/>
+        <location filename="../client/desktop/file_transfer/file_transfer_window.cc" line="358"/>
         <source>Session error: %1</source>
         <translation>Помилка сесії: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="60"/>
-        <location filename="../client/android/file_transfer_window.cc" line="182"/>
-        <location filename="../client/android/file_transfer_window.cc" line="435"/>
-        <location filename="../client/android/file_transfer_window.cc" line="446"/>
+        <location filename="../client/android/file_transfer_window.cc" line="63"/>
+        <location filename="../client/android/file_transfer_window.cc" line="208"/>
+        <location filename="../client/android/file_transfer_window.cc" line="469"/>
+        <location filename="../client/android/file_transfer_window.cc" line="480"/>
         <source>File Transfer</source>
         <translation>Передача файлів</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="65"/>
-        <location filename="../client/android/file_transfer_window.cc" line="78"/>
+        <location filename="../client/android/file_transfer_window.cc" line="68"/>
+        <location filename="../client/android/file_transfer_window.cc" line="84"/>
         <source>This Device</source>
         <translation>Цей пристрій</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="141"/>
+        <location filename="../client/android/file_transfer_window.cc" line="156"/>
         <source>Connecting to host %1...</source>
         <translation>Підключення до хоста %1...</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="161"/>
+        <location filename="../client/android/file_transfer_window.cc" line="186"/>
         <source>The connection to the host has been lost.</source>
         <translation>З&apos;єднання з хостом втрачено.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="302"/>
+        <location filename="../client/android/file_transfer_window.cc" line="336"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Дані маршрутизатора пошкоджено. Відредагуйте маршрутизатор і введіть їх знову.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="303"/>
+        <location filename="../client/android/file_transfer_window.cc" line="337"/>
         <source>The specified router is unavailable.</source>
         <translation>Вказаний маршрутизатор недоступний.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="342"/>
+        <location filename="../client/android/file_transfer_window.cc" line="376"/>
         <source>Error requesting connection via router.</source>
         <translation>Помилка при запиті з&apos;єднання через маршрутизатор.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="171"/>
+        <location filename="../client/android/file_transfer_window.cc" line="197"/>
         <source>The host version is newer than the client. Please update the application.</source>
         <translation>Версія хоста новіша за клієнта. Оновіть застосунок.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="183"/>
+        <location filename="../client/android/file_transfer_window.cc" line="209"/>
         <source>There is no logged in user on the host. The session is unavailable.</source>
         <translation>На хості немає активного користувача. Сеанс недоступний.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="279"/>
+        <location filename="../client/android/file_transfer_window.cc" line="313"/>
         <source>Connecting...</source>
         <translation>Підключення...</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="309"/>
+        <location filename="../client/android/file_transfer_window.cc" line="343"/>
         <source>Connecting to router...</source>
         <translation>Підключення до маршрутизатора...</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="330"/>
+        <location filename="../client/android/file_transfer_window.cc" line="364"/>
         <source>Requesting connection to the host...</source>
         <translation>Запит на підключення до хоста...</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="436"/>
+        <location filename="../client/android/file_transfer_window.cc" line="470"/>
         <source>Open a destination folder on the other side first.</source>
         <translation>Спочатку відкрийте каталог призначення на іншій стороні.</translation>
     </message>
     <message>
-        <location filename="../client/android/file_transfer_window.cc" line="489"/>
+        <location filename="../client/android/file_transfer_window.cc" line="523"/>
         <source>Deleting</source>
         <translation>Видалення</translation>
     </message>
@@ -4193,6 +4237,34 @@ Credentials replaced: %2</source>
         <location filename="../host/main.cc" line="593"/>
         <source>Settings storage is unavailable.</source>
         <translation>Сховище налаштувань недоступне.</translation>
+    </message>
+</context>
+<context>
+    <name>HostKeyDialog</name>
+    <message>
+        <location filename="../client/android/host_key_dialog.cc" line="31"/>
+        <source>Host %1 presented a different key. If it was not reinstalled, someone may be intercepting the connection.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/host_key_dialog.cc" line="34"/>
+        <source>Host key changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/host_key_dialog.cc" line="34"/>
+        <source>Replace</source>
+        <translation type="unfinished">Замінити</translation>
+    </message>
+    <message>
+        <location filename="../client/android/host_key_dialog.cc" line="44"/>
+        <source>Error</source>
+        <translation type="unfinished">Помилка</translation>
+    </message>
+    <message>
+        <location filename="../client/android/host_key_dialog.cc" line="44"/>
+        <source>Failed to replace the key of the host.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4640,23 +4712,23 @@ Credentials replaced: %2</source>
         <translation>Коментар</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="60"/>
+        <location filename="../client/android/local_group_editor.cc" line="59"/>
         <source>Save</source>
         <translation>Зберегти</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="63"/>
-        <location filename="../client/android/local_group_editor.cc" line="182"/>
+        <location filename="../client/android/local_group_editor.cc" line="62"/>
+        <location filename="../client/android/local_group_editor.cc" line="181"/>
         <source>Delete</source>
         <translation>Видалити</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="138"/>
+        <location filename="../client/android/local_group_editor.cc" line="137"/>
         <source>Name cannot be empty.</source>
         <translation>Ім&apos;я не може бути порожнім.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/local_group_editor.cc" line="145"/>
+        <location filename="../client/android/local_group_editor.cc" line="144"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
         <translation>
             <numerusform>Занадто довге ім&apos;я. Максимальна довжина імені - %n символ.</numerusform>
@@ -4665,7 +4737,7 @@ Credentials replaced: %2</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/local_group_editor.cc" line="154"/>
+        <location filename="../client/android/local_group_editor.cc" line="153"/>
         <source>Too long comment. The maximum length of the comment is %n characters.</source>
         <translation>
             <numerusform>Занадто довгий коментар. Максимальна довжина коментаря - %n символ.</numerusform>
@@ -4674,22 +4746,22 @@ Credentials replaced: %2</source>
         </translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="170"/>
+        <location filename="../client/android/local_group_editor.cc" line="169"/>
         <source>Failed to save the group.</source>
         <translation>Не вдалося зберегти групу.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="181"/>
+        <location filename="../client/android/local_group_editor.cc" line="180"/>
         <source>Delete Group</source>
         <translation>Видалити групу</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="182"/>
+        <location filename="../client/android/local_group_editor.cc" line="181"/>
         <source>Delete the group &quot;%1&quot;?</source>
         <translation>Видалити групу &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../client/android/local_group_editor.cc" line="189"/>
+        <location filename="../client/android/local_group_editor.cc" line="188"/>
         <source>Failed to delete the group.</source>
         <translation>Не вдалося видалити групу.</translation>
     </message>
@@ -4901,25 +4973,25 @@ Credentials replaced: %2</source>
         <translation>Коментар</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="81"/>
+        <location filename="../client/android/local_host_editor.cc" line="80"/>
         <source>Save</source>
         <translation>Зберегти</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="84"/>
-        <location filename="../client/android/local_host_editor.cc" line="283"/>
+        <location filename="../client/android/local_host_editor.cc" line="83"/>
+        <location filename="../client/android/local_host_editor.cc" line="282"/>
         <source>Delete</source>
         <translation>Видалити</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="329"/>
+        <location filename="../client/android/local_host_editor.cc" line="328"/>
         <source>The data of the host is damaged. Enter it again.</source>
         <translation>Дані хоста пошкоджено. Введіть їх знову.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="199"/>
-        <location filename="../client/android/local_host_editor.cc" line="340"/>
-        <location filename="../client/android/local_host_editor.cc" line="362"/>
+        <location filename="../client/android/local_host_editor.cc" line="198"/>
+        <location filename="../client/android/local_host_editor.cc" line="339"/>
+        <location filename="../client/android/local_host_editor.cc" line="361"/>
         <source>Failed to read data from the local database.</source>
         <translation>Не вдалося прочитати дані з локальної бази даних.</translation>
     </message>
@@ -4929,12 +5001,12 @@ Credentials replaced: %2</source>
         <translation>Профіль</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="206"/>
+        <location filename="../client/android/local_host_editor.cc" line="205"/>
         <source>Name cannot be empty.</source>
         <translation>Ім&apos;я не може бути порожнім.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/local_host_editor.cc" line="213"/>
+        <location filename="../client/android/local_host_editor.cc" line="212"/>
         <source>Too long name. The maximum length of the name is %n characters.</source>
         <translation>
             <numerusform>Занадто довге ім&apos;я. Максимальна довжина імені - %n символ.</numerusform>
@@ -4943,7 +5015,7 @@ Credentials replaced: %2</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/local_host_editor.cc" line="222"/>
+        <location filename="../client/android/local_host_editor.cc" line="221"/>
         <source>Too long comment. The maximum length of the comment is %n characters.</source>
         <translation>
             <numerusform>Занадто довгий коментар. Максимальна довжина коментаря - %n символ.</numerusform>
@@ -4952,37 +5024,37 @@ Credentials replaced: %2</source>
         </translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="232"/>
+        <location filename="../client/android/local_host_editor.cc" line="231"/>
         <source>An invalid host address was entered.</source>
         <translation>Введено недопустиму адресу хоста.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="243"/>
+        <location filename="../client/android/local_host_editor.cc" line="242"/>
         <source>The user name can not be empty and can contain only alphabet characters, numbers and &quot;_&quot;, &quot;-&quot;, &quot;.&quot; characters.</source>
         <translation>Ім&apos;я користувача не може бути порожнім і може містити тільки літери, цифри та символи &quot;_&quot;, &quot;-&quot;, &quot;.&quot;.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="252"/>
+        <location filename="../client/android/local_host_editor.cc" line="251"/>
         <source>Enter both the user name and the password, or leave both empty.</source>
         <translation>Введіть і ім&apos;я користувача, і пароль або залиште обидва поля порожніми.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="271"/>
+        <location filename="../client/android/local_host_editor.cc" line="270"/>
         <source>Failed to save the host.</source>
         <translation>Не вдалося зберегти хост.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="282"/>
+        <location filename="../client/android/local_host_editor.cc" line="281"/>
         <source>Delete Host</source>
         <translation>Видалити хост</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="283"/>
+        <location filename="../client/android/local_host_editor.cc" line="282"/>
         <source>Delete the host &quot;%1&quot;?</source>
         <translation>Видалити хост &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../client/android/local_host_editor.cc" line="290"/>
+        <location filename="../client/android/local_host_editor.cc" line="289"/>
         <source>Failed to delete the host.</source>
         <translation>Не вдалося видалити хост.</translation>
     </message>
@@ -5043,147 +5115,152 @@ Credentials replaced: %2</source>
 <context>
     <name>LocalWidget</name>
     <message>
-        <location filename="../client/android/local_widget.cc" line="318"/>
-        <location filename="../client/android/local_widget.cc" line="473"/>
+        <location filename="../client/android/local_widget.cc" line="311"/>
+        <location filename="../client/android/local_widget.cc" line="468"/>
         <source>Add Group</source>
         <translation>Додати групу</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="319"/>
-        <location filename="../client/android/local_widget.cc" line="483"/>
+        <location filename="../client/android/local_widget.cc" line="312"/>
+        <location filename="../client/android/local_widget.cc" line="478"/>
         <source>Add Host</source>
         <translation>Додати хост</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="384"/>
+        <location filename="../client/android/local_widget.cc" line="379"/>
         <source>Invalid password.</source>
         <translation>Невірний пароль.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="343"/>
-        <location filename="../client/android/local_widget.cc" line="431"/>
+        <location filename="../client/android/local_widget.cc" line="338"/>
+        <location filename="../client/android/local_widget.cc" line="426"/>
         <source>Aspia Backup (*.aspia-backup)</source>
         <translation>Резервна копія Aspia (*.aspia-backup)</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="411"/>
+        <location filename="../client/android/local_widget.cc" line="406"/>
         <source>Router hosts imported: %1</source>
         <translation>Імпортовано хостів маршрутизаторів: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="412"/>
+        <location filename="../client/android/local_widget.cc" line="407"/>
         <source>Local groups imported: %1</source>
         <translation>Імпортовано локальних груп: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="413"/>
+        <location filename="../client/android/local_widget.cc" line="408"/>
         <source>Local hosts imported: %1</source>
         <translation>Імпортовано локальних хостів: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="414"/>
+        <location filename="../client/android/local_widget.cc" line="409"/>
         <source>Credentials imported: %1</source>
         <translation>Імпортовано облікових даних: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="415"/>
+        <location filename="../client/android/local_widget.cc" line="410"/>
         <source>Profiles imported: %1</source>
         <translation>Імпортовано профілів: %1</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="444"/>
+        <location filename="../client/android/local_widget.cc" line="439"/>
         <source>Unable to write the file.</source>
         <translation>Не вдалося записати файл.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="320"/>
-        <location filename="../client/android/local_widget.cc" line="343"/>
-        <location filename="../client/android/local_widget.cc" line="357"/>
-        <location filename="../client/android/local_widget.cc" line="402"/>
-        <location filename="../client/android/local_widget.cc" line="421"/>
+        <location filename="../client/android/local_widget.cc" line="313"/>
+        <location filename="../client/android/local_widget.cc" line="338"/>
+        <location filename="../client/android/local_widget.cc" line="352"/>
+        <location filename="../client/android/local_widget.cc" line="397"/>
+        <location filename="../client/android/local_widget.cc" line="416"/>
         <source>Restore from Backup</source>
         <translation>Відновити з резервної копії</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="321"/>
-        <location filename="../client/android/local_widget.cc" line="430"/>
-        <location filename="../client/android/local_widget.cc" line="458"/>
-        <location filename="../client/android/local_widget.cc" line="462"/>
+        <location filename="../client/android/local_widget.cc" line="314"/>
+        <location filename="../client/android/local_widget.cc" line="425"/>
+        <location filename="../client/android/local_widget.cc" line="453"/>
+        <location filename="../client/android/local_widget.cc" line="457"/>
         <source>Create Backup</source>
         <translation>Створити резервну копію</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="352"/>
+        <location filename="../client/android/local_widget.cc" line="315"/>
+        <source>Change Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/local_widget.cc" line="347"/>
         <source>Everything stored now is deleted and replaced with what the backup holds. The synchronized data on the router and on the other devices of the account saved in the backup will be replaced as well.</source>
         <translation>Все, що зберігається зараз, буде видалено та замінено вмістом резервної копії. Синхронізовані дані на маршрутизаторі та на інших пристроях облікового запису, збереженого в резервній копії, теж буде замінено.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="355"/>
+        <location filename="../client/android/local_widget.cc" line="350"/>
         <source>Everything stored now is deleted and replaced with what the backup holds.</source>
         <translation>Все, що зберігається зараз, буде видалено та замінено вмістом резервної копії.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="357"/>
+        <location filename="../client/android/local_widget.cc" line="352"/>
         <source>Restore</source>
         <translation>Відновити</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="388"/>
+        <location filename="../client/android/local_widget.cc" line="383"/>
         <source>Unsupported file format version.</source>
         <translation>Непідтримувана версія формату файлу.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="392"/>
+        <location filename="../client/android/local_widget.cc" line="387"/>
         <source>The backup carries no data, so nothing was changed.</source>
         <translation>Резервна копія не містить даних, тому нічого не змінено.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="396"/>
+        <location filename="../client/android/local_widget.cc" line="391"/>
         <source>Failed to restore from the backup.</source>
         <translation>Не вдалося відновити з резервної копії.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="409"/>
+        <location filename="../client/android/local_widget.cc" line="404"/>
         <source>Router imported</source>
         <translation>Маршрутизатор імпортовано</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="448"/>
+        <location filename="../client/android/local_widget.cc" line="443"/>
         <source>Some records of the database are damaged. Fix or delete them and try again.</source>
         <translation>Деякі записи бази даних пошкоджено. Виправте або видаліть їх і повторіть спробу.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="452"/>
+        <location filename="../client/android/local_widget.cc" line="447"/>
         <source>Failed to create the backup.</source>
         <translation>Не вдалося створити резервну копію.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="463"/>
+        <location filename="../client/android/local_widget.cc" line="458"/>
         <source>The file is written to %1. To open it elsewhere the master password of this installation is needed.</source>
         <translation>Файл записано в %1. Щоб відкрити його в іншому місці, потрібен майстер-пароль цього встановлення застосунку.</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="604"/>
+        <location filename="../client/android/local_widget.cc" line="712"/>
         <source>Edit Group</source>
         <translation>Змінити групу</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="615"/>
+        <location filename="../client/android/local_widget.cc" line="723"/>
         <source>Edit Host</source>
         <translation>Змінити хост</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="742"/>
+        <location filename="../client/android/local_widget.cc" line="685"/>
         <source>Desktop</source>
         <translation>Робочий стіл</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="744"/>
+        <location filename="../client/android/local_widget.cc" line="687"/>
         <source>File Transfer</source>
         <translation>Передача файлів</translation>
     </message>
     <message>
-        <location filename="../client/android/local_widget.cc" line="746"/>
+        <location filename="../client/android/local_widget.cc" line="689"/>
         <source>Chat</source>
         <translation>Чат</translation>
     </message>
@@ -5422,7 +5499,7 @@ Credentials replaced: %2</source>
     </message>
     <message>
         <location filename="../client/desktop/management_tab.ui" line="110"/>
-        <location filename="../client/desktop/management_tab.cc" line="2060"/>
+        <location filename="../client/desktop/management_tab.cc" line="2088"/>
         <source>Delete Host</source>
         <translation>Видалити хост</translation>
     </message>
@@ -5559,34 +5636,34 @@ Credentials replaced: %2</source>
         <translation>Автооновлення стану</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1075"/>
+        <location filename="../client/desktop/management_tab.cc" line="1077"/>
         <source>(copy)</source>
         <translation>(копія)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1045"/>
-        <location filename="../client/desktop/management_tab.cc" line="1124"/>
-        <location filename="../client/desktop/management_tab.cc" line="2276"/>
+        <location filename="../client/desktop/management_tab.cc" line="1047"/>
+        <location filename="../client/desktop/management_tab.cc" line="1126"/>
+        <location filename="../client/desktop/management_tab.cc" line="2306"/>
         <source>Failed to retrieve host information from the local database.</source>
         <translation>Не вдалося отримати інформацію про хост із локальної бази даних.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="877"/>
+        <location filename="../client/desktop/management_tab.cc" line="879"/>
         <source>The &quot;%1&quot; session type is not available for Quick Support.</source>
         <translation>Тип сесії &quot;%1&quot; недоступний для Швидкої підтримки.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1080"/>
+        <location filename="../client/desktop/management_tab.cc" line="1082"/>
         <source>Failed to add the host to the local database.</source>
         <translation>Не вдалося додати хост до локальної бази даних.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1142"/>
+        <location filename="../client/desktop/management_tab.cc" line="1144"/>
         <source>Are you sure you want to delete host &quot;%1&quot;?</source>
         <translation>Ви впевнені, що хочете видалити хост &quot;%1&quot;?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1144"/>
+        <location filename="../client/desktop/management_tab.cc" line="1146"/>
         <source>Are you sure you want to delete %n hosts?</source>
         <translation>
             <numerusform>Ви впевнені, що хочете видалити %n хост?</numerusform>
@@ -5595,12 +5672,12 @@ Credentials replaced: %2</source>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1173"/>
+        <location filename="../client/desktop/management_tab.cc" line="1175"/>
         <source>Unable to remove host</source>
         <translation>Не вдалося видалити хост</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management_tab.cc" line="1175"/>
+        <location filename="../client/desktop/management_tab.cc" line="1177"/>
         <source>Failed to delete %n of the selected hosts.</source>
         <translation>
             <numerusform>Не вдалося видалити %n з вибраних хостів.</numerusform>
@@ -5609,272 +5686,286 @@ Credentials replaced: %2</source>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1226"/>
+        <location filename="../client/desktop/management_tab.cc" line="1228"/>
         <source>Host update configuration...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1232"/>
+        <location filename="../client/desktop/management_tab.cc" line="1234"/>
         <source>Host users...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1239"/>
+        <location filename="../client/desktop/management_tab.cc" line="1241"/>
         <source>Host full configuration (from file)...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1250"/>
+        <location filename="../client/desktop/management_tab.cc" line="1252"/>
         <source>Bulk add user...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1256"/>
+        <location filename="../client/desktop/management_tab.cc" line="1258"/>
         <source>Bulk remove user...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1263"/>
+        <location filename="../client/desktop/management_tab.cc" line="1265"/>
         <source>Bulk update configuration...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1270"/>
+        <location filename="../client/desktop/management_tab.cc" line="1272"/>
         <source>Bulk full configuration (from file)...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1295"/>
-        <location filename="../client/desktop/management_tab.cc" line="1480"/>
+        <location filename="../client/desktop/management_tab.cc" line="1297"/>
+        <location filename="../client/desktop/management_tab.cc" line="1485"/>
         <source>Connect for viewing...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1307"/>
-        <location filename="../client/desktop/management_tab.cc" line="1384"/>
-        <location filename="../client/desktop/management_tab.cc" line="1417"/>
-        <location filename="../client/desktop/management_tab.cc" line="1440"/>
+        <location filename="../client/desktop/management_tab.cc" line="1309"/>
+        <location filename="../client/desktop/management_tab.cc" line="1389"/>
+        <location filename="../client/desktop/management_tab.cc" line="1422"/>
+        <location filename="../client/desktop/management_tab.cc" line="1445"/>
         <source>Copy Row</source>
         <translation>Копіювати рядок</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1308"/>
-        <location filename="../client/desktop/management_tab.cc" line="1385"/>
-        <location filename="../client/desktop/management_tab.cc" line="1418"/>
-        <location filename="../client/desktop/management_tab.cc" line="1441"/>
+        <location filename="../client/desktop/management_tab.cc" line="1310"/>
+        <location filename="../client/desktop/management_tab.cc" line="1390"/>
+        <location filename="../client/desktop/management_tab.cc" line="1423"/>
+        <location filename="../client/desktop/management_tab.cc" line="1446"/>
         <source>Copy Value</source>
         <translation>Копіювати значення</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1690"/>
+        <location filename="../client/desktop/management_tab.cc" line="1695"/>
         <source>Failed to delete the group.</source>
         <translation>Не вдалося видалити групу.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1728"/>
-        <location filename="../client/desktop/management_tab.cc" line="1784"/>
+        <location filename="../client/desktop/management_tab.cc" line="1733"/>
+        <location filename="../client/desktop/management_tab.cc" line="1789"/>
         <source>The database is not available.</source>
         <translation>База даних недоступна.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1734"/>
+        <location filename="../client/desktop/management_tab.cc" line="1739"/>
         <source>Create Backup</source>
         <translation>Створити резервну копію</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1766"/>
+        <location filename="../client/desktop/management_tab.cc" line="1771"/>
         <source>Router exported</source>
         <translation>Маршрутизатор експортовано</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1804"/>
+        <location filename="../client/desktop/management_tab.cc" line="1809"/>
         <source>Everything stored now is deleted and replaced with what the backup holds. The synchronized data on the router and on the other devices of the account saved in the backup will be replaced as well. Continue?</source>
         <translation>Все, що зберігається зараз, буде видалено та замінено вмістом резервної копії. Синхронізовані дані на маршрутизаторі та на інших пристроях облікового запису, збереженого в резервній копії, теж буде замінено. Продовжити?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1871"/>
+        <location filename="../client/desktop/management_tab.cc" line="1876"/>
         <source>Router imported</source>
         <translation>Маршрутизатор імпортовано</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2119"/>
+        <location filename="../client/desktop/management_tab.cc" line="1968"/>
+        <source>The key of router %1 does not match the key saved at the first connection.
+
+This happens when the router is reinstalled or its keys are recreated. Otherwise someone may be impersonating the router to intercept the connection and your password.
+
+Replace the saved key and connect?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="1982"/>
+        <source>Failed to save the router.</source>
+        <translation type="unfinished">Не вдалося зберегти налаштування маршрутизатора.</translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management_tab.cc" line="2147"/>
         <source>Delete Hosts</source>
         <translation>Видалити хости</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2271"/>
+        <location filename="../client/desktop/management_tab.cc" line="2301"/>
         <source>The data of the host is damaged. Edit the host and enter it again.</source>
         <translation>Дані хоста пошкоджено. Відредагуйте хост і введіть їх знову.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2291"/>
+        <location filename="../client/desktop/management_tab.cc" line="2321"/>
         <source>The data of the router is damaged. Edit the router and enter it again.</source>
         <translation>Дані маршрутизатора пошкоджено. Відредагуйте маршрутизатор і введіть їх знову.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2297"/>
+        <location filename="../client/desktop/management_tab.cc" line="2327"/>
         <source>The host is reached through a router, but no router is set. Add a router or enter the address of the host instead of its ID.</source>
         <translation>Підключення до хоста виконується через маршрутизатор, але маршрутизатор не задано. Додайте маршрутизатор або введіть адресу хоста замість його ID.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2304"/>
+        <location filename="../client/desktop/management_tab.cc" line="2334"/>
         <source>Failed to read the router.</source>
         <translation>Не вдалося прочитати маршрутизатор.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2310"/>
+        <location filename="../client/desktop/management_tab.cc" line="2340"/>
         <source>The router is turned off. Turn it on in the router settings to connect to this host.</source>
         <translation>Маршрутизатор відключено. Увімкніть його в налаштуваннях маршрутизатора, щоб підключитися до цього хоста.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1759"/>
+        <location filename="../client/desktop/management_tab.cc" line="1764"/>
         <source>Failed to create the backup.</source>
         <translation>Не вдалося створити резервну копію.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1763"/>
+        <location filename="../client/desktop/management_tab.cc" line="1768"/>
         <source>Export completed successfully.</source>
         <translation>Експорт завершено успішно.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1768"/>
+        <location filename="../client/desktop/management_tab.cc" line="1773"/>
         <source>Router hosts exported: %1</source>
         <translation>Експортовано хостів маршрутизаторів: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1769"/>
+        <location filename="../client/desktop/management_tab.cc" line="1774"/>
         <source>Local groups exported: %1</source>
         <translation>Експортовано локальних груп: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1770"/>
+        <location filename="../client/desktop/management_tab.cc" line="1775"/>
         <source>Local hosts exported: %1</source>
         <translation>Експортовано локальних хостів: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1771"/>
+        <location filename="../client/desktop/management_tab.cc" line="1776"/>
         <source>Credentials exported: %1</source>
         <translation>Експортовано облікових даних: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1772"/>
+        <location filename="../client/desktop/management_tab.cc" line="1777"/>
         <source>Profiles exported: %1</source>
         <translation>Експортовано профілів: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1790"/>
-        <location filename="../client/desktop/management_tab.cc" line="1825"/>
+        <location filename="../client/desktop/management_tab.cc" line="1795"/>
+        <location filename="../client/desktop/management_tab.cc" line="1830"/>
         <source>Restore from Backup</source>
         <translation>Відновити з резервної копії</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1807"/>
+        <location filename="../client/desktop/management_tab.cc" line="1812"/>
         <source>Everything stored now is deleted and replaced with what the backup holds. Continue?</source>
         <translation>Все, що зберігається зараз, буде видалено та замінено вмістом резервної копії. Продовжити?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1827"/>
+        <location filename="../client/desktop/management_tab.cc" line="1832"/>
         <source>The backup was made on another installation. Enter the master password used there.</source>
         <translation>Резервну копію створено в іншому встановленні застосунку. Введіть майстер-пароль, який використовувався там.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1852"/>
+        <location filename="../client/desktop/management_tab.cc" line="1857"/>
         <source>The backup carries no data, so nothing was changed.</source>
         <translation>Резервна копія не містить даних, тому нічого не змінено.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1860"/>
+        <location filename="../client/desktop/management_tab.cc" line="1865"/>
         <source>The file is not a valid backup.</source>
         <translation>Файл не є допустимою резервною копією.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1864"/>
+        <location filename="../client/desktop/management_tab.cc" line="1869"/>
         <source>Failed to restore from the backup.</source>
         <translation>Не вдалося відновити з резервної копії.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1868"/>
+        <location filename="../client/desktop/management_tab.cc" line="1873"/>
         <source>Import completed successfully.</source>
         <translation>Імпорт завершено успішно.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1873"/>
+        <location filename="../client/desktop/management_tab.cc" line="1878"/>
         <source>Router hosts imported: %1</source>
         <translation>Імпортовано хостів маршрутизаторів: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1874"/>
+        <location filename="../client/desktop/management_tab.cc" line="1879"/>
         <source>Local groups imported: %1</source>
         <translation>Імпортовано локальних груп: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1875"/>
+        <location filename="../client/desktop/management_tab.cc" line="1880"/>
         <source>Local hosts imported: %1</source>
         <translation>Імпортовано локальних хостів: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1876"/>
+        <location filename="../client/desktop/management_tab.cc" line="1881"/>
         <source>Credentials imported: %1</source>
         <translation>Імпортовано облікових даних: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1877"/>
+        <location filename="../client/desktop/management_tab.cc" line="1882"/>
         <source>Profiles imported: %1</source>
         <translation>Імпортовано профілів: %1</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1735"/>
-        <location filename="../client/desktop/management_tab.cc" line="1791"/>
+        <location filename="../client/desktop/management_tab.cc" line="1740"/>
+        <location filename="../client/desktop/management_tab.cc" line="1796"/>
         <source>Aspia Backup (*.aspia-backup);;All files (*)</source>
         <translation>Резервна копія Aspia (*.aspia-backup);;Всі файли (*)</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1751"/>
+        <location filename="../client/desktop/management_tab.cc" line="1756"/>
         <source>Unable to write the file.</source>
         <translation>Не вдалося записати файл.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1856"/>
+        <location filename="../client/desktop/management_tab.cc" line="1861"/>
         <source>Unable to read the file.</source>
         <translation>Не вдалося прочитати файл.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1555"/>
+        <location filename="../client/desktop/management_tab.cc" line="1560"/>
         <source>Are you sure you want to delete space &quot;%1&quot;?</source>
         <translation>Ви впевнені, що хочете видалити простір &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1575"/>
+        <location filename="../client/desktop/management_tab.cc" line="1580"/>
         <source>Failed to delete the space.</source>
         <translation>Не вдалося видалити простір.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1672"/>
+        <location filename="../client/desktop/management_tab.cc" line="1677"/>
         <source>Are you sure you want to delete the group &quot;%1&quot;? Hosts assigned to this group or its subgroups will be moved to the space root.</source>
         <translation>Ви впевнені, що хочете видалити групу &quot;%1&quot;? Хости, призначені цій групі або її підгрупам, будуть переміщені в корінь простору.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1755"/>
+        <location filename="../client/desktop/management_tab.cc" line="1760"/>
         <source>Some records of the database are damaged. Fix or delete them and try again.</source>
         <translation>Деякі записи бази даних пошкоджено. Виправте або видаліть їх і повторіть спробу.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1844"/>
+        <location filename="../client/desktop/management_tab.cc" line="1849"/>
         <source>Unable to decrypt the file with the specified password.</source>
         <translation>Не вдається розшифрувати файл за допомогою вказаного пароля.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="1848"/>
+        <location filename="../client/desktop/management_tab.cc" line="1853"/>
         <source>Unsupported file format version.</source>
         <translation>Непідтримувана версія формату файлу.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2317"/>
+        <location filename="../client/desktop/management_tab.cc" line="2347"/>
         <source>The host has an invalid host ID.</source>
         <translation>Хост має недопустимий ID.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management_tab.cc" line="2326"/>
+        <location filename="../client/desktop/management_tab.cc" line="2356"/>
         <source>The host has an incorrect address.</source>
         <translation>Хост має недопустиму адресу.</translation>
     </message>
@@ -5882,121 +5973,70 @@ Credentials replaced: %2</source>
 <context>
     <name>MasterPasswordDialog</name>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="49"/>
-        <source>Set Master Password</source>
-        <translation>Встановлення майстер-пароля</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="50"/>
-        <source>Set a master password required to unlock the application.</source>
-        <translation>Встановіть майстер-пароль, необхідний для розблокування застосунку.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="54"/>
-        <location filename="../client/android/master_password_dialog.cc" line="169"/>
+        <location filename="../client/android/master_password_dialog.cc" line="37"/>
         <source>Unlock</source>
         <translation>Розблокування</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="55"/>
+        <location filename="../client/android/master_password_dialog.cc" line="38"/>
         <source>Enter the master password.</source>
         <translation>Введіть майстер-пароль.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="59"/>
+        <location filename="../client/android/master_password_dialog.cc" line="40"/>
         <source>Password</source>
         <translation>Пароль</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="75"/>
-        <source>Confirm Password</source>
-        <translation>Підтвердження пароля</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="80"/>
+        <location filename="../client/android/master_password_dialog.cc" line="53"/>
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="81"/>
+        <location filename="../client/android/master_password_dialog.cc" line="54"/>
         <source>OK</source>
         <translation>OK</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="117"/>
+        <location filename="../client/android/master_password_dialog.cc" line="74"/>
         <source>Invalid master password.</source>
         <translation>Невірний майстер-пароль.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_dialog.cc" line="123"/>
+        <location filename="../client/android/master_password_dialog.cc" line="80"/>
         <source>Unable to unlock the database.</source>
         <translation>Не вдалося розблокувати базу даних.</translation>
-    </message>
-    <message numerus="yes">
-        <location filename="../client/android/master_password_dialog.cc" line="134"/>
-        <source>The password can not be shorter than %n characters.</source>
-        <translation>
-            <numerusform>Пароль не може бути коротшим за %n символ.</numerusform>
-            <numerusform>Пароль не може бути коротшим за %n символи.</numerusform>
-            <numerusform>Пароль не може бути коротшим за %n символів.</numerusform>
-        </translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="142"/>
-        <source>The entered passwords do not match.</source>
-        <translation>Введені паролі не збігаються.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="150"/>
-        <source>Unable to set master password.</source>
-        <translation>Не вдалося встановити майстер-пароль.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="170"/>
-        <source>Use password</source>
-        <translation>Використовувати пароль</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="187"/>
-        <location filename="../client/android/master_password_dialog.cc" line="195"/>
-        <source>Biometric unlock failed. Enter the master password.</source>
-        <translation>Не вдалося розблокувати за допомогою біометрії. Введіть майстер-пароль.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/master_password_dialog.cc" line="191"/>
-        <source>Biometrics changed. Enter the master password to continue.</source>
-        <translation>Біометричні дані змінилися. Введіть майстер-пароль, щоб продовжити.</translation>
     </message>
 </context>
 <context>
     <name>MasterPasswordWidget</name>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="48"/>
+        <location filename="../client/android/master_password_widget.cc" line="47"/>
         <source>Enter your current password and choose a new one.</source>
         <translation>Введіть свій поточний пароль і виберіть новий.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="51"/>
+        <location filename="../client/android/master_password_widget.cc" line="50"/>
         <source>Current Password</source>
         <translation>Поточний пароль</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="53"/>
+        <location filename="../client/android/master_password_widget.cc" line="52"/>
         <source>New Password</source>
         <translation>Новий пароль</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="55"/>
+        <location filename="../client/android/master_password_widget.cc" line="54"/>
         <source>Confirm Password</source>
         <translation>Підтвердження пароля</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="62"/>
+        <location filename="../client/android/master_password_widget.cc" line="61"/>
         <source>Change</source>
         <translation>Змінити</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/android/master_password_widget.cc" line="114"/>
+        <location filename="../client/android/master_password_widget.cc" line="113"/>
         <source>The password can not be shorter than %n characters.</source>
         <translation>
             <numerusform>Пароль не може бути коротшим за %n символ.</numerusform>
@@ -6005,22 +6045,22 @@ Credentials replaced: %2</source>
         </translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="122"/>
+        <location filename="../client/android/master_password_widget.cc" line="121"/>
         <source>The entered passwords do not match.</source>
         <translation>Введені паролі не збігаються.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="133"/>
+        <location filename="../client/android/master_password_widget.cc" line="132"/>
         <source>Invalid current password.</source>
         <translation>Невірний поточний пароль.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="138"/>
+        <location filename="../client/android/master_password_widget.cc" line="137"/>
         <source>Some records of the database are damaged. Fix or delete them and try again.</source>
         <translation>Деякі записи бази даних пошкоджено. Виправте або видаліть їх і повторіть спробу.</translation>
     </message>
     <message>
-        <location filename="../client/android/master_password_widget.cc" line="141"/>
+        <location filename="../client/android/master_password_widget.cc" line="140"/>
         <source>Unable to change the password.</source>
         <translation>Не вдалося змінити пароль.</translation>
     </message>
@@ -6137,7 +6177,7 @@ Credentials replaced: %2</source>
 <context>
     <name>NetworkWorker</name>
     <message>
-        <location filename="../client/workers/network_worker.cc" line="390"/>
+        <location filename="../client/workers/network_worker.cc" line="407"/>
         <source>Failed to connect to the relay server</source>
         <translation>не вдалося підключитися до ретранслятора</translation>
     </message>
@@ -7325,39 +7365,44 @@ Credentials replaced: %2</source>
 <context>
     <name>RemoteWidget</name>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="335"/>
+        <location filename="../client/android/remote_widget.cc" line="339"/>
         <source>Router</source>
         <translation>Маршрутизатор</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="553"/>
+        <location filename="../client/android/remote_widget.cc" line="455"/>
+        <source>Change Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/remote_widget.cc" line="491"/>
         <source>Quick Support</source>
         <translation>Швидка підтримка</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="685"/>
-        <location filename="../client/android/remote_widget.cc" line="706"/>
+        <location filename="../client/android/remote_widget.cc" line="623"/>
+        <location filename="../client/android/remote_widget.cc" line="644"/>
         <source>Show more</source>
         <translation>Показати більше</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="685"/>
-        <location filename="../client/android/remote_widget.cc" line="706"/>
+        <location filename="../client/android/remote_widget.cc" line="623"/>
+        <location filename="../client/android/remote_widget.cc" line="644"/>
         <source>%1 of %2</source>
         <translation>%1 з %2</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="770"/>
+        <location filename="../client/android/remote_widget.cc" line="708"/>
         <source>Desktop</source>
         <translation>Робочий стіл</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="772"/>
+        <location filename="../client/android/remote_widget.cc" line="710"/>
         <source>File Transfer</source>
         <translation>Передача файлів</translation>
     </message>
     <message>
-        <location filename="../client/android/remote_widget.cc" line="774"/>
+        <location filename="../client/android/remote_widget.cc" line="712"/>
         <source>Chat</source>
         <translation>Чат</translation>
     </message>
@@ -7365,12 +7410,12 @@ Credentials replaced: %2</source>
 <context>
     <name>Router2FA</name>
     <message>
-        <location filename="../client/router/router_2fa.cc" line="280"/>
+        <location filename="../client/router/router_2fa.cc" line="291"/>
         <source>Router %1 did not perform two-factor authentication. Signing in is not possible.</source>
         <translation>Маршрутизатор %1 не виконав двофакторну автентифікацію. Вхід неможливий.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_2fa.cc" line="300"/>
+        <location filename="../client/router/router_2fa.cc" line="311"/>
         <source>Signed in as another user. Data synchronization has been turned off.</source>
         <translation>Виконано вхід від імені іншого користувача. Синхронізацію даних вимкнено.</translation>
     </message>
@@ -7584,79 +7629,80 @@ Credentials replaced: %2</source>
         <translation>Синхронізацію даних буде скинуто після підключення до маршрутизатора %1.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="257"/>
-        <location filename="../client/router/router_controller.cc" line="282"/>
-        <location filename="../client/router/router_controller.cc" line="483"/>
+        <location filename="../client/router/router_controller.cc" line="209"/>
+        <location filename="../client/router/router_controller.cc" line="290"/>
+        <location filename="../client/router/router_controller.cc" line="315"/>
+        <location filename="../client/router/router_controller.cc" line="544"/>
         <source>Connecting to router %1...</source>
         <translation>Підключення до маршрутизатора %1...</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="301"/>
+        <location filename="../client/router/router_controller.cc" line="334"/>
         <source>Event history cleared.</source>
         <translation>Історію подій очищено.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="344"/>
+        <location filename="../client/router/router_controller.cc" line="377"/>
         <source>Too many failed attempts. Router %1 accepts codes again in about %2 min.</source>
         <translation>Занадто багато невдалих спроб. Маршрутизатор %1 знову прийматиме коди приблизно через %2 хв.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="350"/>
+        <location filename="../client/router/router_controller.cc" line="383"/>
         <source>The code was not accepted by router %1.</source>
         <translation>Маршрутизатор %1 не прийняв код.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="352"/>
+        <location filename="../client/router/router_controller.cc" line="385"/>
         <source>Router %1 is waiting for a two-factor code.</source>
         <translation>Маршрутизатор %1 очікує код двофакторної автентифікації.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="382"/>
+        <location filename="../client/router/router_controller.cc" line="415"/>
         <source>Connection to router %1 established.</source>
         <translation>З&apos;єднання з маршрутизатором %1 встановлено.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="409"/>
+        <location filename="../client/router/router_controller.cc" line="443"/>
         <source>The version of router %1 is newer than the client version (%2 &gt; %3). Update the client.</source>
         <translation>Версія маршрутизатора %1 новіша за версію клієнта (%2 &gt; %3). Оновіть клієнт.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="443"/>
+        <location filename="../client/router/router_controller.cc" line="489"/>
         <source>Network error: %1</source>
         <translation>Помилка мережі: %1</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="457"/>
+        <location filename="../client/router/router_controller.cc" line="518"/>
         <source>Disconnected from router %1.</source>
         <translation>Відключено від маршрутизатора %1.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="571"/>
+        <location filename="../client/router/router_controller.cc" line="632"/>
         <source>Data synchronization is on.</source>
         <translation>Синхронізацію даних увімкнено.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="576"/>
+        <location filename="../client/router/router_controller.cc" line="637"/>
         <source>The synchronization key cannot be opened with the password of the account. Sign in with the current password on a device that is already synchronized.</source>
         <translation>Не вдається відкрити ключ синхронізації паролем облікового запису. Увійдіть із поточним паролем на пристрої, який уже синхронізовано.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="582"/>
+        <location filename="../client/router/router_controller.cc" line="643"/>
         <source>Synchronization error: %1</source>
         <translation>Помилка синхронізації: %1</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="587"/>
+        <location filename="../client/router/router_controller.cc" line="648"/>
         <source>The router returned an invalid answer to the synchronization.</source>
         <translation>Маршрутизатор повернув некоректну відповідь під час синхронізації.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="592"/>
+        <location filename="../client/router/router_controller.cc" line="653"/>
         <source>Synchronization stopped because of an error on this device.</source>
         <translation>Синхронізацію зупинено через помилку на цьому пристрої.</translation>
     </message>
     <message>
-        <location filename="../client/router/router_controller.cc" line="652"/>
+        <location filename="../client/router/router_controller.cc" line="713"/>
         <source>Unable to save the user of router %1. Data synchronization does not work in this connection.</source>
         <translation>Не вдалося зберегти користувача маршрутизатора %1. Синхронізація даних у цьому підключенні не працює.</translation>
     </message>
@@ -7675,7 +7721,7 @@ Credentials replaced: %2</source>
     </message>
     <message>
         <location filename="../client/android/router_editor.cc" line="56"/>
-        <location filename="../client/android/router_editor.cc" line="236"/>
+        <location filename="../client/android/router_editor.cc" line="242"/>
         <source>Reset Synchronization</source>
         <translation>Скинути синхронізацію</translation>
     </message>
@@ -7721,37 +7767,37 @@ Credentials replaced: %2</source>
     </message>
     <message>
         <location filename="../client/android/router_editor.cc" line="201"/>
-        <location filename="../client/android/router_editor.cc" line="223"/>
+        <location filename="../client/android/router_editor.cc" line="229"/>
         <source>Failed to save the router.</source>
         <translation>Не вдалося зберегти налаштування маршрутизатора.</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="214"/>
+        <location filename="../client/android/router_editor.cc" line="220"/>
         <source>The synchronized data of this device will be sent to the storage of the account &quot;%1&quot;. Continue?</source>
         <translation>Синхронізовані дані цього пристрою буде надіслано до сховища облікового запису &quot;%1&quot;. Продовжити?</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="217"/>
+        <location filename="../client/android/router_editor.cc" line="223"/>
         <source>Confirmation</source>
         <translation>Підтвердження</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="217"/>
+        <location filename="../client/android/router_editor.cc" line="223"/>
         <source>Continue</source>
         <translation>Продовжити</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="234"/>
+        <location filename="../client/android/router_editor.cc" line="240"/>
         <source>The data on the router and on the other devices will be replaced with the data of this device.</source>
         <translation>Дані на маршрутизаторі та на інших пристроях буде замінено даними цього пристрою.</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="236"/>
+        <location filename="../client/android/router_editor.cc" line="242"/>
         <source>Reset</source>
         <translation>Скинути</translation>
     </message>
     <message>
-        <location filename="../client/android/router_editor.cc" line="240"/>
+        <location filename="../client/android/router_editor.cc" line="246"/>
         <source>Failed to reset the synchronization.</source>
         <translation>Не вдалося скинути синхронізацію.</translation>
     </message>
@@ -7957,57 +8003,57 @@ Credentials replaced: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="102"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="110"/>
         <source>Channel:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="109"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="117"/>
         <source>Auto-update:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="110"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="118"/>
         <source>Enabled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="113"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="121"/>
         <source>Check frequency:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="115"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="123"/>
         <source>Once a day</source>
         <translation type="unfinished">Раз на день</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="116"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="124"/>
         <source>Once a week</source>
         <translation type="unfinished">Раз на тиждень</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="117"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="125"/>
         <source>Once a month</source>
         <translation type="unfinished">Раз на місяць</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="122"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="130"/>
         <source>Unchecked fields are left unchanged on every host. A checked field with an empty value resets it to the default.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="127"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="135"/>
         <source>Use the original aspia.org server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="133"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="141"/>
         <source>Switch to the original update server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="134"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="142"/>
         <source>Hosts will check for updates at https://aspia.org/updates using the public key of the original Aspia.
 
 Updates from our server will no longer be offered.
@@ -8018,17 +8064,17 @@ Hosts to be changed: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="148"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="156"/>
         <source>Clear server and key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="154"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="162"/>
         <source>Clear update server and key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="155"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="163"/>
         <source>Hosts will use the built-in update server and public key of this build.
 
 The channel, auto-update setting and check frequency are not changed.
@@ -8037,17 +8083,17 @@ Hosts to be changed: %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="262"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="270"/>
         <source>Invalid server URL.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="268"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="276"/>
         <source>Invalid public key (must be 32 bytes hex).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="276"/>
+        <location filename="../client/desktop/management/router_host_bulk_config_dialog.cc" line="284"/>
         <source>A public key without a server is not allowed.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -8291,52 +8337,52 @@ Detail: %1</source>
         <translation type="unfinished">Публічний ключ:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="102"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="109"/>
         <source>Channel:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="104"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="111"/>
         <source>Auto-update enabled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="108"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="115"/>
         <source>Once a day</source>
         <translation type="unfinished">Раз на день</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="109"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="116"/>
         <source>Once a week</source>
         <translation type="unfinished">Раз на тиждень</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="110"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="117"/>
         <source>Once a month</source>
         <translation type="unfinished">Раз на місяць</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="112"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="119"/>
         <source>Check frequency:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="114"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="121"/>
         <source>Loading current settings...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="117"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="124"/>
         <source>Use the original aspia.org server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="123"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="130"/>
         <source>Switch to the original update server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="124"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="131"/>
         <source>The host will check for updates at https://aspia.org/updates using the public key of the original Aspia.
 
 Updates from our server will no longer be offered.
@@ -8345,17 +8391,17 @@ This is a one-way switch: to return to the mod, the server and key must be enter
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="137"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="144"/>
         <source>Clear server and key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="143"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="150"/>
         <source>Clear update server and key</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="144"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="151"/>
         <source>The host will use the built-in update server and public key of this build.
 
 The channel, auto-update setting and check frequency are not changed.
@@ -8364,43 +8410,43 @@ Clear the server and key?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="173"/>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="241"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="180"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="248"/>
         <source>No session to router.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="185"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="192"/>
         <source>Failed to read telemetry: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="193"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="200"/>
         <source>Telemetry is not JSON.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="213"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="220"/>
         <source>Current settings loaded.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="221"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="228"/>
         <source>Invalid server URL.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="226"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="233"/>
         <source>Invalid public key (must be 32 bytes hex).</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="265"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="272"/>
         <source>Configuration applied successfully.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="270"/>
+        <location filename="../client/desktop/management/router_host_config_dialog.cc" line="277"/>
         <source>Failed to apply: %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -9251,6 +9297,45 @@ Sections: %2. Users in file: %3.</source>
     </message>
 </context>
 <context>
+    <name>RouterSettingsWidget</name>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="42"/>
+        <source>Enable the use of a router</source>
+        <translation type="unfinished">Використовувати маршрутизатор</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="52"/>
+        <source>Address</source>
+        <translation type="unfinished">Адреса</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="54"/>
+        <source>Public Key</source>
+        <translation type="unfinished">Публічний ключ</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="57"/>
+        <source>A router is required to connect to a computer if there is no direct connection (bypass NAT). Aspia does not provide a public router, but you can install your own. You can download the router on the &lt;a href=&quot;https://aspia.org&quot;&gt;official website&lt;/a&gt;.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="113"/>
+        <location filename="../host/android/router_settings_widget.cc" line="121"/>
+        <source>Error</source>
+        <translation type="unfinished">Помилка</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="113"/>
+        <source>Incorrect router address entered.</source>
+        <translation type="unfinished">Введено некоректну адресу маршрутизатора.</translation>
+    </message>
+    <message>
+        <location filename="../host/android/router_settings_widget.cc" line="121"/>
+        <source>Incorrect router public key entered.</source>
+        <translation type="unfinished">Введено некоректний публічний ключ маршрутизатора.</translation>
+    </message>
+</context>
+<context>
     <name>RouterStatusWidget</name>
     <message>
         <location filename="../client/desktop/management/router_status_widget.ui" line="42"/>
@@ -9293,37 +9378,37 @@ Sections: %2. Users in file: %3.</source>
 <context>
     <name>RouterTempHostsWidget</name>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="70"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="72"/>
         <source>Previous</source>
         <translation>Назад</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="71"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="73"/>
         <source>Previous page</source>
         <translation>Попередня сторінка</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="75"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="77"/>
         <source>Next</source>
         <translation>Вперед</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="76"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="78"/>
         <source>Next page</source>
         <translation>Наступна сторінка</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="98"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="100"/>
         <source>Items per page:</source>
         <translation>Елементів на сторінку:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="227"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="229"/>
         <source>Approving a host will give it permanent access to the router. Are you sure you want to approve host &quot;%1&quot;?</source>
         <translation>Підтвердження хоста надасть йому постійний доступ до маршрутизатора. Ви впевнені, що хочете підтвердити хост &quot;%1&quot;?</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="234"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="236"/>
         <source>Approving hosts will give them permanent access to the router. Are you sure you want to approve %n hosts?</source>
         <translation>
             <numerusform>Підтвердження хостів надасть їм постійний доступ до маршрутизатора. Ви впевнені, що хочете підтвердити %n хост?</numerusform>
@@ -9332,17 +9417,40 @@ Sections: %2. Users in file: %3.</source>
         </translation>
     </message>
     <message>
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="274"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="276"/>
         <source>Failed to approve the host.</source>
         <translation>Не вдалося підтвердити хост.</translation>
     </message>
     <message numerus="yes">
-        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="276"/>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="278"/>
         <source>Failed to approve %n of the selected hosts.</source>
         <translation>
             <numerusform>Не вдалося підтвердити %n з вибраних хостів.</numerusform>
             <numerusform>Не вдалося підтвердити %n з вибраних хостів.</numerusform>
             <numerusform>Не вдалося підтвердити %n з вибраних хостів.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="298"/>
+        <source>Deleting a host will result in all its configuration for connecting to the router being deleted, and the application will be uninstalled on the host. This operation is irreversible. Are you sure you want to do this?</source>
+        <translation type="unfinished">Видалення хоста призведе до видалення всієї його конфігурації для підключення до маршрутизатора, а застосунок на хості буде видалено. Ця дія незворотна. Ви впевнені, що хочете продовжити?</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="303"/>
+        <source>%n hosts will be deleted.</source>
+        <translation type="unfinished">
+            <numerusform>%n хост буде видалено.</numerusform>
+            <numerusform>%n хости буде видалено.</numerusform>
+            <numerusform>%n хостів буде видалено.</numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="348"/>
+        <source>Failed to remove %n of the selected hosts.</source>
+        <translation type="unfinished">
+            <numerusform>Не вдалося видалити %n з вибраних хостів.</numerusform>
+            <numerusform>Не вдалося видалити %n з вибраних хостів.</numerusform>
+            <numerusform>Не вдалося видалити %n з вибраних хостів.</numerusform>
         </translation>
     </message>
 </context>
@@ -9616,29 +9724,39 @@ Sections: %2. Users in file: %3.</source>
 <context>
     <name>RouterWidget</name>
     <message>
-        <location filename="../client/android/router_widget.cc" line="133"/>
+        <location filename="../client/android/router_widget.cc" line="134"/>
         <source>No router is set</source>
         <translation>Маршрутизатор не задано</translation>
     </message>
     <message>
-        <location filename="../client/android/router_widget.cc" line="177"/>
+        <location filename="../client/android/router_widget.cc" line="178"/>
         <source>Router</source>
         <translation>Маршрутизатор</translation>
     </message>
     <message>
-        <location filename="../client/android/router_widget.cc" line="179"/>
+        <location filename="../client/android/router_widget.cc" line="180"/>
         <source>%1 (disabled)</source>
         <translation>%1 (відключений)</translation>
     </message>
     <message>
-        <location filename="../client/android/router_widget.cc" line="212"/>
+        <location filename="../client/android/router_widget.cc" line="219"/>
         <source>Add Router</source>
         <translation>Додати маршрутизатор</translation>
     </message>
     <message>
-        <location filename="../client/android/router_widget.cc" line="234"/>
+        <location filename="../client/android/router_widget.cc" line="241"/>
         <source>Edit Router</source>
         <translation>Змінити маршрутизатор</translation>
+    </message>
+    <message>
+        <location filename="../client/android/router_widget.cc" line="254"/>
+        <source>Clear Events</source>
+        <translation type="unfinished">Очистити події</translation>
+    </message>
+    <message>
+        <location filename="../client/android/router_widget.cc" line="255"/>
+        <source>Change Database</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -10023,6 +10141,19 @@ Sections: %2. Users in file: %3.</source>
     </message>
 </context>
 <context>
+    <name>SessionStatusWidget</name>
+    <message>
+        <location filename="../client/android/session_status_widget.cc" line="101"/>
+        <source>Reconnect</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/session_status_widget.cc" line="102"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Скасувати</translation>
+    </message>
+</context>
+<context>
     <name>SessionType</name>
     <message>
         <location filename="../common/desktop/session_type.cc" line="33"/>
@@ -10257,17 +10388,12 @@ Sections: %2. Users in file: %3.</source>
         <translation>Сервер оновлень:</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="814"/>
-        <source>Public key:</source>
-        <translation>Публічний ключ:</translation>
-    </message>
-    <message>
-        <location filename="../client/desktop/settings_tab.ui" line="832"/>
+        <location filename="../client/desktop/settings_tab.ui" line="818"/>
         <source>Change Update Server...</source>
         <translation>Змінити сервер оновлень...</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.ui" line="852"/>
+        <location filename="../client/desktop/settings_tab.ui" line="838"/>
         <source>Check for updates</source>
         <translation>Перевірити оновлення</translation>
     </message>
@@ -10446,64 +10572,64 @@ Sections: %2. Users in file: %3.</source>
         <translation>Не вдалося прочитати налаштування проксі-сервера.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="874"/>
+        <location filename="../client/desktop/settings_tab.cc" line="870"/>
         <source>The key of the database will be stored on this computer. Any program running under your account will be able to read it, even when the application is not running.</source>
         <translation>Ключ бази даних буде збережено на цьому комп&apos;ютері. Будь-яка програма, запущена під вашим обліковим записом, зможе прочитати його, навіть коли застосунок не запущено.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="877"/>
+        <location filename="../client/desktop/settings_tab.cc" line="873"/>
         <source>Do you want to continue?</source>
         <translation>Ви хочете продовжити?</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="888"/>
+        <location filename="../client/desktop/settings_tab.cc" line="884"/>
         <source>Unlock Automatically</source>
         <translation>Автоматичне розблокування</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="890"/>
+        <location filename="../client/desktop/settings_tab.cc" line="886"/>
         <source>Enter the master password to unlock the application automatically on startup.</source>
         <translation>Введіть майстер-пароль, щоб розблокувати застосунок автоматично при запуску.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="900"/>
+        <location filename="../client/desktop/settings_tab.cc" line="896"/>
         <source>Invalid master password.</source>
         <translation>Невірний майстер-пароль.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="904"/>
+        <location filename="../client/desktop/settings_tab.cc" line="900"/>
         <source>Unable to unlock the database.</source>
         <translation>Не вдалося розблокувати базу даних.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="918"/>
+        <location filename="../client/desktop/settings_tab.cc" line="914"/>
         <source>Unable to turn on the automatic unlock.</source>
         <translation>Не вдалося увімкнути автоматичне розблокування.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="934"/>
-        <location filename="../client/desktop/settings_tab.cc" line="977"/>
+        <location filename="../client/desktop/settings_tab.cc" line="930"/>
+        <location filename="../client/desktop/settings_tab.cc" line="973"/>
         <source>Failed to read the router.</source>
         <translation>Не вдалося прочитати маршрутизатор.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="986"/>
+        <location filename="../client/desktop/settings_tab.cc" line="982"/>
         <source>An invalid router address was entered.</source>
         <translation>Введено недопустиму адресу маршрутизатора.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="994"/>
+        <location filename="../client/desktop/settings_tab.cc" line="990"/>
         <source>The user name can not be empty and can contain only alphabet characters, numbers and _, -, . characters.</source>
         <translation>Ім&apos;я користувача не може бути порожнім і може містити тільки літери, цифри та символи _, -, .</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1002"/>
+        <location filename="../client/desktop/settings_tab.cc" line="998"/>
         <source>Password cannot be empty.</source>
         <translation>Пароль не може бути порожнім.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1029"/>
-        <location filename="../client/desktop/settings_tab.cc" line="1053"/>
+        <location filename="../client/desktop/settings_tab.cc" line="1025"/>
+        <location filename="../client/desktop/settings_tab.cc" line="1055"/>
         <source>Failed to save the router.</source>
         <translation>Не вдалося зберегти налаштування маршрутизатора.</translation>
     </message>
@@ -10523,7 +10649,7 @@ Sections: %2. Users in file: %3.</source>
         <translation>Оператор</translation>
     </message>
     <message>
-        <location filename="../client/desktop/settings_tab.cc" line="1042"/>
+        <location filename="../client/desktop/settings_tab.cc" line="1044"/>
         <source>The synchronized data of this device will be sent to the storage of the account &quot;%1&quot;. Continue?</source>
         <translation>Синхронізовані дані цього пристрою буде надіслано до сховища облікового запису &quot;%1&quot;. Продовжити?</translation>
     </message>
@@ -10536,73 +10662,78 @@ Sections: %2. Users in file: %3.</source>
 <context>
     <name>SettingsUtil</name>
     <message>
-        <location filename="../host/settings_util.cc" line="371"/>
+        <location filename="../host/settings_util.cc" line="386"/>
         <source>The configuration was successfully imported.</source>
         <translation>Конфігурацію імпортовано успішно.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="420"/>
+        <location filename="../host/settings_util.cc" line="435"/>
         <source>The configuration was successfully exported.</source>
         <translation>Конфігурацію експортовано успішно.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="430"/>
+        <location filename="../host/settings_util.cc" line="445"/>
         <source>Warning</source>
         <translation>Попередження</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="328"/>
+        <location filename="../host/settings_util.cc" line="331"/>
         <source>Source settings file does not exist.</source>
         <translation>Вихідний файл налаштувань відсутній.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="337"/>
+        <location filename="../host/settings_util.cc" line="340"/>
         <source>Unable to open the source file.</source>
         <translation>Не вдалося відкрити вихідний файл.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="349"/>
+        <location filename="../host/settings_util.cc" line="352"/>
         <source>Unable to read the source file: the file is damaged or has an unknown format.</source>
         <translation>Неможливо прочитати вихідний файл: файл пошкоджено або формат файлу невідомний.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="431"/>
-        <location filename="../host/settings_util.cc" line="433"/>
+        <location filename="../host/settings_util.cc" line="364"/>
+        <source>The source file contains an invalid update server address or public key. Public keys of versions earlier than 3.7.0 are no longer supported.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../host/settings_util.cc" line="446"/>
+        <location filename="../host/settings_util.cc" line="448"/>
         <source>The existing settings will be overwritten. Continue?</source>
         <translation>Поточні налаштування будуть перезаписані. Продовжити?</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="431"/>
+        <location filename="../host/settings_util.cc" line="446"/>
         <source>Continue</source>
         <translation>Продовжити</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="443"/>
+        <location filename="../host/settings_util.cc" line="458"/>
         <source>Error</source>
         <translation>Помилка</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="454"/>
+        <location filename="../host/settings_util.cc" line="469"/>
         <source>Aspia</source>
         <translation>Aspia</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="366"/>
+        <location filename="../host/settings_util.cc" line="381"/>
         <source>Unable to write the secure database.</source>
         <translation>Не вдалося записати захищену базу даних.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="386"/>
+        <location filename="../host/settings_util.cc" line="401"/>
         <source>Unable to read the secure database.</source>
         <translation>Не вдалося прочитати захищену базу даних.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="407"/>
+        <location filename="../host/settings_util.cc" line="422"/>
         <source>Unable to open the target file.</source>
         <translation>Не вдалося відкрити цільовий файл.</translation>
     </message>
     <message>
-        <location filename="../host/settings_util.cc" line="415"/>
+        <location filename="../host/settings_util.cc" line="430"/>
         <source>Unable to write the target file.</source>
         <translation>Неможливо записати цільовий файл.</translation>
     </message>
@@ -10610,267 +10741,195 @@ Sections: %2. Users in file: %3.</source>
 <context>
     <name>SettingsWidget</name>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="194"/>
-        <location filename="../host/android/settings_widget.cc" line="216"/>
+        <location filename="../client/android/settings_widget.cc" line="205"/>
+        <location filename="../host/android/settings_widget.cc" line="217"/>
         <source>Update</source>
         <translation>Оновлення</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="237"/>
+        <location filename="../client/android/settings_widget.cc" line="248"/>
         <source>Credentials</source>
         <translation>Облікові дані</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="246"/>
-        <location filename="../client/android/settings_widget.cc" line="435"/>
+        <location filename="../client/android/settings_widget.cc" line="257"/>
         <source>Profiles</source>
         <translation>Профілі</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="254"/>
-        <location filename="../host/android/settings_widget.cc" line="174"/>
+        <location filename="../client/android/settings_widget.cc" line="265"/>
+        <location filename="../client/android/settings_widget.cc" line="284"/>
+        <location filename="../host/android/settings_widget.cc" line="179"/>
+        <location filename="../host/android/settings_widget.cc" line="245"/>
         <source>About</source>
         <translation>Про програму</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="358"/>
-        <location filename="../host/android/settings_widget.cc" line="360"/>
+        <location filename="../client/android/settings_widget.cc" line="285"/>
+        <source>Change Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/settings_widget.cc" line="406"/>
+        <location filename="../host/android/settings_widget.cc" line="419"/>
         <source>Interface</source>
         <translation>Інтерфейс</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="361"/>
-        <location filename="../host/android/settings_widget.cc" line="365"/>
+        <location filename="../client/android/settings_widget.cc" line="409"/>
+        <location filename="../host/android/settings_widget.cc" line="424"/>
         <source>Theme</source>
         <translation>Тема</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="374"/>
+        <location filename="../client/android/settings_widget.cc" line="422"/>
         <source>Display name when connected</source>
         <translation>Відображуване ім&apos;я при підключенні</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="387"/>
-        <location filename="../host/android/settings_widget.cc" line="381"/>
+        <location filename="../client/android/settings_widget.cc" line="435"/>
+        <location filename="../host/android/settings_widget.cc" line="446"/>
         <source>Security</source>
         <translation>Безпека</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="280"/>
-        <location filename="../client/android/settings_widget.cc" line="389"/>
+        <location filename="../client/android/settings_widget.cc" line="326"/>
+        <location filename="../client/android/settings_widget.cc" line="437"/>
         <source>Change Master Password</source>
         <translation>Зміна майстер-пароля</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="261"/>
-        <location filename="../client/android/settings_widget.cc" line="465"/>
-        <location filename="../host/android/settings_widget.cc" line="288"/>
-        <location filename="../host/android/settings_widget.cc" line="523"/>
+        <location filename="../client/android/settings_widget.cc" line="307"/>
+        <location filename="../client/android/settings_widget.cc" line="503"/>
+        <location filename="../host/android/settings_widget.cc" line="339"/>
+        <location filename="../host/android/settings_widget.cc" line="499"/>
         <source>Add folder</source>
         <translation>Додати каталог</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="267"/>
-        <location filename="../client/android/settings_widget.cc" line="445"/>
-        <location filename="../client/android/settings_widget.cc" line="604"/>
-        <location filename="../host/android/settings_widget.cc" line="294"/>
-        <location filename="../host/android/settings_widget.cc" line="503"/>
-        <location filename="../host/android/settings_widget.cc" line="629"/>
+        <location filename="../client/android/settings_widget.cc" line="313"/>
+        <location filename="../client/android/settings_widget.cc" line="483"/>
+        <location filename="../client/android/settings_widget.cc" line="545"/>
+        <location filename="../host/android/settings_widget.cc" line="345"/>
+        <location filename="../host/android/settings_widget.cc" line="479"/>
+        <location filename="../host/android/settings_widget.cc" line="512"/>
         <source>File Transfer</source>
         <translation>Передача файлів</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="268"/>
-        <location filename="../host/android/settings_widget.cc" line="295"/>
+        <location filename="../client/android/settings_widget.cc" line="314"/>
+        <location filename="../host/android/settings_widget.cc" line="346"/>
         <source>This folder cannot be added. Choose a folder in the internal storage or on the SD card.</source>
         <translation>Цей каталог неможливо додати. Виберіть каталог у внутрішньому сховищі або на SD-карті.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="397"/>
+        <location filename="../client/android/settings_widget.cc" line="445"/>
         <source>Unlock with biometrics</source>
         <translation>Розблокувати за допомогою біометрії</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="422"/>
+        <location filename="../client/android/settings_widget.cc" line="470"/>
         <source>Set up a fingerprint in the system settings to use this.</source>
         <translation>Налаштуйте відбиток пальця в параметрах системи, щоб використовувати цю функцію.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="424"/>
+        <location filename="../client/android/settings_widget.cc" line="472"/>
         <source>Biometrics are not available on this device.</source>
         <translation>Біометрична автентифікація недоступна на цьому пристрої.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="437"/>
-        <source>Manage Profiles</source>
-        <translation>Керування профілями</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="469"/>
-        <location filename="../host/android/settings_widget.cc" line="527"/>
+        <location filename="../client/android/settings_widget.cc" line="507"/>
+        <location filename="../host/android/settings_widget.cc" line="503"/>
         <source>Files can be transferred only in the folders added here.</source>
         <translation>Передавати файли можна лише в доданих тут каталогах.</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="478"/>
-        <location filename="../host/android/settings_widget.cc" line="536"/>
+        <location filename="../client/android/settings_widget.cc" line="274"/>
+        <location filename="../client/android/settings_widget.cc" line="287"/>
+        <location filename="../host/android/settings_widget.cc" line="226"/>
+        <location filename="../host/android/settings_widget.cc" line="255"/>
         <source>Updates</source>
         <translation>Оновлення</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="480"/>
-        <source>Check for updates on startup</source>
-        <translation>Перевіряти оновлення при запуску</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="487"/>
-        <location filename="../host/android/settings_widget.cc" line="539"/>
-        <source>Update channel</source>
-        <translation>Канал оновлень</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="488"/>
-        <location filename="../host/android/settings_widget.cc" line="540"/>
-        <source>Stable</source>
-        <translation>Стабільний</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="489"/>
-        <location filename="../host/android/settings_widget.cc" line="541"/>
-        <source>Beta</source>
-        <translation>Бета</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="490"/>
-        <location filename="../host/android/settings_widget.cc" line="542"/>
-        <source>Alpha</source>
-        <translation>Альфа</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="501"/>
-        <location filename="../host/android/settings_widget.cc" line="556"/>
-        <source>Update server</source>
-        <translation>Сервер оновлень</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="506"/>
-        <location filename="../host/android/settings_widget.cc" line="561"/>
-        <source>Public key</source>
-        <translation>Публічний ключ</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="512"/>
-        <location filename="../host/android/settings_widget.cc" line="567"/>
-        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
-        <translation>Якщо сервер оновлень не вказано, використовується сервер за замовчуванням. Якщо публічний ключ не вказано, використовується вбудований ключ.</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="566"/>
-        <location filename="../host/android/settings_widget.cc" line="621"/>
-        <source>Check for updates</source>
-        <translation>Перевірити оновлення</translation>
-    </message>
-    <message>
-        <location filename="../client/android/settings_widget.cc" line="590"/>
+        <location filename="../client/android/settings_widget.cc" line="531"/>
         <source>Enable biometric unlock</source>
         <translation>Увімкнути розблокування за допомогою біометрії</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="591"/>
+        <location filename="../client/android/settings_widget.cc" line="532"/>
         <source>Cancel</source>
         <translation>Скасувати</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="605"/>
-        <location filename="../host/android/settings_widget.cc" line="630"/>
+        <location filename="../client/android/settings_widget.cc" line="546"/>
+        <location filename="../host/android/settings_widget.cc" line="513"/>
         <source>Remove the folder %1 from file transfer?</source>
         <translation>Прибрати каталог %1 з передачі файлів?</translation>
     </message>
     <message>
-        <location filename="../client/android/settings_widget.cc" line="605"/>
-        <location filename="../host/android/settings_widget.cc" line="630"/>
+        <location filename="../client/android/settings_widget.cc" line="546"/>
+        <location filename="../host/android/settings_widget.cc" line="513"/>
         <source>Remove</source>
         <translation>Прибрати</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="183"/>
+        <location filename="../host/android/settings_widget.cc" line="188"/>
+        <location filename="../host/android/settings_widget.cc" line="251"/>
         <source>Users</source>
         <translation>Користувачі</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="192"/>
+        <location filename="../host/android/settings_widget.cc" line="197"/>
         <source>Edit User</source>
         <translation>Змінити користувача</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="192"/>
+        <location filename="../host/android/settings_widget.cc" line="197"/>
         <source>Add User</source>
         <translation>Додати користувача</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="383"/>
-        <source>Manage users</source>
-        <translation>Керування користувачами</translation>
-    </message>
-    <message>
-        <location filename="../host/android/settings_widget.cc" line="391"/>
+        <location filename="../host/android/settings_widget.cc" line="452"/>
         <source>Change password</source>
         <translation>Змінити пароль</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="395"/>
+        <location filename="../host/android/settings_widget.cc" line="456"/>
         <source>Disable password protection</source>
         <translation>Вимкнути захист паролем</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="404"/>
+        <location filename="../host/android/settings_widget.cc" line="465"/>
         <source>Enable password protection</source>
         <translation>Увімкнути захист паролем</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="419"/>
+        <location filename="../host/android/settings_widget.cc" line="235"/>
+        <location filename="../host/android/settings_widget.cc" line="248"/>
         <source>Router</source>
         <translation>Маршрутизатор</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="424"/>
-        <source>Enable the use of a router</source>
-        <translation>Використовувати маршрутизатор</translation>
-    </message>
-    <message>
-        <location filename="../host/android/settings_widget.cc" line="429"/>
-        <source>Address</source>
-        <translation>Адреса</translation>
-    </message>
-    <message>
-        <location filename="../host/android/settings_widget.cc" line="435"/>
-        <source>Public Key</source>
-        <translation>Публічний ключ</translation>
-    </message>
-    <message>
-        <location filename="../host/android/settings_widget.cc" line="440"/>
-        <source>A router is required to connect to a computer if there is no direct connection (bypass NAT). Aspia does not provide a public router, but you can install your own. You can download the router on the &lt;a href=&quot;https://aspia.org&quot;&gt;official website&lt;/a&gt;.</source>
-        <translation>Потрібен маршрутизатор для підключення до комп&apos;ютера при відсутності прямого підключення (обхід NAT). Aspia не надає публічних маршрутизаторів, але ви можете встановити власний. Завантажити маршрутизатор можна на &lt;a href=&quot;https://aspia.org&quot;&gt;офіційному веб-сайті&lt;/a&gt;.</translation>
-    </message>
-    <message>
-        <location filename="../host/android/settings_widget.cc" line="229"/>
-        <location filename="../host/android/settings_widget.cc" line="250"/>
+        <location filename="../host/android/settings_widget.cc" line="280"/>
+        <location filename="../host/android/settings_widget.cc" line="301"/>
         <source>Error</source>
         <translation>Помилка</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="229"/>
-        <location filename="../host/android/settings_widget.cc" line="250"/>
+        <location filename="../host/android/settings_widget.cc" line="280"/>
+        <location filename="../host/android/settings_widget.cc" line="301"/>
         <source>An error occurred while processing the password.</source>
         <translation>Сталася помилка при обробці пароля.</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="272"/>
+        <location filename="../host/android/settings_widget.cc" line="259"/>
+        <location filename="../host/android/settings_widget.cc" line="323"/>
         <source>Import</source>
         <translation>Імпорт</translation>
     </message>
     <message>
-        <location filename="../host/android/settings_widget.cc" line="272"/>
+        <location filename="../host/android/settings_widget.cc" line="323"/>
         <source>JSON files (*.json)</source>
         <translation>JSON-файли (*.json)</translation>
     </message>
@@ -11101,22 +11160,22 @@ Sections: %2. Users in file: %3.</source>
 <context>
     <name>StatusOverlay</name>
     <message>
-        <location filename="../client/desktop/status_overlay.cc" line="51"/>
+        <location filename="../client/desktop/status_overlay.cc" line="55"/>
         <source>Close</source>
         <translation>Закрити</translation>
     </message>
     <message>
-        <location filename="../client/desktop/status_overlay.cc" line="54"/>
+        <location filename="../client/desktop/status_overlay.cc" line="52"/>
         <source>Reconnect</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/status_overlay.cc" line="140"/>
+        <location filename="../client/desktop/status_overlay.cc" line="143"/>
         <source>Retry in: %1 s</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/status_overlay.cc" line="141"/>
+        <location filename="../client/desktop/status_overlay.cc" line="144"/>
         <source>Time left: %1 s</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15054,7 +15113,12 @@ Sections: %2. Users in file: %3.</source>
         <translation>Проксі-сервер не зміг підключитися до вузла призначення.</translation>
     </message>
     <message>
-        <location filename="../base/net/tcp_channel.cc" line="171"/>
+        <location filename="../base/net/tcp_channel.cc" line="165"/>
+        <source>The key of the server has changed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../base/net/tcp_channel.cc" line="175"/>
         <source>An unknown error occurred.</source>
         <translation>Сталася невідома помилка.</translation>
     </message>
@@ -15645,6 +15709,183 @@ Delete the database?</source>
     </message>
 </context>
 <context>
+    <name>UnlockWidget</name>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="173"/>
+        <source>Unlock with biometrics</source>
+        <translation type="unfinished">Розблокувати за допомогою біометрії</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="188"/>
+        <source>Name</source>
+        <translation type="unfinished">Ім&apos;я</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="190"/>
+        <source>Password</source>
+        <translation type="unfinished">Пароль</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="192"/>
+        <source>Confirm Password</source>
+        <translation type="unfinished">Підтвердження пароля</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="195"/>
+        <source>OK</source>
+        <translation type="unfinished">OK</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="332"/>
+        <location filename="../client/android/unlock_widget.cc" line="391"/>
+        <source>Unlock</source>
+        <translation type="unfinished">Розблокування</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="333"/>
+        <source>Use password</source>
+        <translation type="unfinished">Використовувати пароль</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="350"/>
+        <location filename="../client/android/unlock_widget.cc" line="358"/>
+        <source>Biometric unlock failed. Enter the master password.</source>
+        <translation type="unfinished">Не вдалося розблокувати за допомогою біометрії. Введіть майстер-пароль.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="354"/>
+        <source>Biometrics changed. Enter the master password to continue.</source>
+        <translation type="unfinished">Біометричні дані змінилися. Введіть майстер-пароль, щоб продовжити.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="398"/>
+        <source>Set Master Password</source>
+        <translation type="unfinished">Встановлення майстер-пароля</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="399"/>
+        <source>Set a master password required to unlock the application.</source>
+        <translation type="unfinished">Встановіть майстер-пароль, необхідний для розблокування застосунку.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="400"/>
+        <source>Database #1</source>
+        <translation type="unfinished">База даних #1</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="405"/>
+        <source>Create Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="406"/>
+        <source>Enter the name and the master password of the new database.</source>
+        <translation type="unfinished">Введіть ім&apos;я та майстер-пароль нової бази даних.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="411"/>
+        <source>Rename Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="412"/>
+        <source>Enter the new name of the database.</source>
+        <translation type="unfinished">Введіть нове ім&apos;я бази даних.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="463"/>
+        <location filename="../client/android/unlock_widget.cc" line="528"/>
+        <source>Unnamed database</source>
+        <translation type="unfinished">База даних без імені</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="482"/>
+        <source>Rename</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="483"/>
+        <location filename="../client/android/unlock_widget.cc" line="530"/>
+        <source>Delete</source>
+        <translation type="unfinished">Видалити</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="527"/>
+        <source>The database &quot;%1&quot; with all its records and settings will be deleted.
+Delete the database?</source>
+        <translation type="unfinished">Базу даних &quot;%1&quot; з усіма записами та налаштуваннями буде видалено.
+Видалити базу даних?</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="530"/>
+        <source>Delete Database</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="542"/>
+        <source>Unable to delete the database.</source>
+        <translation type="unfinished">Не вдалося видалити базу даних.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="564"/>
+        <source>Name cannot be empty.</source>
+        <translation type="unfinished">Ім&apos;я не може бути порожнім.</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../client/android/unlock_widget.cc" line="571"/>
+        <source>Too long name. The maximum length of the name is %n characters.</source>
+        <translation type="unfinished">
+            <numerusform>Занадто довге ім&apos;я. Максимальна довжина імені - %n символ.</numerusform>
+            <numerusform>Занадто довге ім&apos;я. Максимальна довжина імені - %n символи.</numerusform>
+            <numerusform>Занадто довге ім&apos;я. Максимальна довжина імені - %n символів.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="580"/>
+        <source>A database with this name already exists.</source>
+        <translation type="unfinished">База даних з таким ім&apos;ям вже існує.</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../client/android/unlock_widget.cc" line="594"/>
+        <source>The password can not be shorter than %n characters.</source>
+        <translation type="unfinished">
+            <numerusform>Пароль не може бути коротшим за %n символ.</numerusform>
+            <numerusform>Пароль не може бути коротшим за %n символи.</numerusform>
+            <numerusform>Пароль не може бути коротшим за %n символів.</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="602"/>
+        <source>The entered passwords do not match.</source>
+        <translation type="unfinished">Введені паролі не збігаються.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="620"/>
+        <source>Invalid master password.</source>
+        <translation type="unfinished">Невірний майстер-пароль.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="626"/>
+        <source>Unable to unlock the database.</source>
+        <translation type="unfinished">Не вдалося розблокувати базу даних.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="642"/>
+        <source>Unable to set master password.</source>
+        <translation type="unfinished">Не вдалося встановити майстер-пароль.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="673"/>
+        <source>Unable to create the database.</source>
+        <translation type="unfinished">Не вдалося створити базу даних.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/unlock_widget.cc" line="705"/>
+        <source>Unable to rename the database.</source>
+        <translation type="unfinished">Не вдалося перейменувати базу даних.</translation>
+    </message>
+</context>
+<context>
     <name>UpdateDialog</name>
     <message>
         <location filename="../common/desktop/update_dialog.ui" line="14"/>
@@ -15793,22 +16034,22 @@ Delete the database?</source>
         <translation>Якщо сервер оновлень не вказано, використовується сервер за замовчуванням. Якщо публічний ключ не вказано, використовується вбудований ключ.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="139"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="140"/>
         <source>An invalid update server address was entered.</source>
         <translation>Введено недопустиму адресу сервера оновлень.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="147"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="148"/>
         <source>Enter the update server address.</source>
         <translation>Введіть адресу сервера оновлень.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="156"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="158"/>
         <source>An invalid public key was entered.</source>
         <translation>Введено некоректний публічний ключ.</translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="170"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="172"/>
         <source>Failed to save the update server.</source>
         <translation>Не вдалося зберегти налаштування сервера оновлень.</translation>
     </message>
@@ -15823,12 +16064,12 @@ Delete the database?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="89"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="90"/>
         <source>Switch to the original update server</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../client/desktop/update_server_dialog.cc" line="90"/>
+        <location filename="../client/desktop/update_server_dialog.cc" line="91"/>
         <source>The client will check for updates at https://aspia.org/updates using the public key of the original Aspia.
 
 Updates from our server will no longer be offered.
@@ -15853,6 +16094,88 @@ This is a one-way switch: to return to the mod, the server and key must be enter
         <location filename="../common/desktop/update_server_presets.cc" line="151"/>
         <source>Custom server...</source>
         <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>UpdateSettingsWidget</name>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="65"/>
+        <source>Check for updates on startup</source>
+        <translation type="unfinished">Перевіряти оновлення при запуску</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="76"/>
+        <location filename="../host/android/update_settings_widget.cc" line="73"/>
+        <source>Update channel</source>
+        <translation type="unfinished">Канал оновлень</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="77"/>
+        <location filename="../host/android/update_settings_widget.cc" line="74"/>
+        <source>Stable</source>
+        <translation type="unfinished">Стабільний</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="78"/>
+        <location filename="../host/android/update_settings_widget.cc" line="75"/>
+        <source>Beta</source>
+        <translation type="unfinished">Бета</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="79"/>
+        <location filename="../host/android/update_settings_widget.cc" line="76"/>
+        <source>Alpha</source>
+        <translation type="unfinished">Альфа</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="81"/>
+        <location filename="../host/android/update_settings_widget.cc" line="78"/>
+        <source>Update server</source>
+        <translation type="unfinished">Сервер оновлень</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="83"/>
+        <location filename="../host/android/update_settings_widget.cc" line="80"/>
+        <source>Public key</source>
+        <translation type="unfinished">Публічний ключ</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="86"/>
+        <location filename="../host/android/update_settings_widget.cc" line="83"/>
+        <source>If the update server is not specified, the default one is used. If the public key is not specified, the built-in one is used.</source>
+        <translation type="unfinished">Якщо сервер оновлень не вказано, використовується сервер за замовчуванням. Якщо публічний ключ не вказано, використовується вбудований ключ.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="91"/>
+        <location filename="../host/android/update_settings_widget.cc" line="88"/>
+        <source>Check for updates</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="146"/>
+        <location filename="../client/android/update_settings_widget.cc" line="155"/>
+        <location filename="../client/android/update_settings_widget.cc" line="166"/>
+        <location filename="../host/android/update_settings_widget.cc" line="138"/>
+        <location filename="../host/android/update_settings_widget.cc" line="147"/>
+        <source>Error</source>
+        <translation type="unfinished">Помилка</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="146"/>
+        <location filename="../host/android/update_settings_widget.cc" line="138"/>
+        <source>An invalid update server address was entered.</source>
+        <translation type="unfinished">Введено недопустиму адресу сервера оновлень.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="155"/>
+        <location filename="../host/android/update_settings_widget.cc" line="147"/>
+        <source>An invalid public key was entered.</source>
+        <translation type="unfinished">Введено некоректний публічний ключ.</translation>
+    </message>
+    <message>
+        <location filename="../client/android/update_settings_widget.cc" line="166"/>
+        <source>Failed to save the update server.</source>
+        <translation type="unfinished">Не вдалося зберегти налаштування сервера оновлень.</translation>
     </message>
 </context>
 <context>
