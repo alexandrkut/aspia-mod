@@ -49,7 +49,7 @@ namespace proto::router {
 
 // Bounds on the days a device token lives without use.
 [[maybe_unused]] constexpr int kMinDeviceTokenDays = 1;
-[[maybe_unused]] constexpr int kMaxDeviceTokenDays = 30;
+[[maybe_unused]] constexpr int kMaxDeviceTokenDays = 365;
 
 // Bound on the blocked_seconds of a TwoFactorChallenge.
 [[maybe_unused]] constexpr int64_t kMaxTwoFactorBlockSeconds = 24 * 60 * 60;
