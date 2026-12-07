@@ -9480,7 +9480,11 @@ Sections: %2. Users in file: %3.</source>
     <message numerus="yes">
         <location filename="../client/desktop/management/router_temp_hosts_widget.cc" line="348"/>
         <source>Failed to remove %n of the selected hosts.</source>
-        <translation>Не удалось удалить %n из выбранных хостов.</translation>
+        <translation>
+            <numerusform>Не удалось удалить %n хост из выбранных.</numerusform>
+            <numerusform>Не удалось удалить %n хоста из выбранных.</numerusform>
+            <numerusform>Не удалось удалить %n хостов из выбранных.</numerusform>
+        </translation>
     </message>
 </context>
 <context>
